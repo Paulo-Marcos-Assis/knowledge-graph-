@@ -1,0 +1,526 @@
+@prefix fr: <http://example.org/ceos/fraude#> .
+@prefix ex: <http://example.org/ceos/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Ontologia Unificada — Fraudes Corporativas (empresas/pessoas/sociedades), com foco em Santa Catarina
+# Base: Ontologia original do WebProtégé corrig. manualmente e expandida para propósito textual/KG
+# Correções: typos, IDs WebProtégé → namespace fr:, classes/props faltantes
+# Expansões: Role, TipoFraude expandido, StatusProcessual, proveniência, linkage
+# Compatível com prompt_extracao_kg.py e PLANO_TEXT_KNOWLEDGE_GRAPH.md
+
+<http://example.org/ceos/fraude> a owl:Ontology ;
+    rdfs:label "Ontologia unificada de fraudes corporativas (relações empresa–pessoas–órgão)"@pt-br ;
+    rdfs:comment "Versão unificada do subgrupo `news_article_ontology.owl` (curadoria manual do T-Box), com vocabulários controlados de tipo de fraude, status processual, e predicados de proveniência (mencaoOriginal, nomeNormalizado, trechoOrigem, temURL, titulo). Escopo do domínio: fraudes envolvendo empresas, pessoas, sócios e órgãos — licitação é um dos canais pelos quais o fenómeno aparece, não o único. T-Box fixa para extração LLM few-shot; não cresce dinamicamente."@pt-br ;
+    owl:versionInfo "1.0" ;
+    owl:versionIRI <http://example.org/ceos/fraude/1.0> .
+
+# ============================================================
+# CLASSES NÚCLEO (T-Box Fixa — Não Expande Dinamicamente)
+# ============================================================
+
+fr:Pessoa a owl:Class ;
+    rdfs:label "Pessoa"@pt-br ;
+    rdfs:comment "Pessoa física mencionada na notícia (prefeito, empresário, servidor, investigado, etc.)"@pt-br .
+
+fr:Empresa a owl:Class ;
+    rdfs:label "Empresa"@pt-br ;
+    rdfs:comment "Empresa privada mencionada (NÃO órgãos públicos, prefeituras, secretarias, tribunais, MPs, polícias). Corrigido de 'empres'."@pt-br .
+
+fr:OrgaoPublico a owl:Class ;
+    rdfs:label "Órgão Público"@pt-br ;
+    rdfs:comment "Órgão/ente público (prefeitura, secretaria, MP, TC, polícia, tribunal, agência reguladora). Corrigido de 'orgao_publico'."@pt-br .
+
+fr:Localidade a owl:Class ;
+    rdfs:label "Localidade"@pt-br ;
+    rdfs:comment "Localização genérica (estado, região, país). Municipio é subclasse."@pt-br .
+
+fr:Municipio a owl:Class ;
+    rdfs:subClassOf fr:Localidade ;
+    rdfs:label "Município"@pt-br ;
+    rdfs:comment "Município/cidade explicitamente citado. Corrigido de 'municipio'."@pt-br .
+
+fr:Licitacao a owl:Class ;
+    rdfs:label "Licitação"@pt-br ;
+    rdfs:comment "Processo licitatório citado (edital, modalidade, valor, ano)."@pt-br .
+
+fr:Fraude a owl:Class ;
+    rdfs:label "Fraude"@pt-br ;
+    rdfs:comment "Evento de fraude alegado na notícia. Subtipos via fr:TipoFraude (vocabulário controlado)."@pt-br .
+
+fr:Noticia a owl:Class ;
+    rdfs:label "Notícia"@pt-br ;
+    rdfs:comment "Documento noticioso fonte da extração. Carrega proveniência (URL, título, data)."@pt-br .
+
+fr:Role a owl:Class ;
+    rdfs:label "Papel/Função"@pt-br ;
+    rdfs:comment "Papel/função exercido por pessoa no contexto da fraude (ex: prefeito, empresário, operador). Substitui string 'cargo' por classe com tempo."@pt-br .
+
+fr:Portal a owl:Class ;
+    rdfs:label "Portal de Notícias"@pt-br ;
+    rdfs:comment "Veículo de imprensa que publicou a notícia (ex: NSC, NDmais, MPSC)."@pt-br .
+
+fr:ModalidadeLicitacao a owl:Class ;
+    rdfs:label "Modalidade de Licitação"@pt-br ;
+    rdfs:comment "Modalidade do certame (pregão eletrônico, concorrência, dispensa, inexigibilidade, etc.)."@pt-br .
+
+# ============================================================
+# VOCABULÁRIOS CONTROLADOS (Indivíduos Fixos)
+# ============================================================
+
+# --- TipoFraude: ~15 tipos base Lei 8.666/93, 14.133/21, Wikidata ---
+fr:TipoFraude a owl:Class ;
+    rdfs:label "Tipo de Fraude"@pt-br .
+
+fr:FraudeLicitacao a fr:TipoFraude ;
+    rdfs:label "Fraude a licitação"@pt-br ;
+    rdfs:comment "Art. 90 Lei 8.666/93 / Art. 179 Lei 14.133/21: frustrar caráter competitivo."@pt-br .
+
+fr:DirecionamentoLicitacao a fr:TipoFraude ;
+    rdfs:label "Direcionamento de licitação"@pt-br ;
+    rdfs:comment "Art. 90 Lei 8.666/93: ajustar edital para beneficiar específico."@pt-br .
+
+fr:Superfaturamento a fr:TipoFraude ;
+    rdfs:label "Superfaturamento"@pt-br ;
+    rdfs:comment "Art. 90 Lei 8.666/93: valor superior ao real/mercado."@pt-br .
+
+fr:CartelConluio a fr:TipoFraude ;
+    rdfs:label "Cartel/Conluio"@pt-br ;
+    rdfs:comment "Art. 90 Lei 8.666/93: combinação entre licitantes."@pt-br .
+
+fr:DocumentoFalso a fr:TipoFraude ;
+    rdfs:label "Documento falso"@pt-br ;
+    rdfs:comment "Art. 89-90 Lei 8.666/93: falsificação de documentos no certame."@pt-br .
+
+fr:Corrupcao a fr:TipoFraude ;
+    rdfs:label "Corrupção"@pt-br ;
+    rdfs:comment "Arts. 317, 333 CP: vantagem indevida para funcionário público."@pt-br .
+
+fr:Peculato a fr:TipoFraude ;
+    rdfs:label "Peculato"@pt-br ;
+    rdfs:comment "Art. 312 CP: apropriação/desvio de dinheiro público por funcionário."@pt-br .
+
+fr:LavagemDinheiro a fr:TipoFraude ;
+    rdfs:label "Lavagem de dinheiro"@pt-br ;
+    rdfs:comment "Lei 9.613/98: ocultar origem ilícita de recursos."@pt-br .
+
+fr:DesvioRecursosPublicos a fr:TipoFraude ;
+    rdfs:label "Desvio de recursos públicos"@pt-br ;
+    rdfs:comment "Art. 312 CP / Lei 8.429/92 (Improbidade): desvio de verbas."@pt-br .
+
+fr:FalsidadeIdeologica a fr:TipoFraude ;
+    rdfs:label "Falsidade ideológica"@pt-br ;
+    rdfs:comment "Art. 299 CP: documento falso com info falsa."@pt-br .
+
+fr:FraudeContratual a fr:TipoFraude ;
+    rdfs:label "Fraude contratual"@pt-br ;
+    rdfs:comment "Descumprimento doloso de contrato público (Lei 8.666/93 arts. 77-78)."@pt-br .
+
+fr:FraudeBancaria a fr:TipoFraude ;
+    rdfs:label "Fraude bancária"@pt-br ;
+    rdfs:comment "Fraudes contra instituições financeiras (Lei 7.492/86)."@pt-br .
+
+fr:OutroTipo a fr:TipoFraude ;
+    rdfs:label "Outro tipo"@pt-br ;
+    rdfs:comment "Catch-all para tipos não previstos; usar fr:mencaoOriginal para detalhar."@pt-br .
+
+# --- StatusProcessual: LGPD + presunção de inocência ---
+fr:StatusProcessual a owl:Class ;
+    rdfs:label "Status Processual"@pt-br ;
+    rdfs:comment "Obrigatório em toda Pessoa. Default fr:StatusNaoInformado. Evita afirmar condenação sem base na notícia."@pt-br .
+
+fr:Investigado a fr:StatusProcessual ;
+    rdfs:label "Investigado"@pt-br .
+
+fr:Denunciado a fr:StatusProcessual ;
+    rdfs:label "Denunciado"@pt-br .
+
+fr:Condenado a fr:StatusProcessual ;
+    rdfs:label "Condenado"@pt-br .
+
+fr:Absolvido a fr:StatusProcessual ;
+    rdfs:label "Absolvido"@pt-br .
+
+fr:StatusNaoInformado a fr:StatusProcessual ;
+    rdfs:label "Status não informado"@pt-br ;
+    rdfs:comment "Default quando notícia não afirma status processual."@pt-br .
+
+# ============================================================
+# OBJECT PROPERTIES (Relações)
+# ============================================================
+
+fr:menciona a owl:ObjectProperty ;
+    rdfs:label "menciona"@pt-br ;
+    rdfs:domain fr:Noticia ;
+    rdfs:range [ owl:unionOf (fr:Pessoa fr:Empresa fr:OrgaoPublico fr:Localidade fr:Fraude fr:Licitacao fr:Portal) ] ;
+    rdfs:comment "Generaliza mencionaEmpresa/mencionaLicitacao. Notícia menciona entidade."@pt-br .
+
+fr:relataFraude a owl:ObjectProperty ;
+    rdfs:label "relata fraude"@pt-br ;
+    rdfs:domain fr:Noticia ;
+    rdfs:range fr:Fraude ;
+    rdfs:comment "Notícia relata evento de fraude específico."@pt-br .
+
+fr:tipoFraude a owl:ObjectProperty ;
+    rdfs:label "tem tipo de fraude"@pt-br ;
+    rdfs:domain fr:Fraude ;
+    rdfs:range fr:TipoFraude ;
+    rdfs:comment "Obrigatório: exatamente 1 por Fraude. Controlado pelo vocabulário TipoFraude."@pt-br .
+
+fr:envolvePessoa a owl:ObjectProperty ;
+    rdfs:label "envolve pessoa"@pt-br ;
+    rdfs:domain fr:Fraude ;
+    rdfs:range fr:Pessoa ;
+    rdfs:comment "Obrigatório: ≥1 por Fraude. Pessoa física envolvida no evento."@pt-br .
+
+fr:envolveEmpresa a owl:ObjectProperty ;
+    rdfs:label "envolve empresa"@pt-br ;
+    rdfs:domain fr:Fraude ;
+    rdfs:range fr:Empresa ;
+    rdfs:comment "Obrigatório: ≥1 por Fraude. Empresa privada envolvida."@pt-br .
+
+fr:envolveOrgao a owl:ObjectProperty ;
+    rdfs:label "envolve órgão"@pt-br ;
+    rdfs:domain fr:Fraude ;
+    rdfs:range fr:OrgaoPublico ;
+    rdfs:comment "Opcional: órgão público envolvido (ex: MP, TC, polícia)."@pt-br .
+
+fr:relativaALicitacao a owl:ObjectProperty ;
+    rdfs:label "relativa a licitação"@pt-br ;
+    rdfs:domain fr:Fraude ;
+    rdfs:range fr:Licitacao ;
+    rdfs:comment "Opcional: só se notícia cita licitação explícita. Corrigido de 'envolve_fraudee'."@pt-br .
+
+fr:ocorreEm a owl:ObjectProperty ;
+    rdfs:label "ocorre em"@pt-br ;
+    rdfs:domain fr:Fraude ;
+    rdfs:range fr:Localidade ;
+    rdfs:comment "Opcional (Warning no SHACL): muitas notícias não citam município; LLM não deve inventar."@pt-br .
+
+fr:realizadaPor a owl:ObjectProperty ;
+    rdfs:label "realizada por"@pt-br ;
+    rdfs:domain fr:Licitacao ;
+    rdfs:range fr:OrgaoPublico ;
+    rdfs:comment "Órgão que realizou a licitação. Corrigido de 'realizadaPorr'."@pt-br .
+
+fr:possuiModalidade a owl:ObjectProperty ;
+    rdfs:label "possui modalidade"@pt-br ;
+    rdfs:domain fr:Licitacao ;
+    rdfs:range fr:ModalidadeLicitacao ;
+    rdfs:comment "Modalidade da licitação."@pt-br .
+
+fr:publicadaEm a owl:ObjectProperty ;
+    rdfs:label "publicada em"@pt-br ;
+    rdfs:domain fr:Noticia ;
+    rdfs:range fr:Portal ;
+    rdfs:comment "Portal/veículo que publicou a notícia."@pt-br .
+
+fr:atuouComo a owl:ObjectProperty ;
+    rdfs:label "atuou como"@pt-br ;
+    rdfs:domain fr:Pessoa ;
+    rdfs:range fr:Role ;
+    rdfs:comment "Obrigatório: conecta Pessoa à sua Role (papel/função com tempo). Substitui string 'cargo'."@pt-br .
+
+fr:relacionadaCom a owl:ObjectProperty ;
+    rdfs:label "relacionada com"@pt-br ;
+    rdfs:domain fr:Pessoa ;
+    rdfs:range [ owl:unionOf (fr:Pessoa fr:Empresa fr:OrgaoPublico) ] ;
+    rdfs:comment "Relação Pessoa↔Pessoa (ex: irmão, sócio) ou Pessoa↔Empresa (ex: representante, dono). Use fr:tipoRelacao."@pt-br .
+
+fr:socioDe a owl:ObjectProperty ;
+    rdfs:label "sócio de"@pt-br ;
+    rdfs:domain fr:Pessoa ;
+    rdfs:range fr:Empresa ;
+    rdfs:comment "Relação societária direta (subcaso de relacionadaCom)."@pt-br .
+
+fr:statusPessoa a owl:ObjectProperty ;
+    rdfs:label "status da pessoa"@pt-br ;
+    rdfs:domain fr:Pessoa ;
+    rdfs:range fr:StatusProcessual ;
+    rdfs:comment "Obrigatório (Violation SHACL): exatamente 1. Default fr:StatusNaoInformado. LGPD/presunção inocência."@pt-br .
+
+fr:investigadoPor a owl:ObjectProperty ;
+    rdfs:label "investigado por"@pt-br ;
+    rdfs:domain fr:Fraude ;
+    rdfs:range fr:OrgaoPublico ;
+    rdfs:comment "Órgão que investiga a fraude (MP, polícia, TC)."@pt-br .
+
+fr:escritaPor a owl:ObjectProperty ;
+    rdfs:label "escrita por"@pt-br ;
+    rdfs:domain fr:Noticia ;
+    rdfs:range fr:Pessoa ;
+    rdfs:comment "Jornalista/autor da notícia (opcional, se citado no texto)."@pt-br .
+
+# ============================================================
+# DATATYPE PROPERTIES (Atributos)
+# ============================================================
+
+fr:mencaoOriginal a owl:DatatypeProperty ;
+    rdfs:label "menção original"@pt-br ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Obrigatório em TODAS entidades: texto exato como aparece na notícia (com acento, case original)."@pt-br .
+
+fr:nomeNormalizado a owl:DatatypeProperty ;
+    rdfs:label "nome normalizado"@pt-br ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Obrigatório em TODAS entidades: MAIÚSCULAS, sem acento, underscores (ex: JOAO_DA_SILVA). Usado para linkage e IRIs estáveis."@pt-br .
+
+fr:cnpj a owl:DatatypeProperty ;
+    rdfs:label "CNPJ"@pt-br ;
+    rdfs:domain fr:Empresa ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Opcional (Warning SHACL): só se notícia trouxer; NUNCA inventar. Linkage real via CEIS/CNEP na etapa 3."@pt-br .
+
+fr:cargo a owl:DatatypeProperty ;
+    rdfs:label "cargo/função"@pt-br ;
+    rdfs:domain fr:Role ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Obrigatório em Role: descrição do papel (ex: 'prefeito de Botuverá', 'sócio da Tirreno')."@pt-br .
+
+fr:periodoInicio a owl:DatatypeProperty ;
+    rdfs:label "início do período"@pt-br ;
+    rdfs:domain fr:Role ;
+    rdfs:range xsd:gYear ;
+    rdfs:comment "Opcional: ano de início do papel (ex: 2013). Permite queries temporais."@pt-br .
+
+fr:periodoFim a owl:DatatypeProperty ;
+    rdfs:label "fim do período"@pt-br ;
+    rdfs:domain fr:Role ;
+    rdfs:range xsd:gYear ;
+    rdfs:comment "Opcional: ano de fim do papel (ex: 2016)."@pt-br .
+
+fr:tipoRelacao a owl:DatatypeProperty ;
+    rdfs:label "tipo de relação"@pt-br ;
+    rdfs:domain fr:relacionadaCom ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Obrigatório se relacionadaCom presente: ex: 'irmão', 'representante', 'sócio', 'ex-dono'."@pt-br .
+
+fr:valorReais a owl:DatatypeProperty ;
+    rdfs:label "valor em reais"@pt-br ;
+    rdfs:domain fr:Licitacao ;
+    rdfs:range xsd:decimal ;
+    rdfs:comment "Valor estimado/contratado da licitação. Corrigido de 'temValorEstimado'."@pt-br .
+
+fr:anoLicitacao a owl:DatatypeProperty ;
+    rdfs:label "ano da licitação"@pt-br ;
+    rdfs:domain fr:Licitacao ;
+    rdfs:range xsd:gYear ;
+    rdfs:comment "Ano do edital/licitação (não ano da notícia)."@pt-br .
+
+fr:numeroEdital a owl:DatatypeProperty ;
+    rdfs:label "número do edital"@pt-br ;
+    rdfs:domain fr:Licitacao ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Número do edital normalizado (ex: '36/2018'). Corrigido de 'temNumeroEdital'."@pt-br .
+
+fr:trechoOrigem a owl:DatatypeProperty ;
+    rdfs:label "trecho de origem"@pt-br ;
+    rdfs:domain fr:Fraude ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Obrigatório (Violation SHACL): frase EXATA do texto que apoia a fraude (proveniência mínima)."@pt-br .
+
+fr:temURL a owl:DatatypeProperty ;
+    rdfs:label "URL"@pt-br ;
+    rdfs:domain fr:Noticia ;
+    rdfs:range xsd:anyURI ;
+    rdfs:comment "URL da notícia fonte."@pt-br .
+
+fr:temTitulo a owl:DatatypeProperty ;
+    rdfs:label "título"@pt-br ;
+    rdfs:domain fr:Noticia ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Título da notícia."@pt-br .
+
+fr:temDataPublicacao a owl:DatatypeProperty ;
+    rdfs:label "data de publicação"@pt-br ;
+    rdfs:domain fr:Noticia ;
+    rdfs:range xsd:date ;
+    rdfs:comment "Data de publicação da notícia."@pt-br .
+
+# ============================================================
+# INDIVÍDUOS DE EXEMPLO (Para documentação e teste SHACL)
+# ============================================================
+
+# Exemplo: Caso Botuverá (referência do KG repo) - versão simplificada sem listas de propriedades complexas
+ex:Pessoa_Jose_Luiz_Colombi a fr:Pessoa ;
+    fr:mencaoOriginal "José Luiz Colombi" ;
+    fr:nomeNormalizado "JOSE_LUIZ_COLOMBI" ;
+    fr:statusPessoa fr:Condenado ;
+    fr:atuouComo ex:Role_Colombi_Prefeito .
+
+ex:Role_Colombi_Prefeito a fr:Role ;
+    fr:mencaoOriginal "ex-prefeito de Botuverá" ;
+    fr:nomeNormalizado "EX_PREFEITO_DE_BOTUVERA" ;
+    fr:cargo "ex-prefeito de Botuverá" ;
+    fr:periodoInicio "2013"^^xsd:gYear ;
+    fr:periodoFim "2016"^^xsd:gYear .
+
+ex:Empresa_Triangulo_Engenharia a fr:Empresa ;
+    fr:mencaoOriginal "Triângulo Engenharia" ;
+    fr:nomeNormalizado "TRIANGULO_ENGENHARIA" .
+
+ex:Fraude_Botuvera_2015 a fr:Fraude ;
+    fr:mencaoOriginal "fraude a licitação em 2015" ;
+    fr:nomeNormalizado "FRAUDE_BOTUVERA_2015" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "foram condenados por fraude a licitação em 2015" ;
+    fr:envolvePessoa ex:Pessoa_Jose_Luiz_Colombi ;
+    fr:envolveEmpresa ex:Empresa_Triangulo_Engenharia ;
+    fr:ocorreEm ex:Municipio_Botuvera .
+
+ex:Licitacao_Botuvera_2015 a fr:Licitacao ;
+    fr:mencaoOriginal "licitação 2015" ;
+    fr:nomeNormalizado "LICITACAO_BOTUVERA_2015" ;
+    fr:anoLicitacao "2015"^^xsd:gYear ;
+    fr:valorReais "148000"^^xsd:decimal ;
+    fr:numeroEdital "36/2015" ;
+    fr:realizadaPor ex:OrgaoPublico_Prefeitura_Botuvera ;
+    fr:possuiModalidade fr:PregaoPresencial .
+
+ex:Municipio_Botuvera a fr:Municipio ;
+    fr:mencaoOriginal "Botuverá" ;
+    fr:nomeNormalizado "BOTUVERA" .
+
+ex:OrgaoPublico_Prefeitura_Botuvera a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Prefeitura de Botuverá" ;
+    fr:nomeNormalizado "PREFEITURA_BOTUVERA" .
+
+# Modalidades de exemplo (vocabulário controlado - indivíduos fixos da T-Box)
+fr:PregaoEletronico a fr:ModalidadeLicitacao ;
+    fr:mencaoOriginal "Pregão eletrônico" ;
+    fr:nomeNormalizado "PREGAO_ELETRONICO" ;
+    rdfs:label "Pregão eletrônico"@pt-br .
+
+fr:PregaoPresencial a fr:ModalidadeLicitacao ;
+    fr:mencaoOriginal "Pregão presencial" ;
+    fr:nomeNormalizado "PREGAO_PRESENCIAL" ;
+    rdfs:label "Pregão presencial"@pt-br .
+
+fr:Concorrencia a fr:ModalidadeLicitacao ;
+    fr:mencaoOriginal "Concorrência" ;
+    fr:nomeNormalizado "CONCORRENCIA" ;
+    rdfs:label "Concorrência"@pt-br .
+
+fr:DispensaLicitacao a fr:ModalidadeLicitacao ;
+    fr:mencaoOriginal "Dispensa de licitação" ;
+    fr:nomeNormalizado "DISPENSA_LICITACAO" ;
+    rdfs:label "Dispensa de licitação"@pt-br .
+
+fr:InexigibilidadeLicitacao a fr:ModalidadeLicitacao ;
+    fr:mencaoOriginal "Inexigibilidade de licitação" ;
+    fr:nomeNormalizado "INEXIGIBILIDADE_LICITACAO" ;
+    rdfs:label "Inexigibilidade de licitação"@pt-br .
+
+# Portal de exemplo
+fr:Portal_MPSC a fr:Portal ;
+    fr:mencaoOriginal "MPSC" ;
+    fr:nomeNormalizado "MPSC" ;
+    rdfs:label "Ministério Público de Santa Catarina"@pt-br .
+
+# TipoFraude indivíduos (vocabulário controlado - 13 tipos)
+fr:FraudeLicitacao a fr:TipoFraude ;
+    fr:mencaoOriginal "Fraude a licitação" ;
+    fr:nomeNormalizado "FRAUDE_LICITACAO" ;
+    rdfs:label "Fraude a licitação"@pt-br .
+
+fr:DirecionamentoLicitacao a fr:TipoFraude ;
+    fr:mencaoOriginal "Direcionamento de licitação" ;
+    fr:nomeNormalizado "DIRECIONAMENTO_LICITACAO" ;
+    rdfs:label "Direcionamento de licitação"@pt-br .
+
+fr:Superfaturamento a fr:TipoFraude ;
+    fr:mencaoOriginal "Superfaturamento" ;
+    fr:nomeNormalizado "SUPERFATURAMENTO" ;
+    rdfs:label "Superfaturamento"@pt-br .
+
+fr:CartelConluio a fr:TipoFraude ;
+    fr:mencaoOriginal "Cartel/Conluio" ;
+    fr:nomeNormalizado "CARTEL_CONLUIO" ;
+    rdfs:label "Cartel/Conluio"@pt-br .
+
+fr:DocumentoFalso a fr:TipoFraude ;
+    fr:mencaoOriginal "Documento falso" ;
+    fr:nomeNormalizado "DOCUMENTO_FALSO" ;
+    rdfs:label "Documento falso"@pt-br .
+
+fr:Corrupcao a fr:TipoFraude ;
+    fr:mencaoOriginal "Corrupção" ;
+    fr:nomeNormalizado "CORRUPCAO" ;
+    rdfs:label "Corrupção"@pt-br .
+
+fr:Peculato a fr:TipoFraude ;
+    fr:mencaoOriginal "Peculato" ;
+    fr:nomeNormalizado "PECULATO" ;
+    rdfs:label "Peculato"@pt-br .
+
+fr:LavagemDinheiro a fr:TipoFraude ;
+    fr:mencaoOriginal "Lavagem de dinheiro" ;
+    fr:nomeNormalizado "LAVAGEM_DINHEIRO" ;
+    rdfs:label "Lavagem de dinheiro"@pt-br .
+
+fr:DesvioRecursosPublicos a fr:TipoFraude ;
+    fr:mencaoOriginal "Desvio de recursos públicos" ;
+    fr:nomeNormalizado "DESVIO_RECURSOS_PUBLICOS" ;
+    rdfs:label "Desvio de recursos públicos"@pt-br .
+
+fr:FalsidadeIdeologica a fr:TipoFraude ;
+    fr:mencaoOriginal "Falsidade ideológica" ;
+    fr:nomeNormalizado "FALSIDADE_IDEOLOGICA" ;
+    rdfs:label "Falsidade ideológica"@pt-br .
+
+fr:FraudeContratual a fr:TipoFraude ;
+    fr:mencaoOriginal "Fraude contratual" ;
+    fr:nomeNormalizado "FRAUDE_CONTRATUAL" ;
+    rdfs:label "Fraude contratual"@pt-br .
+
+fr:FraudeBancaria a fr:TipoFraude ;
+    fr:mencaoOriginal "Fraude bancária" ;
+    fr:nomeNormalizado "FRAUDE_BANCARIA" ;
+    rdfs:label "Fraude bancária"@pt-br .
+
+fr:OutroTipo a fr:TipoFraude ;
+    fr:mencaoOriginal "Outro tipo" ;
+    fr:nomeNormalizado "OUTRO_TIPO" ;
+    rdfs:label "Outro tipo"@pt-br .
+
+# StatusProcessual indivíduos (vocabulário controlado - 5 tipos)
+fr:Investigado a fr:StatusProcessual ;
+    fr:mencaoOriginal "Investigado" ;
+    fr:nomeNormalizado "INVESTIGADO" ;
+    rdfs:label "Investigado"@pt-br .
+
+fr:Denunciado a fr:StatusProcessual ;
+    fr:mencaoOriginal "Denunciado" ;
+    fr:nomeNormalizado "DENUNCIADO" ;
+    rdfs:label "Denunciado"@pt-br .
+
+fr:Condenado a fr:StatusProcessual ;
+    fr:mencaoOriginal "Condenado" ;
+    fr:nomeNormalizado "CONDENADO" ;
+    rdfs:label "Condenado"@pt-br .
+
+fr:Absolvido a fr:StatusProcessual ;
+    fr:mencaoOriginal "Absolvido" ;
+    fr:nomeNormalizado "ABSOLVIDO" ;
+    rdfs:label "Absolvido"@pt-br .
+
+fr:StatusNaoInformado a fr:StatusProcessual ;
+    fr:mencaoOriginal "Status não informado" ;
+    fr:nomeNormalizado "STATUS_NAO_INFORMADO" ;
+    rdfs:label "Status não informado"@pt-br .
+
+# ============================================================
+# CONVENÇÕES DE IRI E IDENTIDADE (Documentação)
+# ============================================================
+
+# IRI estável: ex:<Classe>_<NomeNormalizado>
+# Ex: ex:Pessoa_JOSE_DA_SILVA, ex:Empresa_TRIANGULO_ENGENHARIA
+# Namespace: fr: (ontologia), ex: (instâncias)
+# owl:sameAs só para Localidade/OrgaoPublico → DBpedia (etapa 3)
+# Reconciliação: mesmo nomeNormalizado = mesmo nó no grafo consolidado
+
+# ============================================================
+# FIM DA ONTOLOGIA
+# ============================================================

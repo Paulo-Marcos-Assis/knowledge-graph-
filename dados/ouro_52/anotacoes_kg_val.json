@@ -1,0 +1,3641 @@
+{
+ "docs": {
+  "0": {
+   "verdicts_nodes": {
+    "n:0:fraude:6": "correct",
+    "n:0:licitacao:3": "correct",
+    "n:0:municipio:2": "correct",
+    "n:0:noticia:4": "correct",
+    "n:0:orgaopublico:0": "correct",
+    "n:0:pessoa:1": "correct",
+    "n:0:pessoa:5": "correct"
+   },
+   "verdicts_edges": {
+    "e:0:11": "correct",
+    "e:0:2": "correct",
+    "e:0:3": "correct",
+    "e:0:4": "correct",
+    "e:0:6": "correct",
+    "e:0:8": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_IRANI": "correct",
+     "iri:http://example.org/ceos/Licitacao_PREGAO_PRESENCIAL_36_2018": "correct",
+     "iri:http://example.org/ceos/Municipio_IRANI": "correct",
+     "iri:http://example.org/ceos/Noticia_FRAUDE_EM_LICITACAO_IRANI": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_MUNICIPIO_IRANI": "correct",
+     "iri:http://example.org/ceos/Pessoa_DARIO_FRANCISCO_BRESOLA": "correct",
+     "iri:http://example.org/ceos/Pessoa_VANDERLEI_BIAGENTINI": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_IRANI|iri:http://example.org/ceos/OrgaoPublico_MUNICIPIO_IRANI": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_IRANI|iri:http://example.org/ceos/Municipio_IRANI": "correct",
+     "tri:fr:realizadaPor|iri:http://example.org/ceos/Licitacao_PREGAO_PRESENCIAL_36_2018|iri:http://example.org/ceos/OrgaoPublico_MUNICIPIO_IRANI": "correct",
+     "tri:fr:relativaALicitacao|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_IRANI|iri:http://example.org/ceos/Licitacao_PREGAO_PRESENCIAL_36_2018": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_IRANI|iri:http://example.org/ceos/Pessoa_VANDERLEI_BIAGENTINI": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_IRANI|iri:http://example.org/ceos/Pessoa_DARIO_FRANCISCO_BRESOLA": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "793": {
+   "verdicts_nodes": {
+    "n:793:fraude:3": "correct",
+    "n:793:municipio:2": "correct",
+    "n:793:noticia:1": "correct",
+    "n:793:orgaopublico:5": "correct",
+    "n:793:pessoa:4": "incorrect",
+    "n:793:role:0": "incorrect"
+   },
+   "verdicts_edges": {
+    "e:793:0": "incorrect",
+    "e:793:1": "correct",
+    "e:793:2": "incorrect",
+    "e:793:3": "correct",
+    "e:793:4": "correct",
+    "e:793:5": "correct",
+    "e:793:7": "incorrect",
+    "e:793:8": "incorrect",
+    "e:793:9": "incorrect"
+   },
+   "added_nodes": [
+    {
+     "id": "fn:793:mww6kdh39058",
+     "label": "dono do imóvel",
+     "mencaoOriginal": "dono do imóvel",
+     "nomeNormalizado": "DONO_DO_IMOVEL",
+     "origin": "fn",
+     "statusPessoa": "fr:StatusNaoInformado",
+     "type": "fr:Pessoa"
+    }
+   ],
+   "added_edges": [
+    {
+     "id": "fn:793:e:mww6n34d2756",
+     "o": "fn:793:mww6kdh39058",
+     "o_key": "id:fn:793:mww6kdh39058",
+     "origin": "fn",
+     "p": "fr:envolvePessoa",
+     "s": "n:793:fraude:3",
+     "s_key": "iri:http://example.org/ceos/Fraude_DESVIO_AGUA_BRUSQUE"
+    }
+   ],
+   "overrides": {},
+   "note": "O dono do imóvel não estava no local, mas vai responder legalmente pela ligação clandestina de água. O diretor-presidente do Samae de Brusque, Rodrigo Cesari, diz que, além do prejuízo financeiro para a autarquia, fraudes deste tipo reduzem a pressão da região, o que prejudica a distribuição de água.",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Fraude_DESVIO_AGUA_BRUSQUE": "correct",
+     "iri:http://example.org/ceos/Municipio_BRUSQUE": "correct",
+     "iri:http://example.org/ceos/Noticia_DESVIO_DE_AGUA_EM_BRUSQUE": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_SAMAE_BRUSQUE": "correct",
+     "iri:http://example.org/ceos/Pessoa_RODRIGO_CESARI": "incorrect",
+     "iri:http://example.org/ceos/Role_RODRIGO_CESARI": "incorrect"
+    },
+    "verdicts_edges": {
+     "tri:fr:menciona|iri:http://example.org/ceos/Noticia_DESVIO_DE_AGUA_EM_BRUSQUE|iri:http://example.org/ceos/Pessoa_RODRIGO_CESARI": "incorrect",
+     "tri:fr:menciona|iri:http://example.org/ceos/Noticia_DESVIO_DE_AGUA_EM_BRUSQUE|iri:http://example.org/ceos/Fraude_DESVIO_AGUA_BRUSQUE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_DESVIO_AGUA_BRUSQUE|iri:http://example.org/ceos/Pessoa_RODRIGO_CESARI": "incorrect",
+     "tri:fr:menciona|iri:http://example.org/ceos/Noticia_DESVIO_DE_AGUA_EM_BRUSQUE|iri:http://example.org/ceos/Municipio_BRUSQUE": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_DESVIO_AGUA_BRUSQUE|iri:http://example.org/ceos/OrgaoPublico_SAMAE_BRUSQUE": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_DESVIO_AGUA_BRUSQUE|iri:http://example.org/ceos/Municipio_BRUSQUE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_RODRIGO_CESARI|iri:http://example.org/ceos/OrgaoPublico_SAMAE_BRUSQUE": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_RODRIGO_CESARI|iri:http://example.org/ceos/Role_RODRIGO_CESARI": "incorrect",
+     "tri:fr:menciona|iri:http://example.org/ceos/Noticia_DESVIO_DE_AGUA_EM_BRUSQUE|iri:http://example.org/ceos/OrgaoPublico_SAMAE_BRUSQUE": "incorrect"
+    },
+    "overrides": {}
+   }
+  },
+  "760": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "703": {
+   "verdicts_nodes": {
+    "n:703:empresa:1": "correct",
+    "n:703:fraude:4": "incorrect",
+    "n:703:municipio:3": "correct",
+    "n:703:municipio:5": "correct",
+    "n:703:noticia:0": "correct",
+    "n:703:pessoa:6": "correct",
+    "n:703:role:2": "correct"
+   },
+   "verdicts_edges": {
+    "e:703:0": "correct",
+    "e:703:1": "correct",
+    "e:703:3": "correct",
+    "e:703:4": "correct",
+    "e:703:6": "correct",
+    "e:703:7": "correct",
+    "e:703:8": "correct",
+    "e:703:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:703:fraude:4": {
+     "label": "fraude financeira",
+     "mencaoOriginal": "golpe do dólar",
+     "nomeNormalizado": "GOLPE_DO_DOLAR",
+     "tipoFraude": "fr:OutroTipo"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_ALPES_ELETRONIC_BROKER": "correct",
+     "iri:http://example.org/ceos/Fraude_CAMBIO_FANTASMA": "incorrect",
+     "iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "iri:http://example.org/ceos/Municipio_SAO_JOSE": "correct",
+     "iri:http://example.org/ceos/Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR": "correct",
+     "iri:http://example.org/ceos/Pessoa_CLAUDIO_HONIGMAN": "correct",
+     "iri:http://example.org/ceos/Role_CLAUDIO_HONIGMAN_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_CLAUDIO_HONIGMAN_ROLE|iri:http://example.org/ceos/Pessoa_CLAUDIO_HONIGMAN": "correct",
+     "tri:fr:menciona|iri:http://example.org/ceos/Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR|iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_CLAUDIO_HONIGMAN|iri:http://example.org/ceos/Role_CLAUDIO_HONIGMAN_ROLE": "correct",
+     "tri:fr:menciona|iri:http://example.org/ceos/Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR|iri:http://example.org/ceos/Fraude_CAMBIO_FANTASMA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CAMBIO_FANTASMA|iri:http://example.org/ceos/Empresa_ALPES_ELETRONIC_BROKER": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_CAMBIO_FANTASMA|iri:http://example.org/ceos/Municipio_SAO_JOSE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CAMBIO_FANTASMA|iri:http://example.org/ceos/Pessoa_CLAUDIO_HONIGMAN": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_CAMBIO_FANTASMA|iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_CAMBIO_FANTASMA": {
+      "label": "fraude financeira",
+      "mencaoOriginal": "golpe do dólar",
+      "nomeNormalizado": "GOLPE_DO_DOLAR",
+      "tipoFraude": "fr:OutroTipo"
+     }
+    }
+   }
+  },
+  "796": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "740": {
+   "verdicts_nodes": {
+    "n:740:noticia:7": "correct"
+   },
+   "verdicts_edges": {
+    "e:740:1": "correct",
+    "e:740:13": "correct",
+    "e:740:3": "incorrect",
+    "e:740:4": "correct",
+    "e:740:5": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "Acidente estrutural; TCE/MPSC apuram improbidade e omissão, sem alegação explícita de fraude empresarial",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Noticia_IMAGENS_AEREAS_MOSTRAM_DESTRUICAO_DE_COMUNIDADE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_ROMPIMENTO_RESERVATORIO|iri:http://example.org/ceos/Municipio_SAO_JOSE": "correct",
+     "tri:fr:menciona|iri:http://example.org/ceos/Noticia_IMAGENS_AEREAS_MOSTRAM_DESTRUICAO_DE_COMUNIDADE|iri:http://example.org/ceos/Pessoa_EDSON_MORITZ": "correct",
+     "tri:fr:menciona|iri:http://example.org/ceos/Noticia_IMAGENS_AEREAS_MOSTRAM_DESTRUICAO_DE_COMUNIDADE|iri:http://example.org/ceos/Municipio_SAO_JOSE": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_EDSON_MORITZ|iri:http://example.org/ceos/Role_EDSON_MORITZ": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_EDSON_MORITZ|iri:http://example.org/ceos/Empresa_CASAN": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "763": {
+   "verdicts_nodes": {
+    "n:763:empresa:3": "correct",
+    "n:763:empresa:5": "correct",
+    "n:763:fraude:4": "correct",
+    "n:763:localidade:7": "correct",
+    "n:763:noticia:2": "correct",
+    "n:763:orgaopublico:0": "correct",
+    "n:763:orgaopublico:1": "correct",
+    "n:763:orgaopublico:6": "correct"
+   },
+   "verdicts_edges": {
+    "e:763:0": "correct",
+    "e:763:13": "correct",
+    "e:763:3": "correct",
+    "e:763:4": "correct",
+    "e:763:6": "correct",
+    "e:763:8": "correct"
+   },
+   "added_nodes": [
+    {
+     "id": "fn:763:mwnsbnk99653",
+     "label": "Beatriz Ribas",
+     "mencaoOriginal": "Beatriz Ribas",
+     "nomeNormalizado": "BEATRIZ_RIBAS",
+     "origin": "fn",
+     "statusPessoa": "fr:StatusNaoInformado",
+     "type": "fr:Pessoa"
+    },
+    {
+     "cargo": "delegada responsável pelo inquérito (afastada da presidência)",
+     "id": "fn:763:mwv15dxo7591",
+     "label": "delegada responsável pelo inquérito (afastada da presidência)",
+     "mencaoOriginal": "delegada da Delegacia de Repressão a Crimes Ambientais",
+     "nomeNormalizado": "DELEGADA_DA_DELEGACIA_DE_REPRESSAO_A_CRIMES_AMBIENTAIS",
+     "origin": "fn",
+     "type": "fr:Role"
+    },
+    {
+     "cargo": "delegado da Delegacia Geral da Polícia Civil (afastado)",
+     "id": "fn:763:mwv1f3mv2076",
+     "label": "delegado da Delegacia Geral da Polícia Civil (afastado)",
+     "mencaoOriginal": "delegado da Delegacia Geral da Polícia Civil",
+     "nomeNormalizado": "DELEGADO_DA_DELEGACIA_GERAL_DA_POLICIA_CIVIL",
+     "origin": "fn",
+     "type": "fr:Role"
+    },
+    {
+     "id": "fn:763:mwv1porl3932",
+     "label": "Akira Sato",
+     "mencaoOriginal": "Akira Sato",
+     "nomeNormalizado": "AKIRA_SATO",
+     "origin": "fn",
+     "statusPessoa": "fr:StatusNaoInformado",
+     "type": "fr:Pessoa"
+    }
+   ],
+   "added_edges": [
+    {
+     "id": "fn:763:e:mwv4l1hn6630",
+     "o": "fn:763:mwv15dxo7591",
+     "o_key": "id:fn:763:mwv15dxo7591",
+     "origin": "fn",
+     "p": "fr:atuouComo",
+     "s": "fn:763:mwnsbnk99653",
+     "s_key": "id:fn:763:mwnsbnk99653"
+    },
+    {
+     "id": "fn:763:e:mwv4lwri807",
+     "o": "fn:763:mwv1f3mv2076",
+     "o_key": "id:fn:763:mwv1f3mv2076",
+     "origin": "fn",
+     "p": "fr:atuouComo",
+     "s": "fn:763:mwv1porl3932",
+     "s_key": "id:fn:763:mwv1porl3932"
+    }
+   ],
+   "overrides": {},
+   "note": "Ribas (delegada responsável pelo inquérito, afastada da presidência) e Sato (delegado da Delegacia Geral da PC, afastado) incluídos como Pessoa+Role por terem sido afastados em razão da irregularidade (suspeita de interferência política). Não ligados à Fraude: não são autores/partícipes do esquema, ao menos a notícia não informa. Ivan Naatz (denunciante) mantido fora — periferia institucional.",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_CASAN": "correct",
+     "iri:http://example.org/ceos/Empresa_CELESC": "correct",
+     "iri:http://example.org/ceos/Fraude_CONSTRUICOES_IRREGULARES_INGLESES": "correct",
+     "iri:http://example.org/ceos/Localidade_INGLESES": "correct",
+     "iri:http://example.org/ceos/Noticia_CONSTRUICOES_IRREGULARES_INGLESES": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_SMDU": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_IMA": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_FLORIANOPOLIS": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CONSTRUICOES_IRREGULARES_INGLESES|iri:http://example.org/ceos/OrgaoPublico_SMDU": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CONSTRUICOES_IRREGULARES_INGLESES|iri:http://example.org/ceos/Empresa_CASAN": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CONSTRUICOES_IRREGULARES_INGLESES|iri:http://example.org/ceos/OrgaoPublico_IMA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CONSTRUICOES_IRREGULARES_INGLESES|iri:http://example.org/ceos/Empresa_CELESC": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CONSTRUICOES_IRREGULARES_INGLESES|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_FLORIANOPOLIS": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_CONSTRUICOES_IRREGULARES_INGLESES|iri:http://example.org/ceos/Localidade_INGLESES": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "3": {
+   "verdicts_nodes": {
+    "n:3:empresa:9": "correct",
+    "n:3:fraude:4": "correct",
+    "n:3:licitacao:7": "correct",
+    "n:3:municipio:10": "correct",
+    "n:3:noticia:2": "correct",
+    "n:3:orgaopublico:1": "correct",
+    "n:3:pessoa:0": "correct",
+    "n:3:pessoa:5": "correct",
+    "n:3:pessoa:6": "correct",
+    "n:3:role:11": "correct",
+    "n:3:role:3": "correct",
+    "n:3:role:8": "correct"
+   },
+   "verdicts_edges": {
+    "e:3:0": "correct",
+    "e:3:1": "correct",
+    "e:3:12": "correct",
+    "e:3:16": "correct",
+    "e:3:18": "correct",
+    "e:3:2": "correct",
+    "e:3:20": "correct",
+    "e:3:21": "correct",
+    "e:3:22": "correct",
+    "e:3:24": "correct",
+    "e:3:25": "correct",
+    "e:3:6": "correct",
+    "e:3:7": "correct",
+    "e:3:9": "correct"
+   },
+   "added_nodes": [
+    {
+     "id": "fn:3:mwxl6ug68649",
+     "label": "outro engenheiro que participou da fiscalização do contrato",
+     "mencaoOriginal": "outro engenheiro que participou da fiscalização do contrato",
+     "nomeNormalizado": "OUTRO_ENGENHEIRO_QUE_PARTICIPOU_DA_FISCALIZACAO_DO_CONTRATO",
+     "origin": "fn",
+     "statusPessoa": "fr:Investigado",
+     "type": "fr:Pessoa"
+    }
+   ],
+   "added_edges": [
+    {
+     "id": "fn:3:e:mwxl8fpp5660",
+     "o": "fn:3:mwxl6ug68649",
+     "o_key": "id:fn:3:mwxl6ug68649",
+     "origin": "fn",
+     "p": "fr:envolvePessoa",
+     "s": "n:3:fraude:4",
+     "s_key": "iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_SAO_JOSE"
+    },
+    {
+     "id": "fn:3:e:mwxlhqxn1379",
+     "o": "n:3:orgaopublico:1",
+     "o_key": "iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE",
+     "origin": "fn",
+     "p": "fr:relacionadaCom",
+     "s": "fn:3:mwxl6ug68649",
+     "s_key": "id:fn:3:mwxl6ug68649"
+    }
+   ],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_EMPRESA_VENCEDORA": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_SAO_JOSE": "correct",
+     "iri:http://example.org/ceos/Licitacao_PREGAO_ELETRONICO_ABRIROS": "correct",
+     "iri:http://example.org/ceos/Municipio_SAO_JOSE": "correct",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE": "correct",
+     "iri:http://example.org/ceos/Pessoa_PROPRIETARIA_EMPRESA": "correct",
+     "iri:http://example.org/ceos/Pessoa_EMPREGADA_TERCEIRIZADA": "correct",
+     "iri:http://example.org/ceos/Pessoa_ENGENHEIRO_RESPONSAVEL": "correct",
+     "iri:http://example.org/ceos/Role_EMPREGADA_TERCEIRIZADA_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_PROPRIETARIA_EMPRESA_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_ENGENHEIRO_RESPONSAVEL_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:realizadaPor|iri:http://example.org/ceos/Licitacao_PREGAO_ELETRONICO_ABRIROS|iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_EMPREGADA_TERCEIRIZADA|iri:http://example.org/ceos/Role_EMPREGADA_TERCEIRIZADA_ROLE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_SAO_JOSE|iri:http://example.org/ceos/Pessoa_PROPRIETARIA_EMPRESA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_SAO_JOSE|iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_SAO_JOSE|iri:http://example.org/ceos/Pessoa_EMPREGADA_TERCEIRIZADA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_PROPRIETARIA_EMPRESA|iri:http://example.org/ceos/Role_PROPRIETARIA_EMPRESA_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ENGENHEIRO_RESPONSAVEL|iri:http://example.org/ceos/Role_ENGENHEIRO_RESPONSAVEL_ROLE": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_SAO_JOSE|iri:http://example.org/ceos/Municipio_SAO_JOSE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_SAO_JOSE|iri:http://example.org/ceos/Pessoa_ENGENHEIRO_RESPONSAVEL": "correct",
+     "tri:fr:relativaALicitacao|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_SAO_JOSE|iri:http://example.org/ceos/Licitacao_PREGAO_ELETRONICO_ABRIROS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_PROPRIETARIA_EMPRESA_ROLE|iri:http://example.org/ceos/Empresa_EMPRESA_VENCEDORA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_EMPREGADA_TERCEIRIZADA_ROLE|iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ENGENHEIRO_RESPONSAVEL_ROLE|iri:http://example.org/ceos/Empresa_EMPRESA_VENCEDORA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_SAO_JOSE|iri:http://example.org/ceos/Empresa_EMPRESA_VENCEDORA": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "840": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "823": {
+   "verdicts_nodes": {
+    "n:823:municipio:5": "correct",
+    "n:823:role:1": "correct"
+   },
+   "verdicts_edges": {
+    "e:823:10": "correct",
+    "e:823:12": "correct",
+    "e:823:13": "correct",
+    "e:823:14": "correct",
+    "e:823:15": "correct",
+    "e:823:16": "correct",
+    "e:823:3": "correct",
+    "e:823:4": "correct",
+    "e:823:5": "correct",
+    "e:823:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Municipio_BALNEARIO_BARRA_DO_SUL": "correct",
+     "iri:http://example.org/ceos/Role_URBANO_JOSE_DALCANALE_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_CORRUPCAO_PASSIVA_1|iri:http://example.org/ceos/Municipio_AGROLANDIA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CORRUPCAO_PASSIVA_1|iri:http://example.org/ceos/Empresa_SERRANA_ENGENHARIA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_A_LICITACAO_0|iri:http://example.org/ceos/Empresa_SERRANA_ENGENHARIA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_URBANO_JOSE_DALCANALE_ROLE|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_AGROLANDIA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_A_LICITACAO_0|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_BALNEARIO_BARRA_DO_SUL": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CORRUPCAO_PASSIVA_1|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_BALNEARIO_BARRA_DO_SUL": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_A_LICITACAO_0|iri:http://example.org/ceos/Pessoa_ADMAR_HENRIQUE_BORGES": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_CORRUPCAO_PASSIVA_1|iri:http://example.org/ceos/Municipio_BALNEARIO_BARRA_DO_SUL": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CORRUPCAO_PASSIVA_1|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_AGROLANDIA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_URBANO_JOSE_DALCANALE|iri:http://example.org/ceos/Role_URBANO_JOSE_DALCANALE_ROLE": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "476": {
+   "verdicts_nodes": {
+    "n:476:empresa:1": "correct",
+    "n:476:fraude:3": "correct",
+    "n:476:noticia:2": "correct",
+    "n:476:pessoa:0": "correct",
+    "n:476:pessoa:5": "correct",
+    "n:476:role:4": "correct",
+    "n:476:role:6": "correct"
+   },
+   "verdicts_edges": {
+    "e:476:1": "correct",
+    "e:476:3": "correct",
+    "e:476:4": "correct",
+    "e:476:5": "incorrect",
+    "e:476:6": "correct",
+    "e:476:7": "correct",
+    "e:476:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "MPDFT/PCDF, Justiça do DF, advogado Admar Gonzaga e veículos de imprensa são periferia institucional; bancos não nomeados. Fraude bancária: documentos/relatórios de faturamento falsos para obter empréstimos em nome da RB Eventos e Mídia. Aresta e:476:5 (Role de Maciel → Empresa) marcada como incorreta. o texto não liga o papel \"ex-empresário/ex-professor de tiro\" à empresa; o vínculo de Maciel é pela falsificação dos relatórios.",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_RB_EVENTOS_E_MIDIA": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_RB_EVENTOS": "correct",
+     "iri:http://example.org/ceos/Noticia_FRAUDE_BANCARIA_JAIR_RENAN": "correct",
+     "iri:http://example.org/ceos/Pessoa_JAIR_RENAN_BOLSONARO": "correct",
+     "iri:http://example.org/ceos/Pessoa_MACIEL_ALVES_DE_CARVALHO": "correct",
+     "iri:http://example.org/ceos/Role_JAIR_RENAN_BOLSONARO_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_MACIEL_ALVES_DE_CARVALHO_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JAIR_RENAN_BOLSONARO|iri:http://example.org/ceos/Role_JAIR_RENAN_BOLSONARO_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_MACIEL_ALVES_DE_CARVALHO|iri:http://example.org/ceos/Role_MACIEL_ALVES_DE_CARVALHO_ROLE": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_RB_EVENTOS|iri:http://example.org/ceos/Empresa_RB_EVENTOS_E_MIDIA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_MACIEL_ALVES_DE_CARVALHO_ROLE|iri:http://example.org/ceos/Empresa_RB_EVENTOS_E_MIDIA": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_RB_EVENTOS|iri:http://example.org/ceos/Pessoa_JAIR_RENAN_BOLSONARO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_JAIR_RENAN_BOLSONARO_ROLE|iri:http://example.org/ceos/Empresa_RB_EVENTOS_E_MIDIA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_RB_EVENTOS|iri:http://example.org/ceos/Pessoa_MACIEL_ALVES_DE_CARVALHO": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "67": {
+   "verdicts_nodes": {
+    "n:67:empresa:3": "correct",
+    "n:67:fraude:6": "correct",
+    "n:67:municipio:0": "correct",
+    "n:67:municipio:5": "correct",
+    "n:67:noticia:7": "correct",
+    "n:67:orgaopublico:8": "correct",
+    "n:67:pessoa:1": "correct",
+    "n:67:pessoa:4": "incorrect",
+    "n:67:role:2": "correct",
+    "n:67:role:9": "correct"
+   },
+   "verdicts_edges": {
+    "e:67:1": "correct",
+    "e:67:11": "correct",
+    "e:67:12": "correct",
+    "e:67:13": "correct",
+    "e:67:14": "correct",
+    "e:67:15": "correct",
+    "e:67:4": "correct",
+    "e:67:8": "correct",
+    "e:67:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:67:pessoa:4": {
+     "statusPessoa": "fr:Investigado"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_SERRANA": "correct",
+     "iri:http://example.org/ceos/Fraude_CORRUPCAO_ITAPOA": "correct",
+     "iri:http://example.org/ceos/Municipio_ITAPOA": "correct",
+     "iri:http://example.org/ceos/Municipio_JOINVILLE": "correct",
+     "iri:http://example.org/ceos/Noticia_O_PORTEIRO_DE_ITAPOA_DISE": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_ITAPOA": "correct",
+     "iri:http://example.org/ceos/Pessoa_CUNHADO_DO_PORTEIRO": "correct",
+     "iri:http://example.org/ceos/Pessoa_PORTEIRO_DE_ITAPOA": "incorrect",
+     "iri:http://example.org/ceos/Role_PORTEIRO_DE_ITAPOA_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_CUNHADO_DO_PORTEIRO_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_PORTEIRO_DE_ITAPOA|iri:http://example.org/ceos/Role_PORTEIRO_DE_ITAPOA_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_CUNHADO_DO_PORTEIRO_ROLE|iri:http://example.org/ceos/Pessoa_PORTEIRO_DE_ITAPOA": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_CORRUPCAO_ITAPOA|iri:http://example.org/ceos/Municipio_ITAPOA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_CUNHADO_DO_PORTEIRO|iri:http://example.org/ceos/Role_CUNHADO_DO_PORTEIRO_ROLE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CORRUPCAO_ITAPOA|iri:http://example.org/ceos/Pessoa_PORTEIRO_DE_ITAPOA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CORRUPCAO_ITAPOA|iri:http://example.org/ceos/Empresa_SERRANA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_PORTEIRO_DE_ITAPOA_ROLE|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_ITAPOA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CORRUPCAO_ITAPOA|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_ITAPOA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CORRUPCAO_ITAPOA|iri:http://example.org/ceos/Pessoa_CUNHADO_DO_PORTEIRO": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Pessoa_PORTEIRO_DE_ITAPOA": {
+      "statusPessoa": "fr:Investigado"
+     }
+    }
+   }
+  },
+  "750": {
+   "verdicts_nodes": {
+    "n:750:empresa:1": "correct",
+    "n:750:fraude:5": "correct",
+    "n:750:noticia:4": "correct",
+    "n:750:orgaopublico:3": "correct",
+    "n:750:pessoa:0": "correct",
+    "n:750:role:2": "correct"
+   },
+   "verdicts_edges": {
+    "e:750:2": "correct",
+    "e:750:4": "correct",
+    "e:750:5": "correct",
+    "e:750:6": "correct",
+    "e:750:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "iri:http://example.org/ceos/Fraude_SUPERFATURAMENTO_RESPIRADORES": "correct",
+     "iri:http://example.org/ceos/Noticia_ESCANDAO_COMPRA_RESPIRADORES": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_GOV_SC": "correct",
+     "iri:http://example.org/ceos/Pessoa_HELTON_ZEFERINO": "correct",
+     "iri:http://example.org/ceos/Role_HELTON_ZEFERINO_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_SUPERFATURAMENTO_RESPIRADORES|iri:http://example.org/ceos/Pessoa_HELTON_ZEFERINO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_HELTON_ZEFERINO|iri:http://example.org/ceos/Role_HELTON_ZEFERINO_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_HELTON_ZEFERINO_ROLE|iri:http://example.org/ceos/OrgaoPublico_GOV_SC": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_SUPERFATURAMENTO_RESPIRADORES|iri:http://example.org/ceos/OrgaoPublico_GOV_SC": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SUPERFATURAMENTO_RESPIRADORES|iri:http://example.org/ceos/Empresa_VEIGAMED": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "430": {
+   "verdicts_nodes": {
+    "n:430:empresa:5": "correct",
+    "n:430:fraude:3": "correct",
+    "n:430:municipio:0": "correct",
+    "n:430:municipio:2": "correct",
+    "n:430:municipio:4": "correct",
+    "n:430:noticia:6": "correct",
+    "n:430:orgaopublico:1": "correct"
+   },
+   "verdicts_edges": {
+    "e:430:4": "correct",
+    "e:430:5": "correct",
+    "e:430:6": "correct",
+    "e:430:7": "correct",
+    "e:430:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_SAUDE_CARD_SUL": "correct",
+     "iri:http://example.org/ceos/Fraude_DESCONTO_INDEVIDO_CELESC": "correct",
+     "iri:http://example.org/ceos/Municipio_BALNEARIO_CAMBORIU": "correct",
+     "iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "iri:http://example.org/ceos/Municipio_ITAJAI": "correct",
+     "iri:http://example.org/ceos/Noticia_CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_CELESC": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_DESCONTO_INDEVIDO_CELESC|iri:http://example.org/ceos/Municipio_BALNEARIO_CAMBORIU": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_DESCONTO_INDEVIDO_CELESC|iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_DESCONTO_INDEVIDO_CELESC|iri:http://example.org/ceos/Municipio_ITAJAI": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_DESCONTO_INDEVIDO_CELESC|iri:http://example.org/ceos/Empresa_SAUDE_CARD_SUL": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_DESCONTO_INDEVIDO_CELESC|iri:http://example.org/ceos/OrgaoPublico_CELESC": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "852": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "815": {
+   "verdicts_nodes": {
+    "n:815:empresa:3": "correct",
+    "n:815:fraude:6": "incorrect",
+    "n:815:municipio:0": "correct",
+    "n:815:municipio:2": "correct",
+    "n:815:noticia:4": "correct",
+    "n:815:pessoa:5": "correct",
+    "n:815:role:1": "correct"
+   },
+   "verdicts_edges": {
+    "e:815:0": "correct",
+    "e:815:1": "correct",
+    "e:815:2": "correct",
+    "e:815:3": "correct",
+    "e:815:6": "incorrect",
+    "e:815:8": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:815:fraude:6": {
+     "label": "desvio de petróleo da Transpetro",
+     "mencaoOriginal": "desvio nacional de petróleo da Transpetro",
+     "nomeNormalizado": "DESVIO_NACIONAL_DE_PETROLEO_DA_TRANSPETRO"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_TRANSPETRO": "correct",
+     "iri:http://example.org/ceos/Fraude_HARAS_DO_CRIME": "incorrect",
+     "iri:http://example.org/ceos/Municipio_GUAPIMIRIM": "correct",
+     "iri:http://example.org/ceos/Municipio_PRESIDENTE_GETULIO": "correct",
+     "iri:http://example.org/ceos/Noticia_ESQUEMA_DEIXOU_MILHOES_DE_REAIS_EM_PREJUIZOS": "correct",
+     "iri:http://example.org/ceos/Pessoa_MORADOR_DE_SANTA_CATARINA": "correct",
+     "iri:http://example.org/ceos/Role_MORADOR_DE_SANTA_CATARINA_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_HARAS_DO_CRIME|iri:http://example.org/ceos/Empresa_TRANSPETRO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_MORADOR_DE_SANTA_CATARINA|iri:http://example.org/ceos/Role_MORADOR_DE_SANTA_CATARINA_ROLE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_HARAS_DO_CRIME|iri:http://example.org/ceos/Pessoa_MORADOR_DE_SANTA_CATARINA": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_HARAS_DO_CRIME|iri:http://example.org/ceos/Municipio_GUAPIMIRIM": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_HARAS_DO_CRIME|iri:http://example.org/ceos/Municipio_PRESIDENTE_GETULIO": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_MORADOR_DE_SANTA_CATARINA_ROLE|iri:http://example.org/ceos/Fraude_HARAS_DO_CRIME": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_HARAS_DO_CRIME": {
+      "label": "desvio de petróleo da Transpetro",
+      "mencaoOriginal": "desvio nacional de petróleo da Transpetro",
+      "nomeNormalizado": "DESVIO_NACIONAL_DE_PETROLEO_DA_TRANSPETRO"
+     }
+    }
+   }
+  },
+  "754": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "641": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "861": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "880": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "713": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "161": {
+   "verdicts_nodes": {
+    "n:161:empresa:4": "correct",
+    "n:161:fraude:7": "correct",
+    "n:161:licitacao:0": "correct",
+    "n:161:municipio:2": "correct",
+    "n:161:municipio:5": "correct",
+    "n:161:municipio:6": "correct",
+    "n:161:noticia:3": "correct",
+    "n:161:orgaopublico:1": "correct"
+   },
+   "verdicts_edges": {
+    "e:161:1": "correct",
+    "e:161:11": "correct",
+    "e:161:3": "correct",
+    "e:161:6": "correct",
+    "e:161:7": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_ALFA_IMUNIZACAO": "correct",
+     "iri:http://example.org/ceos/Fraude_CONTRATO_ALFA_IMUNIZACAO": "correct",
+     "iri:http://example.org/ceos/Licitacao_CONTRATO_2020": "correct",
+     "iri:http://example.org/ceos/Municipio_SAO_FRANCISCO_DO_SUL": "correct",
+     "iri:http://example.org/ceos/Municipio_IMBITUBA": "correct",
+     "iri:http://example.org/ceos/Municipio_URUGUAIANA": "correct",
+     "iri:http://example.org/ceos/Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_SCPAR_SAO_FRANCISCO_DO_SUL": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:realizadaPor|iri:http://example.org/ceos/Licitacao_CONTRATO_2020|iri:http://example.org/ceos/OrgaoPublico_SCPAR_SAO_FRANCISCO_DO_SUL": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CONTRATO_ALFA_IMUNIZACAO|iri:http://example.org/ceos/Empresa_ALFA_IMUNIZACAO": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CONTRATO_ALFA_IMUNIZACAO|iri:http://example.org/ceos/OrgaoPublico_SCPAR_SAO_FRANCISCO_DO_SUL": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_CONTRATO_ALFA_IMUNIZACAO|iri:http://example.org/ceos/Municipio_SAO_FRANCISCO_DO_SUL": "correct",
+     "tri:fr:relativaALicitacao|iri:http://example.org/ceos/Fraude_CONTRATO_ALFA_IMUNIZACAO|iri:http://example.org/ceos/Licitacao_CONTRATO_2020": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "504": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "854": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "780": {
+   "verdicts_nodes": {
+    "n:780:empresa:0": "correct",
+    "n:780:fraude:8": "incorrect",
+    "n:780:municipio:1": "correct",
+    "n:780:municipio:10": "correct",
+    "n:780:municipio:11": "correct",
+    "n:780:municipio:12": "correct",
+    "n:780:municipio:13": "correct",
+    "n:780:municipio:2": "correct",
+    "n:780:municipio:3": "correct",
+    "n:780:municipio:4": "correct",
+    "n:780:municipio:6": "correct",
+    "n:780:municipio:7": "correct",
+    "n:780:municipio:9": "correct",
+    "n:780:noticia:5": "correct"
+   },
+   "verdicts_edges": {
+    "e:780:14": "correct",
+    "e:780:8": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:780:fraude:8": {
+     "label": "fraude na administração da Zona Azul",
+     "mencaoOriginal": "fraude a licitação",
+     "nomeNormalizado": "FRAUDE_A_LICITACAO"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_DOM_PARKING": "correct",
+     "iri:http://example.org/ceos/Fraude_OPERACAO_PARQUIMETRO": "incorrect",
+     "iri:http://example.org/ceos/Municipio_GOVERNADOR_CELSO_RAMOS": "correct",
+     "iri:http://example.org/ceos/Municipio_JOINVILLE": "correct",
+     "iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "iri:http://example.org/ceos/Municipio_ITAPEMA": "correct",
+     "iri:http://example.org/ceos/Municipio_PALHOCA": "correct",
+     "iri:http://example.org/ceos/Municipio_BALNEARIO_CAMBORIU": "correct",
+     "iri:http://example.org/ceos/Municipio_NOVO_HAMBURGO": "correct",
+     "iri:http://example.org/ceos/Municipio_SAO_FRANCISCO_DO_SUL": "correct",
+     "iri:http://example.org/ceos/Municipio_CACADOR": "correct",
+     "iri:http://example.org/ceos/Municipio_ITAJAI": "correct",
+     "iri:http://example.org/ceos/Municipio_SAO_JOSE": "correct",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_PARQUIMETRO": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_OPERACAO_PARQUIMETRO|iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_OPERACAO_PARQUIMETRO|iri:http://example.org/ceos/Empresa_DOM_PARKING": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_OPERACAO_PARQUIMETRO": {
+      "label": "fraude na administração da Zona Azul",
+      "mencaoOriginal": "fraude a licitação",
+      "nomeNormalizado": "FRAUDE_A_LICITACAO"
+     }
+    }
+   }
+  },
+  "753": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "269": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "249": {
+   "verdicts_nodes": {
+    "n:249:empresa:1": "correct",
+    "n:249:fraude:4": "incorrect",
+    "n:249:noticia:0": "correct",
+    "n:249:orgaopublico:2": "correct",
+    "n:249:pessoa:3": "correct",
+    "n:249:role:5": "correct"
+   },
+   "verdicts_edges": {
+    "e:249:10": "correct",
+    "e:249:2": "correct",
+    "e:249:4": "correct",
+    "e:249:5": "correct",
+    "e:249:7": "correct",
+    "e:249:8": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:249:fraude:4": {
+     "label": "fraude na compra dos 200 respiradores",
+     "mencaoOriginal": "venda dos 200 respiradores artificiais",
+     "nomeNormalizado": "VENDA_DOS_200_RESPIRADORES_ARTIFICIAIS"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "iri:http://example.org/ceos/Fraude_OXIGENIO": "incorrect",
+     "iri:http://example.org/ceos/Noticia_CPI_RESPIRADORES": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_SES": "correct",
+     "iri:http://example.org/ceos/Pessoa_FABIO_GUASTI": "correct",
+     "iri:http://example.org/ceos/Role_GUASTI": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GUASTI|iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_FABIO_GUASTI|iri:http://example.org/ceos/Role_GUASTI": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OXIGENIO|iri:http://example.org/ceos/Pessoa_FABIO_GUASTI": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GUASTI|iri:http://example.org/ceos/OrgaoPublico_SES": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_OXIGENIO|iri:http://example.org/ceos/OrgaoPublico_SES": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_OXIGENIO|iri:http://example.org/ceos/Empresa_VEIGAMED": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_OXIGENIO": {
+      "label": "fraude na compra dos 200 respiradores",
+      "mencaoOriginal": "venda dos 200 respiradores artificiais",
+      "nomeNormalizado": "VENDA_DOS_200_RESPIRADORES_ARTIFICIAIS"
+     }
+    }
+   }
+  },
+  "752": {
+   "verdicts_nodes": {
+    "n:752:empresa:3": "correct",
+    "n:752:fraude:0": "correct",
+    "n:752:noticia:1": "correct",
+    "n:752:orgaopublico:2": "incorrect"
+   },
+   "verdicts_edges": {
+    "e:752:2": "correct",
+    "e:752:4": "incorrect"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_CELESC": "correct",
+     "iri:http://example.org/ceos/Fraude_INDICE_ILEGAL_CORRECAO": "correct",
+     "iri:http://example.org/ceos/Noticia_CELESC_ACORDO_R32_MILHOES": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_FRBL": "incorrect"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_INDICE_ILEGAL_CORRECAO|iri:http://example.org/ceos/Empresa_CELESC": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_INDICE_ILEGAL_CORRECAO|iri:http://example.org/ceos/OrgaoPublico_FRBL": "incorrect"
+    },
+    "overrides": {}
+   }
+  },
+  "537": {
+   "verdicts_nodes": {
+    "n:537:empresa:0": "correct",
+    "n:537:empresa:3": "correct",
+    "n:537:fraude:6": "correct",
+    "n:537:localidade:2": "correct",
+    "n:537:noticia:4": "correct",
+    "n:537:orgaopublico:1": "incorrect",
+    "n:537:orgaopublico:5": "correct"
+   },
+   "verdicts_edges": {
+    "e:537:1": "correct",
+    "e:537:3": "correct",
+    "e:537:4": "correct",
+    "e:537:5": "incorrect",
+    "e:537:6": "incorrect"
+   },
+   "added_nodes": [
+    {
+     "id": "fn:537:mwxiju5m3502",
+     "label": "pagamento irregular de R$ 170 mil à Sagres",
+     "mencaoOriginal": "recebeu R$ 170 mil da Codevasf",
+     "nomeNormalizado": "RECEBEU_R_170_MIL_DA_CODEVASF",
+     "origin": "fn",
+     "tipoFraude": "fr:OutroTipo",
+     "type": "fr:Fraude"
+    }
+   ],
+   "added_edges": [
+    {
+     "id": "fn:537:e:mwxincex6645",
+     "o": "n:537:empresa:0",
+     "o_key": "iri:http://example.org/ceos/Empresa_SAGRES",
+     "origin": "fn",
+     "p": "fr:envolveEmpresa",
+     "s": "fn:537:mwxiju5m3502",
+     "s_key": "id:fn:537:mwxiju5m3502"
+    },
+    {
+     "id": "fn:537:e:mwxinvyq9153",
+     "o": "n:537:orgaopublico:5",
+     "o_key": "iri:http://example.org/ceos/OrgaoPublico_CODEVASF",
+     "origin": "fn",
+     "p": "fr:envolveOrgao",
+     "s": "fn:537:mwxiju5m3502",
+     "s_key": "id:fn:537:mwxiju5m3502"
+    }
+   ],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_SAGRES": "correct",
+     "iri:http://example.org/ceos/Empresa_ENGEFORT": "correct",
+     "iri:http://example.org/ceos/Fraude_CARTEL_DO_ASFALTO": "correct",
+     "iri:http://example.org/ceos/Localidade_BRASILIA": "correct",
+     "iri:http://example.org/ceos/Noticia_CARTEL_DO_ASFALTO": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_MINISTERIO_DO_DESENVOLVIMENTO_REGIONAL": "incorrect",
+     "iri:http://example.org/ceos/OrgaoPublico_CODEVASF": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_CARTEL_DO_ASFALTO|iri:http://example.org/ceos/Localidade_BRASILIA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CARTEL_DO_ASFALTO|iri:http://example.org/ceos/OrgaoPublico_CODEVASF": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CARTEL_DO_ASFALTO|iri:http://example.org/ceos/Empresa_ENGEFORT": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CARTEL_DO_ASFALTO|iri:http://example.org/ceos/Empresa_SAGRES": "incorrect",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CARTEL_DO_ASFALTO|iri:http://example.org/ceos/OrgaoPublico_MINISTERIO_DO_DESENVOLVIMENTO_REGIONAL": "incorrect"
+    },
+    "overrides": {}
+   }
+  },
+  "268": {
+   "verdicts_nodes": {
+    "n:268:empresa:1": "correct",
+    "n:268:fraude:2": "correct",
+    "n:268:localidade:5": "correct",
+    "n:268:noticia:6": "correct",
+    "n:268:orgaopublico:0": "correct",
+    "n:268:pessoa:3": "correct",
+    "n:268:pessoa:7": "correct",
+    "n:268:role:4": "correct",
+    "n:268:role:8": "correct"
+   },
+   "verdicts_edges": {
+    "e:268:0": "correct",
+    "e:268:1": "correct",
+    "e:268:12": "correct",
+    "e:268:13": "incorrect",
+    "e:268:14": "incorrect",
+    "e:268:4": "correct",
+    "e:268:6": "correct",
+    "e:268:8": "correct",
+    "e:268:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "iri:http://example.org/ceos/Fraude_COMPRA_RESPIRADORES_SC": "correct",
+     "iri:http://example.org/ceos/Localidade_SANTA_CATARINA": "correct",
+     "iri:http://example.org/ceos/Noticia_CASO_7": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA": "correct",
+     "iri:http://example.org/ceos/Pessoa_ANDRE_MOTTA_RIBEIRO": "correct",
+     "iri:http://example.org/ceos/Pessoa_CARLOS_MOISES": "correct",
+     "iri:http://example.org/ceos/Role_CARLOS_MOISES": "correct",
+     "iri:http://example.org/ceos/Role_ANDRE_MOTTA_RIBEIRO": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_COMPRA_RESPIRADORES_SC|iri:http://example.org/ceos/OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_COMPRA_RESPIRADORES_SC|iri:http://example.org/ceos/Localidade_SANTA_CATARINA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_CARLOS_MOISES|iri:http://example.org/ceos/Role_CARLOS_MOISES": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_COMPRA_RESPIRADORES_SC|iri:http://example.org/ceos/Pessoa_CARLOS_MOISES": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_COMPRA_RESPIRADORES_SC|iri:http://example.org/ceos/Pessoa_ANDRE_MOTTA_RIBEIRO": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_CARLOS_MOISES|iri:http://example.org/ceos/OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ANDRE_MOTTA_RIBEIRO|iri:http://example.org/ceos/Role_ANDRE_MOTTA_RIBEIRO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ANDRE_MOTTA_RIBEIRO|iri:http://example.org/ceos/OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_COMPRA_RESPIRADORES_SC|iri:http://example.org/ceos/Empresa_VEIGAMED": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "485": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "767": {
+   "verdicts_nodes": {
+    "n:767:empresa:1": "correct",
+    "n:767:fraude:3": "incorrect",
+    "n:767:municipio:0": "correct",
+    "n:767:noticia:2": "correct",
+    "n:767:pessoa:5": "correct",
+    "n:767:role:4": "correct"
+   },
+   "verdicts_edges": {
+    "e:767:2": "correct",
+    "e:767:3": "correct",
+    "e:767:5": "correct",
+    "e:767:6": "correct",
+    "e:767:7": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:767:fraude:3": {
+     "label": "fraude na compra de 200 respiradores",
+     "mencaoOriginal": "fraudes na compra de respiradores para enfrentamento da pandemia do coronavírus (covid-19) no Estado",
+     "nomeNormalizado": "FRAUDES_NA_COMPRA_DE_RESPIRADORES_SC"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "iri:http://example.org/ceos/Fraude_OPERACAO_PLEUMON": "incorrect",
+     "iri:http://example.org/ceos/Municipio_SANTA_CATARINA": "correct",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_PLEUMON": "correct",
+     "iri:http://example.org/ceos/Pessoa_CARLOS_MOISES": "correct",
+     "iri:http://example.org/ceos/Role_CARLOS_MOISES": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_CARLOS_MOISES|iri:http://example.org/ceos/Municipio_SANTA_CATARINA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_OPERACAO_PLEUMON|iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_CARLOS_MOISES|iri:http://example.org/ceos/Role_CARLOS_MOISES": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_PLEUMON|iri:http://example.org/ceos/Pessoa_CARLOS_MOISES": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_OPERACAO_PLEUMON|iri:http://example.org/ceos/Municipio_SANTA_CATARINA": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_OPERACAO_PLEUMON": {
+      "label": "fraude na compra de 200 respiradores",
+      "mencaoOriginal": "fraudes na compra de respiradores para enfrentamento da pandemia do coronavírus (covid-19) no Estado",
+      "nomeNormalizado": "FRAUDES_NA_COMPRA_DE_RESPIRADORES_SC"
+     }
+    }
+   }
+  },
+  "569": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "764": {
+   "verdicts_nodes": {
+    "n:764:empresa:3": "correct",
+    "n:764:fraude:7": "correct",
+    "n:764:municipio:2": "correct",
+    "n:764:noticia:8": "correct",
+    "n:764:orgaopublico:0": "correct",
+    "n:764:pessoa:4": "correct",
+    "n:764:pessoa:6": "correct",
+    "n:764:role:1": "correct",
+    "n:764:role:5": "correct"
+   },
+   "verdicts_edges": {
+    "e:764:10": "incorrect",
+    "e:764:11": "correct",
+    "e:764:13": "correct",
+    "e:764:15": "correct",
+    "e:764:2": "correct",
+    "e:764:3": "correct",
+    "e:764:5": "correct",
+    "e:764:7": "correct",
+    "e:764:8": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_MICROMED_INFORMATICA": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_MICROMED": "correct",
+     "iri:http://example.org/ceos/Municipio_JOINVILLE": "correct",
+     "iri:http://example.org/ceos/Noticia_TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_ESTADUAL_DE_SAUDE_SC": "correct",
+     "iri:http://example.org/ceos/Pessoa_SOCIO_2_MICROMED": "correct",
+     "iri:http://example.org/ceos/Pessoa_SOCIO_1_MICROMED": "correct",
+     "iri:http://example.org/ceos/Role_SOCIO_2_MICROMED_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_SOCIO_1_MICROMED_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_MICROMED|iri:http://example.org/ceos/Municipio_JOINVILLE": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_SOCIO_1_MICROMED|iri:http://example.org/ceos/Role_SOCIO_1_MICROMED_ROLE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_MICROMED|iri:http://example.org/ceos/Pessoa_SOCIO_2_MICROMED": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_SOCIO_2_MICROMED|iri:http://example.org/ceos/Role_SOCIO_2_MICROMED_ROLE": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_MICROMED|iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_ESTADUAL_DE_SAUDE_SC": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_MICROMED|iri:http://example.org/ceos/Pessoa_SOCIO_1_MICROMED": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_SOCIO_1_MICROMED_ROLE|iri:http://example.org/ceos/Empresa_MICROMED_INFORMATICA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_SOCIO_2_MICROMED_ROLE|iri:http://example.org/ceos/Empresa_MICROMED_INFORMATICA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_LICITACAO_MICROMED|iri:http://example.org/ceos/Empresa_MICROMED_INFORMATICA": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "12": {
+   "verdicts_nodes": {
+    "n:12:empresa:8": "correct",
+    "n:12:fraude:5": "correct",
+    "n:12:municipio:0": "correct",
+    "n:12:noticia:4": "correct",
+    "n:12:orgaopublico:6": "correct",
+    "n:12:pessoa:3": "correct",
+    "n:12:pessoa:7": "correct",
+    "n:12:role:1": "correct",
+    "n:12:role:2": "correct"
+   },
+   "verdicts_edges": {
+    "e:12:1": "correct",
+    "e:12:11": "correct",
+    "e:12:12": "correct",
+    "e:12:14": "correct",
+    "e:12:3": "correct",
+    "e:12:4": "correct",
+    "e:12:5": "correct",
+    "e:12:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_CONSULTORIA_ORLEANS": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_ORLEANS": "correct",
+     "iri:http://example.org/ceos/Municipio_ORLEANS": "correct",
+     "iri:http://example.org/ceos/Noticia_FRAUDE_EM_LICITACAO_ORLEANS": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_ORLEANS": "correct",
+     "iri:http://example.org/ceos/Pessoa_EMPRESARIO_ORLEANS": "correct",
+     "iri:http://example.org/ceos/Pessoa_EX_SECRETARIO_ORLEANS": "correct",
+     "iri:http://example.org/ceos/Role_EX_SECRETARIO_ORLEANS": "correct",
+     "iri:http://example.org/ceos/Role_EMPRESARIO_ORLEANS": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_EX_SECRETARIO_ORLEANS|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_ORLEANS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_EMPRESARIO_ORLEANS|iri:http://example.org/ceos/Empresa_CONSULTORIA_ORLEANS": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_EX_SECRETARIO_ORLEANS|iri:http://example.org/ceos/Role_EX_SECRETARIO_ORLEANS": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_EMPRESARIO_ORLEANS|iri:http://example.org/ceos/Role_EMPRESARIO_ORLEANS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_ORLEANS|iri:http://example.org/ceos/Pessoa_EMPRESARIO_ORLEANS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_ORLEANS|iri:http://example.org/ceos/Pessoa_EX_SECRETARIO_ORLEANS": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_ORLEANS|iri:http://example.org/ceos/Empresa_CONSULTORIA_ORLEANS": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_ORLEANS|iri:http://example.org/ceos/Municipio_ORLEANS": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "171": {
+   "verdicts_nodes": {
+    "n:171:empresa:2": "correct",
+    "n:171:fraude:3": "correct",
+    "n:171:municipio:4": "correct",
+    "n:171:noticia:1": "correct",
+    "n:171:orgaopublico:0": "correct",
+    "n:171:pessoa:5": "correct",
+    "n:171:role:6": "correct"
+   },
+   "verdicts_edges": {
+    "e:171:0": "correct",
+    "e:171:1": "correct",
+    "e:171:2": "correct",
+    "e:171:5": "correct",
+    "e:171:7": "correct",
+    "e:171:8": "correct"
+   },
+   "added_nodes": [
+    {
+     "id": "fn:171:mwxqfzxp491",
+     "label": "mensageiro (funcionário da empresa serrana)",
+     "mencaoOriginal": "mensageiro (funcionário da empresa serrana)",
+     "nomeNormalizado": "MENSAGEIRO_FUNCIONARIO_DA_EMPRESA_SERRANA",
+     "origin": "fn",
+     "statusPessoa": "fr:Investigado",
+     "type": "fr:Pessoa"
+    }
+   ],
+   "added_edges": [
+    {
+     "id": "fn:171:e:mwxqh6tx9510",
+     "o": "fn:171:mwxqfzxp491",
+     "o_key": "id:fn:171:mwxqfzxp491",
+     "origin": "fn",
+     "p": "fr:envolvePessoa",
+     "s": "n:171:fraude:3",
+     "s_key": "iri:http://example.org/ceos/Fraude_CORRUPCAO_TRES_BARRAS"
+    }
+   ],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_SERRANA_ENGENHARIA": "correct",
+     "iri:http://example.org/ceos/Fraude_CORRUPCAO_TRES_BARRAS": "correct",
+     "iri:http://example.org/ceos/Municipio_TRES_BARRAS": "correct",
+     "iri:http://example.org/ceos/Noticia_OSTJ_NEGOU_HABEAS_CORPUS_DE_LUIZ_DIVONSIR_SHIMOGUIRI": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_SAMASA_TRES_BARRAS": "correct",
+     "iri:http://example.org/ceos/Pessoa_LUIZ_DIVONSIR_SHIMOGUIRI": "correct",
+     "iri:http://example.org/ceos/Role_LUIZ_DIVONSIR_SHIMOGUIRI_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_LUIZ_DIVONSIR_SHIMOGUIRI_ROLE|iri:http://example.org/ceos/Municipio_TRES_BARRAS": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CORRUPCAO_TRES_BARRAS|iri:http://example.org/ceos/Empresa_SERRANA_ENGENHARIA": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_CORRUPCAO_TRES_BARRAS|iri:http://example.org/ceos/Municipio_TRES_BARRAS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CORRUPCAO_TRES_BARRAS|iri:http://example.org/ceos/Pessoa_LUIZ_DIVONSIR_SHIMOGUIRI": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_LUIZ_DIVONSIR_SHIMOGUIRI|iri:http://example.org/ceos/Role_LUIZ_DIVONSIR_SHIMOGUIRI_ROLE": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CORRUPCAO_TRES_BARRAS|iri:http://example.org/ceos/OrgaoPublico_SAMASA_TRES_BARRAS": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "712": {
+   "verdicts_nodes": {
+    "n:712:empresa:11": "correct",
+    "n:712:empresa:3": "incorrect",
+    "n:712:fraude:12": "correct",
+    "n:712:municipio:9": "correct",
+    "n:712:noticia:10": "correct",
+    "n:712:orgaopublico:4": "correct",
+    "n:712:orgaopublico:7": "correct",
+    "n:712:pessoa:0": "correct",
+    "n:712:pessoa:1": "correct",
+    "n:712:pessoa:15": "correct",
+    "n:712:pessoa:2": "correct",
+    "n:712:pessoa:5": "correct",
+    "n:712:pessoa:6": "correct",
+    "n:712:pessoa:8": "correct",
+    "n:712:role:13": "correct",
+    "n:712:role:14": "correct",
+    "n:712:role:16": "correct",
+    "n:712:role:17": "correct",
+    "n:712:role:18": "correct",
+    "n:712:role:19": "correct"
+   },
+   "verdicts_edges": {
+    "e:712:0": "incorrect",
+    "e:712:10": "correct",
+    "e:712:12": "correct",
+    "e:712:13": "correct",
+    "e:712:15": "correct",
+    "e:712:16": "correct",
+    "e:712:18": "correct",
+    "e:712:19": "correct",
+    "e:712:2": "correct",
+    "e:712:22": "correct",
+    "e:712:23": "correct",
+    "e:712:25": "incorrect",
+    "e:712:28": "correct",
+    "e:712:29": "correct",
+    "e:712:3": "correct",
+    "e:712:31": "correct",
+    "e:712:34": "correct",
+    "e:712:35": "correct",
+    "e:712:37": "correct",
+    "e:712:4": "correct",
+    "e:712:6": "correct",
+    "e:712:7": "correct",
+    "e:712:8": "correct",
+    "e:712:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:712:fraude:12": {
+     "label": "esquema de beneficiamento ilícito da Amazon Fort",
+     "mencaoOriginal": "suposto esquema de beneficiamento ilícito",
+     "nomeNormalizado": "ESQUEMA_BENEFICIAMENTO_ILICITO_AMAZON_FORT",
+     "trechoOrigem": "foi criado um esquema de beneficiamento ilícito através da contratação e da manutenção da empresa Amazon Fort no serviço de coleta de lixo de Florianópolis"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_AMAZON_FORT": "correct",
+     "iri:http://example.org/ceos/Empresa_INSTITUTO_BEM_POSSIVEL": "incorrect",
+     "iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO": "correct",
+     "iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_PRESSAGIO": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_FLORIANOPOLIS": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_COMCAP": "correct",
+     "iri:http://example.org/ceos/Pessoa_LUCAS_BARROS_ARRUDA": "correct",
+     "iri:http://example.org/ceos/Pessoa_GILLIARD_OSMAR_DOS_SANTOS": "correct",
+     "iri:http://example.org/ceos/Pessoa_IURI_DANIEL_FARIA": "correct",
+     "iri:http://example.org/ceos/Pessoa_FABIO_BRAGA": "correct",
+     "iri:http://example.org/ceos/Pessoa_EDMILSON_CARLOS_PEREIRA_JUNIOR": "correct",
+     "iri:http://example.org/ceos/Pessoa_CARLOS_GILBERTO_XAVIER": "correct",
+     "iri:http://example.org/ceos/Pessoa_SAMANTHA_BROSE": "correct",
+     "iri:http://example.org/ceos/Role_ARRUDA": "correct",
+     "iri:http://example.org/ceos/Role_FARIA": "correct",
+     "iri:http://example.org/ceos/Role_GILLIARD": "correct",
+     "iri:http://example.org/ceos/Role_SAMANTHA": "correct",
+     "iri:http://example.org/ceos/Role_BRAGA": "correct",
+     "iri:http://example.org/ceos/Role_ED_PEREIRA": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GILLIARD|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_FLORIANOPOLIS": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_SAMANTHA|iri:http://example.org/ceos/Pessoa_EDMILSON_CARLOS_PEREIRA_JUNIOR": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_IURI_DANIEL_FARIA|iri:http://example.org/ceos/Role_FARIA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_FARIA|iri:http://example.org/ceos/Pessoa_CARLOS_GILBERTO_XAVIER": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_EDMILSON_CARLOS_PEREIRA_JUNIOR|iri:http://example.org/ceos/Role_ED_PEREIRA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/OrgaoPublico_COMCAP": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Pessoa_GILLIARD_OSMAR_DOS_SANTOS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ARRUDA|iri:http://example.org/ceos/OrgaoPublico_COMCAP": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Pessoa_EDMILSON_CARLOS_PEREIRA_JUNIOR": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_BRAGA|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_FLORIANOPOLIS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Pessoa_CARLOS_GILBERTO_XAVIER": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Empresa_INSTITUTO_BEM_POSSIVEL": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Pessoa_FABIO_BRAGA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_LUCAS_BARROS_ARRUDA|iri:http://example.org/ceos/Role_ARRUDA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_GILLIARD_OSMAR_DOS_SANTOS|iri:http://example.org/ceos/Role_GILLIARD": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Pessoa_LUCAS_BARROS_ARRUDA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Pessoa_IURI_DANIEL_FARIA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_SAMANTHA_BROSE|iri:http://example.org/ceos/Role_SAMANTHA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_FLORIANOPOLIS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Pessoa_SAMANTHA_BROSE": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Empresa_AMAZON_FORT": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ED_PEREIRA|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_FLORIANOPOLIS": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_FABIO_BRAGA|iri:http://example.org/ceos/Role_BRAGA": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO|iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_OPERACAO_PRESSAGIO": {
+      "label": "esquema de beneficiamento ilícito da Amazon Fort",
+      "mencaoOriginal": "suposto esquema de beneficiamento ilícito",
+      "nomeNormalizado": "ESQUEMA_BENEFICIAMENTO_ILICITO_AMAZON_FORT",
+      "trechoOrigem": "foi criado um esquema de beneficiamento ilícito através da contratação e da manutenção da empresa Amazon Fort no serviço de coleta de lixo de Florianópolis"
+     }
+    }
+   }
+  },
+  "788": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "751": {
+   "verdicts_nodes": {
+    "n:751:empresa:3": "correct",
+    "n:751:fraude:7": "correct",
+    "n:751:municipio:5": "incorrect",
+    "n:751:noticia:4": "correct",
+    "n:751:orgaopublico:1": "correct",
+    "n:751:orgaopublico:8": "correct",
+    "n:751:pessoa:0": "correct",
+    "n:751:pessoa:2": "correct",
+    "n:751:role:6": "correct",
+    "n:751:role:9": "correct"
+   },
+   "verdicts_edges": {
+    "e:751:1": "correct",
+    "e:751:12": "correct",
+    "e:751:15": "correct",
+    "e:751:2": "correct",
+    "e:751:3": "correct",
+    "e:751:5": "correct",
+    "e:751:7": "incorrect",
+    "e:751:8": "correct",
+    "e:751:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_RESPIRADORES": "correct",
+     "iri:http://example.org/ceos/Municipio_SAO_FRANCISCO_DO_SUL": "incorrect",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_POLICIAL_NO_FIM_DE_SEMANA_DENTRO_DO_CENTRO_ADMINISTRATIVO": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_CASA_CIVIL_SC": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_GOV_SC": "correct",
+     "iri:http://example.org/ceos/Pessoa_HELTON_ZEFERINO": "correct",
+     "iri:http://example.org/ceos/Pessoa_DOUGLAS_BORBA": "correct",
+     "iri:http://example.org/ceos/Role_HELTON_ZEFERINO_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_DOUGLAS_BORBA_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_RESPIRADORES|iri:http://example.org/ceos/OrgaoPublico_GOV_SC": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_HELTON_ZEFERINO_ROLE|iri:http://example.org/ceos/OrgaoPublico_GOV_SC": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_RESPIRADORES|iri:http://example.org/ceos/Pessoa_HELTON_ZEFERINO": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_RESPIRADORES|iri:http://example.org/ceos/Pessoa_DOUGLAS_BORBA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_RESPIRADORES|iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_DOUGLAS_BORBA|iri:http://example.org/ceos/Role_DOUGLAS_BORBA_ROLE": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_RESPIRADORES|iri:http://example.org/ceos/Municipio_SAO_FRANCISCO_DO_SUL": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_HELTON_ZEFERINO|iri:http://example.org/ceos/Role_HELTON_ZEFERINO_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_DOUGLAS_BORBA_ROLE|iri:http://example.org/ceos/OrgaoPublico_CASA_CIVIL_SC": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "875": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "203": {
+   "verdicts_nodes": {
+    "n:203:empresa:2": "correct",
+    "n:203:fraude:4": "incorrect",
+    "n:203:municipio:0": "correct",
+    "n:203:municipio:1": "correct",
+    "n:203:noticia:3": "correct"
+   },
+   "verdicts_edges": {
+    "e:203:0": "correct",
+    "e:203:1": "correct",
+    "e:203:2": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:203:fraude:4": {
+     "label": "fraude em licitações de software de gestão da saúde",
+     "mencaoOriginal": "fraude em licitações para contratos de uso de software de gestão da saúde em municípios catarinenses",
+     "nomeNormalizado": "FRAUDE_LICITACOES_SOFTWARE_SAUDE_SC"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_CELK_SISTEMAS": "correct",
+     "iri:http://example.org/ceos/Fraude_OPERACAO_CONTROL_C": "incorrect",
+     "iri:http://example.org/ceos/Municipio_SANTA_CATARINA": "correct",
+     "iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_CONTROL_C": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_OPERACAO_CONTROL_C|iri:http://example.org/ceos/Municipio_SANTA_CATARINA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_OPERACAO_CONTROL_C|iri:http://example.org/ceos/Empresa_CELK_SISTEMAS": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_OPERACAO_CONTROL_C|iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_OPERACAO_CONTROL_C": {
+      "label": "fraude em licitações de software de gestão da saúde",
+      "mencaoOriginal": "fraude em licitações para contratos de uso de software de gestão da saúde em municípios catarinenses",
+      "nomeNormalizado": "FRAUDE_LICITACOES_SOFTWARE_SAUDE_SC"
+     }
+    }
+   }
+  },
+  "839": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "798": {
+   "verdicts_nodes": {
+    "n:798:empresa:1": "correct",
+    "n:798:fraude:4": "correct",
+    "n:798:noticia:0": "correct",
+    "n:798:pessoa:3": "correct",
+    "n:798:role:2": "correct"
+   },
+   "verdicts_edges": {
+    "e:798:1": "correct",
+    "e:798:3": "correct",
+    "e:798:6": "correct",
+    "e:798:7": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_SAO_PAULO_FC": "correct",
+     "iri:http://example.org/ceos/Fraude_SMURFING_SAO_PAULO": "correct",
+     "iri:http://example.org/ceos/Noticia_CASARES_INVESTIGADO_POLICIA_CIVIL": "correct",
+     "iri:http://example.org/ceos/Pessoa_JULIO_CASARES": "correct",
+     "iri:http://example.org/ceos/Role_CASARES": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JULIO_CASARES|iri:http://example.org/ceos/Role_CASARES": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_SMURFING_SAO_PAULO|iri:http://example.org/ceos/Pessoa_JULIO_CASARES": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SMURFING_SAO_PAULO|iri:http://example.org/ceos/Empresa_SAO_PAULO_FC": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_CASARES|iri:http://example.org/ceos/Empresa_SAO_PAULO_FC": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "874": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "373": {
+   "verdicts_nodes": {
+    "n:373:empresa:5": "correct",
+    "n:373:fraude:7": "correct",
+    "n:373:municipio:0": "correct",
+    "n:373:noticia:6": "correct",
+    "n:373:orgaopublico:1": "correct",
+    "n:373:pessoa:3": "correct",
+    "n:373:pessoa:8": "correct",
+    "n:373:role:2": "correct",
+    "n:373:role:4": "correct"
+   },
+   "verdicts_edges": {
+    "e:373:1": "correct",
+    "e:373:12": "correct",
+    "e:373:14": "correct",
+    "e:373:2": "incorrect",
+    "e:373:3": "correct",
+    "e:373:4": "correct",
+    "e:373:5": "incorrect",
+    "e:373:6": "correct",
+    "e:373:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_CETENCO_ENGENHARIA": "correct",
+     "iri:http://example.org/ceos/Fraude_IRREGULARIDADES_OBRA_SC_108": "correct",
+     "iri:http://example.org/ceos/Municipio_BLUMENAU": "correct",
+     "iri:http://example.org/ceos/Noticia_RETOMADA_OBRAS_SC_108": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA": "correct",
+     "iri:http://example.org/ceos/Pessoa_THIAGO_VIEIRA": "correct",
+     "iri:http://example.org/ceos/Pessoa_CARLOS_MOISES": "correct",
+     "iri:http://example.org/ceos/Role_THIAGO_VIEIRA": "correct",
+     "iri:http://example.org/ceos/Role_CARLOS_MOISES": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_THIAGO_VIEIRA|iri:http://example.org/ceos/OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_IRREGULARIDADES_OBRA_SC_108|iri:http://example.org/ceos/Municipio_BLUMENAU": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_CARLOS_MOISES|iri:http://example.org/ceos/Role_CARLOS_MOISES": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_IRREGULARIDADES_OBRA_SC_108|iri:http://example.org/ceos/Pessoa_CARLOS_MOISES": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_CARLOS_MOISES|iri:http://example.org/ceos/OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_THIAGO_VIEIRA|iri:http://example.org/ceos/Role_THIAGO_VIEIRA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_IRREGULARIDADES_OBRA_SC_108|iri:http://example.org/ceos/Pessoa_THIAGO_VIEIRA": "incorrect",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_IRREGULARIDADES_OBRA_SC_108|iri:http://example.org/ceos/OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_IRREGULARIDADES_OBRA_SC_108|iri:http://example.org/ceos/Empresa_CETENCO_ENGENHARIA": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "439": {
+   "verdicts_nodes": {
+    "n:439:empresa:4": "correct",
+    "n:439:fraude:8": "correct",
+    "n:439:municipio:6": "correct",
+    "n:439:noticia:3": "correct",
+    "n:439:orgaopublico:5": "correct",
+    "n:439:orgaopublico:9": "correct",
+    "n:439:pessoa:1": "correct",
+    "n:439:pessoa:7": "correct",
+    "n:439:role:0": "correct",
+    "n:439:role:2": "correct"
+   },
+   "verdicts_edges": {
+    "e:439:0": "correct",
+    "e:439:10": "correct",
+    "e:439:12": "correct",
+    "e:439:13": "correct",
+    "e:439:14": "correct",
+    "e:439:15": "correct",
+    "e:439:17": "correct",
+    "e:439:2": "correct",
+    "e:439:5": "incorrect",
+    "e:439:7": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_EMPRESA_DE_LIMPEZA": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_GUARUJA": "correct",
+     "iri:http://example.org/ceos/Municipio_GUARUJA": "correct",
+     "iri:http://example.org/ceos/Noticia_PCC_MILICIA_GUARUJA": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_DE_GUARUJA": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_CÂMARA_DE_VEREADORES_GUARUJA": "correct",
+     "iri:http://example.org/ceos/Pessoa_LIDER_PCC": "correct",
+     "iri:http://example.org/ceos/Pessoa_CLAUDIO_FERNANDO_DE_AGUIAR": "correct",
+     "iri:http://example.org/ceos/Role_LIDER_PCC": "correct",
+     "iri:http://example.org/ceos/Role_AGUIAR": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_CLAUDIO_FERNANDO_DE_AGUIAR|iri:http://example.org/ceos/Role_AGUIAR": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_LIDER_PCC|iri:http://example.org/ceos/Empresa_EMPRESA_DE_LIMPEZA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_GUARUJA|iri:http://example.org/ceos/Pessoa_LIDER_PCC": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_GUARUJA|iri:http://example.org/ceos/Pessoa_CLAUDIO_FERNANDO_DE_AGUIAR": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_LIDER_PCC|iri:http://example.org/ceos/Role_LIDER_PCC": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_GUARUJA|iri:http://example.org/ceos/Municipio_GUARUJA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_GUARUJA|iri:http://example.org/ceos/OrgaoPublico_CÂMARA_DE_VEREADORES_GUARUJA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_GUARUJA|iri:http://example.org/ceos/OrgaoPublico_PREFEITURA_DE_GUARUJA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_AGUIAR|iri:http://example.org/ceos/Empresa_EMPRESA_DE_LIMPEZA": "incorrect",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_GUARUJA|iri:http://example.org/ceos/Empresa_EMPRESA_DE_LIMPEZA": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "724": {
+   "verdicts_nodes": {
+    "n:724:empresa:1": "correct",
+    "n:724:fraude:9": "incorrect",
+    "n:724:municipio:0": "correct",
+    "n:724:municipio:10": "correct",
+    "n:724:municipio:11": "correct",
+    "n:724:municipio:2": "correct",
+    "n:724:municipio:3": "correct",
+    "n:724:municipio:5": "correct",
+    "n:724:municipio:6": "correct",
+    "n:724:municipio:7": "correct",
+    "n:724:municipio:8": "correct",
+    "n:724:noticia:4": "correct"
+   },
+   "verdicts_edges": {
+    "e:724:0": "correct",
+    "e:724:10": "incorrect",
+    "e:724:11": "incorrect",
+    "e:724:13": "incorrect",
+    "e:724:16": "correct",
+    "e:724:17": "incorrect",
+    "e:724:21": "incorrect",
+    "e:724:3": "incorrect",
+    "e:724:7": "incorrect",
+    "e:724:8": "incorrect"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:724:fraude:9": {
+     "label": "esquema de pirâmide financeira com cotas imobiliárias",
+     "mencaoOriginal": "esquema de pirâmide financeira",
+     "nomeNormalizado": "ESQUEMA_PIRAMIDE_FINANCEIRA_COTAS_IMOBILIARIAS",
+     "tipoFraude": "OutroTipo"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_VR_BRASIL": "correct",
+     "iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS": "incorrect",
+     "iri:http://example.org/ceos/Municipio_CAMPOS_NOVOS": "correct",
+     "iri:http://example.org/ceos/Municipio_ITAPEMA": "correct",
+     "iri:http://example.org/ceos/Municipio_PALHOCA": "correct",
+     "iri:http://example.org/ceos/Municipio_GOVERNADOR_CELSO_RAMOS": "correct",
+     "iri:http://example.org/ceos/Municipio_BALNEARIO_CAMBORIU": "correct",
+     "iri:http://example.org/ceos/Municipio_JOINVILLE": "correct",
+     "iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "iri:http://example.org/ceos/Municipio_SAO_JOSE": "correct",
+     "iri:http://example.org/ceos/Municipio_PORTO_BELO": "correct",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Municipio_SAO_JOSE": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Municipio_PALHOCA": "incorrect",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Municipio_CAMPOS_NOVOS": "incorrect",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Municipio_PORTO_BELO": "incorrect",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Empresa_VR_BRASIL": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Municipio_GOVERNADOR_CELSO_RAMOS": "incorrect",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Municipio_JOINVILLE": "incorrect",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Municipio_ITAPEMA": "incorrect",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Municipio_BALNEARIO_CAMBORIU": "incorrect",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS|iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "incorrect"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_PIRAMIDE_SOBRE_RODAS": {
+      "label": "esquema de pirâmide financeira com cotas imobiliárias",
+      "mencaoOriginal": "esquema de pirâmide financeira",
+      "nomeNormalizado": "ESQUEMA_PIRAMIDE_FINANCEIRA_COTAS_IMOBILIARIAS",
+      "tipoFraude": "OutroTipo"
+     }
+    }
+   }
+  },
+  "688": {
+   "verdicts_nodes": {
+    "n:688:fraude:0": "incorrect",
+    "n:688:municipio:1": "correct",
+    "n:688:pessoa:2": "correct",
+    "n:688:noticia:3": "correct",
+    "n:688:role:4": "correct",
+    "n:688:empresa:5": "correct"
+   },
+   "verdicts_edges": {
+    "e:688:1": "correct",
+    "e:688:2": "correct",
+    "e:688:3": "correct",
+    "e:688:5": "correct",
+    "e:688:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:688:fraude:0": {
+     "label": "golpe com criptomoedas e NFTs",
+     "mencaoOriginal": "golpes ao sistema financeiro através de criptomoedas e NFTs (Tokens Não-Fungíveis)",
+     "nomeNormalizado": "GOLPE_CRIPTOMOEDAS_NFTS",
+     "tipoFraude": "FraudeBancaria"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Fraude_OPERACAO_FAST": "incorrect",
+     "iri:http://example.org/ceos/Municipio_BALNEARIO_CAMBORIU": "correct",
+     "iri:http://example.org/ceos/Pessoa_ALLAN_BARROS": "correct",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_FAST_FRAUDE_CRIPTOMOEDAS": "correct",
+     "iri:http://example.org/ceos/Role_ALLAN_BARROS_ROLE": "correct",
+     "iri:http://example.org/ceos/Empresa_UNIMETAVERSO": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_OPERACAO_FAST|iri:http://example.org/ceos/Empresa_UNIMETAVERSO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ALLAN_BARROS|iri:http://example.org/ceos/Role_ALLAN_BARROS_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ALLAN_BARROS_ROLE|iri:http://example.org/ceos/Empresa_UNIMETAVERSO": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_FAST|iri:http://example.org/ceos/Pessoa_ALLAN_BARROS": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_OPERACAO_FAST|iri:http://example.org/ceos/Municipio_BALNEARIO_CAMBORIU": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_OPERACAO_FAST": {
+      "label": "golpe com criptomoedas e NFTs",
+      "mencaoOriginal": "golpes ao sistema financeiro através de criptomoedas e NFTs (Tokens Não-Fungíveis)",
+      "nomeNormalizado": "GOLPE_CRIPTOMOEDAS_NFTS",
+      "tipoFraude": "FraudeBancaria"
+     }
+    }
+   }
+  },
+  "869": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "715": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "777": {
+   "verdicts_nodes": {
+    "n:777:noticia:0": "correct",
+    "n:777:municipio:1": "correct",
+    "n:777:orgaopublico:2": "correct",
+    "n:777:empresa:3": "correct",
+    "n:777:fraude:4": "correct"
+   },
+   "verdicts_edges": {
+    "e:777:0": "correct",
+    "e:777:3": "correct",
+    "e:777:4": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Noticia_CONSORCIO_TRIX_INFRACON_PARALISA_OBRAS": "correct",
+     "iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_CASAN": "correct",
+     "iri:http://example.org/ceos/Empresa_CONSORCIO_TRIX_INFRACON": "correct",
+     "iri:http://example.org/ceos/Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX|iri:http://example.org/ceos/Municipio_FLORIANOPOLIS": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX|iri:http://example.org/ceos/Empresa_CONSORCIO_TRIX_INFRACON": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX|iri:http://example.org/ceos/OrgaoPublico_CASAN": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "205": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "222": {
+   "verdicts_nodes": {
+    "n:222:fraude:0": "incorrect",
+    "n:222:empresa:1": "correct",
+    "n:222:noticia:2": "correct",
+    "n:222:municipio:3": "correct",
+    "n:222:pessoa:4": "correct",
+    "n:222:role:5": "correct"
+   },
+   "verdicts_edges": {
+    "e:222:0": "correct",
+    "e:222:2": "correct",
+    "e:222:4": "correct",
+    "e:222:6": "correct",
+    "e:222:8": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:222:fraude:0": {
+     "label": "golpe imobiliário com falsos financiamentos",
+     "mencaoOriginal": "aplicou vários golpes",
+     "nomeNormalizado": "GOLPE_IMOBILIARIO_FALSOS_FINANCIAMENTOS",
+     "tipoFraude": "OutroTipo"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Fraude_GOLPE_IMOBILIARIO": "incorrect",
+     "iri:http://example.org/ceos/Empresa_CONCEITO_IMOBILIARIO": "correct",
+     "iri:http://example.org/ceos/Noticia_GOLPE_IMOBILIARIA_JARAGUA_DO_SUL": "correct",
+     "iri:http://example.org/ceos/Municipio_JARAGUA_DO_SUL": "correct",
+     "iri:http://example.org/ceos/Pessoa_SCHIRLEI_SEBASTIANA": "correct",
+     "iri:http://example.org/ceos/Role_SCHIRLEI_SEBASTIANA_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_SCHIRLEI_SEBASTIANA_ROLE|iri:http://example.org/ceos/Empresa_CONCEITO_IMOBILIARIO": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_GOLPE_IMOBILIARIO|iri:http://example.org/ceos/Empresa_CONCEITO_IMOBILIARIO": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_GOLPE_IMOBILIARIO|iri:http://example.org/ceos/Pessoa_SCHIRLEI_SEBASTIANA": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_GOLPE_IMOBILIARIO|iri:http://example.org/ceos/Municipio_JARAGUA_DO_SUL": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_SCHIRLEI_SEBASTIANA|iri:http://example.org/ceos/Role_SCHIRLEI_SEBASTIANA_ROLE": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_GOLPE_IMOBILIARIO": {
+      "label": "golpe imobiliário com falsos financiamentos",
+      "mencaoOriginal": "aplicou vários golpes",
+      "nomeNormalizado": "GOLPE_IMOBILIARIO_FALSOS_FINANCIAMENTOS",
+      "tipoFraude": "OutroTipo"
+     }
+    }
+   }
+  },
+  "130": {
+   "verdicts_nodes": {
+    "n:130:pessoa:0": "correct",
+    "n:130:orgaopublico:1": "correct",
+    "n:130:orgaopublico:2": "correct",
+    "n:130:pessoa:3": "correct",
+    "n:130:empresa:4": "correct",
+    "n:130:empresa:5": "correct",
+    "n:130:empresa:6": "correct",
+    "n:130:pessoa:7": "correct",
+    "n:130:role:8": "correct",
+    "n:130:orgaopublico:9": "correct",
+    "n:130:role:10": "correct",
+    "n:130:fraude:11": "correct",
+    "n:130:role:12": "correct",
+    "n:130:noticia:13": "correct",
+    "n:130:empresa:14": "correct"
+   },
+   "verdicts_edges": {
+    "e:130:0": "correct",
+    "e:130:1": "correct",
+    "e:130:3": "correct",
+    "e:130:4": "incorrect",
+    "e:130:5": "correct",
+    "e:130:10": "correct",
+    "e:130:12": "correct",
+    "e:130:13": "correct",
+    "e:130:14": "correct",
+    "e:130:18": "correct",
+    "e:130:20": "correct",
+    "e:130:21": "correct",
+    "e:130:22": "correct",
+    "e:130:23": "correct",
+    "e:130:24": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Pessoa_HELTON_ZEFERINO": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_CGE": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_CASA_CIVIL": "correct",
+     "iri:http://example.org/ceos/Pessoa_DOUGLAS_BORBA": "correct",
+     "iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "iri:http://example.org/ceos/Empresa_TS_ELETRONIC": "correct",
+     "iri:http://example.org/ceos/Empresa_MMJS": "correct",
+     "iri:http://example.org/ceos/Pessoa_ANDRE_MOTTA_RIBEIRO": "correct",
+     "iri:http://example.org/ceos/Role_ANDRE_MOTTA_RIBEIRO_ROLE": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_DE_SAUDE": "correct",
+     "iri:http://example.org/ceos/Role_HELTON_ZEFERINO_ROLE": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES": "correct",
+     "iri:http://example.org/ceos/Role_DOUGLAS_BORBA_ROLE": "correct",
+     "iri:http://example.org/ceos/Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU": "correct",
+     "iri:http://example.org/ceos/Empresa_REMOCENTER": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES|iri:http://example.org/ceos/Empresa_VEIGAMED": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES|iri:http://example.org/ceos/Empresa_TS_ELETRONIC": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_HELTON_ZEFERINO_ROLE|iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_DE_SAUDE": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES|iri:http://example.org/ceos/OrgaoPublico_CGE": "incorrect",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES|iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_DE_SAUDE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_DOUGLAS_BORBA_ROLE|iri:http://example.org/ceos/OrgaoPublico_CASA_CIVIL": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES|iri:http://example.org/ceos/Pessoa_HELTON_ZEFERINO": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES|iri:http://example.org/ceos/Pessoa_DOUGLAS_BORBA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_DOUGLAS_BORBA|iri:http://example.org/ceos/Role_DOUGLAS_BORBA_ROLE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES|iri:http://example.org/ceos/Pessoa_ANDRE_MOTTA_RIBEIRO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ANDRE_MOTTA_RIBEIRO_ROLE|iri:http://example.org/ceos/OrgaoPublico_SECRETARIA_DE_SAUDE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ANDRE_MOTTA_RIBEIRO|iri:http://example.org/ceos/Role_ANDRE_MOTTA_RIBEIRO_ROLE": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES|iri:http://example.org/ceos/Empresa_MMJS": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES|iri:http://example.org/ceos/Empresa_REMOCENTER": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_HELTON_ZEFERINO|iri:http://example.org/ceos/Role_HELTON_ZEFERINO_ROLE": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "810": {
+   "verdicts_nodes": {},
+   "verdicts_edges": {},
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": false,
+   "estavel": {
+    "verdicts_nodes": {},
+    "verdicts_edges": {},
+    "overrides": {}
+   }
+  },
+  "1004": {
+   "verdicts_nodes": {
+    "n:1004:empresa:0": "correct",
+    "n:1004:empresa:1": "correct",
+    "n:1004:fraude:2": "correct",
+    "n:1004:noticia:3": "correct",
+    "n:1004:pessoa:4": "correct",
+    "n:1004:pessoa:5": "correct",
+    "n:1004:pessoa:6": "correct",
+    "n:1004:role:7": "correct",
+    "n:1004:role:8": "correct",
+    "n:1004:role:9": "correct"
+   },
+   "verdicts_edges": {
+    "e:1004:0": "correct",
+    "e:1004:1": "incorrect",
+    "e:1004:2": "incorrect",
+    "e:1004:3": "incorrect",
+    "e:1004:4": "incorrect",
+    "e:1004:12": "correct",
+    "e:1004:13": "correct",
+    "e:1004:14": "correct",
+    "e:1004:15": "correct",
+    "e:1004:16": "correct",
+    "e:1004:17": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "iri:http://example.org/ceos/Empresa_GRUPO_FICTOR": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER": "correct",
+     "iri:http://example.org/ceos/Noticia_JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA": "correct",
+     "iri:http://example.org/ceos/Pessoa_LUIZ_PHILLIPPE_GOMES_RUBINI": "correct",
+     "iri:http://example.org/ceos/Pessoa_RAFAEL_PAIXAO_FERREIRA_GIUSEPPE": "correct",
+     "iri:http://example.org/ceos/Pessoa_RAFAEL_RIBEIRO_LEITE_DE_GOIS": "correct",
+     "iri:http://example.org/ceos/Role_GIUSEPPE": "correct",
+     "iri:http://example.org/ceos/Role_GOIS": "correct",
+     "iri:http://example.org/ceos/Role_RUBINI": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER|iri:http://example.org/ceos/Empresa_GRUPO_FICTOR": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER|iri:http://example.org/ceos/Pessoa_LUIZ_PHILLIPPE_GOMES_RUBINI": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER|iri:http://example.org/ceos/Pessoa_RAFAEL_PAIXAO_FERREIRA_GIUSEPPE": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER|iri:http://example.org/ceos/Pessoa_RAFAEL_RIBEIRO_LEITE_DE_GOIS": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_LUIZ_PHILLIPPE_GOMES_RUBINI|iri:http://example.org/ceos/Role_RUBINI": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_RAFAEL_PAIXAO_FERREIRA_GIUSEPPE|iri:http://example.org/ceos/Role_GIUSEPPE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_RAFAEL_RIBEIRO_LEITE_DE_GOIS|iri:http://example.org/ceos/Role_GOIS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GIUSEPPE|iri:http://example.org/ceos/Empresa_GRUPO_FICTOR": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GOIS|iri:http://example.org/ceos/Empresa_GRUPO_FICTOR": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_RUBINI|iri:http://example.org/ceos/Empresa_GRUPO_FICTOR": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1011": {
+   "verdicts_nodes": {
+    "n:1011:empresa:0": "correct",
+    "n:1011:empresa:1": "correct",
+    "n:1011:empresa:2": "correct",
+    "n:1011:empresa:3": "correct",
+    "n:1011:fraude:4": "correct",
+    "n:1011:noticia:5": "correct",
+    "n:1011:pessoa:6": "correct",
+    "n:1011:pessoa:7": "correct",
+    "n:1011:pessoa:8": "correct",
+    "n:1011:pessoa:9": "correct",
+    "n:1011:pessoa:10": "correct",
+    "n:1011:role:11": "correct",
+    "n:1011:role:12": "correct",
+    "n:1011:role:13": "correct",
+    "n:1011:role:14": "correct",
+    "n:1011:role:15": "correct"
+   },
+   "verdicts_edges": {
+    "e:1011:0": "correct",
+    "e:1011:1": "incorrect",
+    "e:1011:2": "incorrect",
+    "e:1011:3": "correct",
+    "e:1011:4": "correct",
+    "e:1011:5": "incorrect",
+    "e:1011:6": "incorrect",
+    "e:1011:7": "incorrect",
+    "e:1011:8": "correct",
+    "e:1011:20": "correct",
+    "e:1011:21": "correct",
+    "e:1011:22": "correct",
+    "e:1011:23": "correct",
+    "e:1011:24": "correct",
+    "e:1011:25": "correct",
+    "e:1011:26": "correct",
+    "e:1011:27": "incorrect",
+    "e:1011:28": "incorrect",
+    "e:1011:29": "incorrect"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_ELISA_AGRO_SUSTENTAVEL": "correct",
+     "iri:http://example.org/ceos/Empresa_MITRE_EMPREENDIMENTOS_E_PARTICIPACOES": "correct",
+     "iri:http://example.org/ceos/Empresa_MITRE_REALTY": "correct",
+     "iri:http://example.org/ceos/Empresa_MTR_AGRO": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO": "correct",
+     "iri:http://example.org/ceos/Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD": "correct",
+     "iri:http://example.org/ceos/Pessoa_FABRICIO_MITRE": "correct",
+     "iri:http://example.org/ceos/Pessoa_JORGE_MITRE": "correct",
+     "iri:http://example.org/ceos/Pessoa_JULIA_MITRE": "correct",
+     "iri:http://example.org/ceos/Pessoa_JULIO_MITRE": "correct",
+     "iri:http://example.org/ceos/Pessoa_MARIA_ELISA_MITRE": "correct",
+     "iri:http://example.org/ceos/Role_FABRICIO_MITRE_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_JORGE_MITRE_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_JULIA_MITRE_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_JULIO_MITRE_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_MARIA_ELISA_MITRE_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO|iri:http://example.org/ceos/Empresa_ELISA_AGRO_SUSTENTAVEL": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO|iri:http://example.org/ceos/Empresa_MITRE_EMPREENDIMENTOS_E_PARTICIPACOES": "incorrect",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO|iri:http://example.org/ceos/Empresa_MITRE_REALTY": "incorrect",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO|iri:http://example.org/ceos/Empresa_MTR_AGRO": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO|iri:http://example.org/ceos/Pessoa_FABRICIO_MITRE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO|iri:http://example.org/ceos/Pessoa_JORGE_MITRE": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO|iri:http://example.org/ceos/Pessoa_JULIA_MITRE": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO|iri:http://example.org/ceos/Pessoa_JULIO_MITRE": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_DOCUMENTAL_E_DESVIO|iri:http://example.org/ceos/Pessoa_MARIA_ELISA_MITRE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_FABRICIO_MITRE|iri:http://example.org/ceos/Role_FABRICIO_MITRE_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JORGE_MITRE|iri:http://example.org/ceos/Role_JORGE_MITRE_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JULIA_MITRE|iri:http://example.org/ceos/Role_JULIA_MITRE_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JULIO_MITRE|iri:http://example.org/ceos/Role_JULIO_MITRE_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_MARIA_ELISA_MITRE|iri:http://example.org/ceos/Role_MARIA_ELISA_MITRE_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_FABRICIO_MITRE_ROLE|iri:http://example.org/ceos/Empresa_MITRE_EMPREENDIMENTOS_E_PARTICIPACOES": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_JORGE_MITRE_ROLE|iri:http://example.org/ceos/Empresa_MITRE_REALTY": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_JULIA_MITRE_ROLE|iri:http://example.org/ceos/Empresa_MITRE_EMPREENDIMENTOS_E_PARTICIPACOES": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_JULIO_MITRE_ROLE|iri:http://example.org/ceos/Empresa_MITRE_REALTY": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_MARIA_ELISA_MITRE_ROLE|iri:http://example.org/ceos/Empresa_MITRE_REALTY": "incorrect"
+    },
+    "overrides": {}
+   }
+  },
+  "1014": {
+   "verdicts_nodes": {
+    "n:1014:empresa:0": "correct",
+    "n:1014:empresa:1": "correct",
+    "n:1014:empresa:2": "correct",
+    "n:1014:empresa:3": "correct",
+    "n:1014:empresa:4": "correct",
+    "n:1014:empresa:5": "correct",
+    "n:1014:fraude:6": "correct",
+    "n:1014:noticia:7": "correct",
+    "n:1014:pessoa:8": "correct",
+    "n:1014:pessoa:9": "correct",
+    "n:1014:pessoa:10": "correct",
+    "n:1014:pessoa:11": "correct",
+    "n:1014:role:12": "correct",
+    "n:1014:role:13": "correct",
+    "n:1014:role:14": "correct",
+    "n:1014:role:15": "correct"
+   },
+   "verdicts_edges": {
+    "e:1014:0": "correct",
+    "e:1014:1": "incorrect",
+    "e:1014:2": "incorrect",
+    "e:1014:3": "correct",
+    "e:1014:4": "incorrect",
+    "e:1014:5": "incorrect",
+    "e:1014:18": "correct",
+    "e:1014:19": "correct",
+    "e:1014:20": "correct",
+    "e:1014:21": "correct",
+    "e:1014:22": "correct",
+    "e:1014:23": "correct",
+    "e:1014:24": "incorrect",
+    "e:1014:25": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "iri:http://example.org/ceos/Empresa_BIOMM": "correct",
+     "iri:http://example.org/ceos/Empresa_BRAZIL_JOURNAL": "correct",
+     "iri:http://example.org/ceos/Empresa_ONCOCLINICAS": "correct",
+     "iri:http://example.org/ceos/Empresa_VOITER": "correct",
+     "iri:http://example.org/ceos/Empresa_WILL_BANK": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_VORCARO": "correct",
+     "iri:http://example.org/ceos/Noticia_VORCARO_BRAZIL_JOURNAL": "correct",
+     "iri:http://example.org/ceos/Pessoa_ANA_MATOS": "correct",
+     "iri:http://example.org/ceos/Pessoa_DANIEL_VORCARO": "correct",
+     "iri:http://example.org/ceos/Pessoa_FLAVIO_CARNEIRO": "correct",
+     "iri:http://example.org/ceos/Pessoa_GERALDO_SAMOR": "correct",
+     "iri:http://example.org/ceos/Role_ANA_MATOS": "correct",
+     "iri:http://example.org/ceos/Role_DANIEL_VORCARO": "correct",
+     "iri:http://example.org/ceos/Role_FLAVIO_CARNEIRO": "correct",
+     "iri:http://example.org/ceos/Role_GERALDO_SAMOR": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_VORCARO|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_VORCARO|iri:http://example.org/ceos/Empresa_BRAZIL_JOURNAL": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_VORCARO|iri:http://example.org/ceos/Pessoa_ANA_MATOS": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_VORCARO|iri:http://example.org/ceos/Pessoa_DANIEL_VORCARO": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_VORCARO|iri:http://example.org/ceos/Pessoa_FLAVIO_CARNEIRO": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_VORCARO|iri:http://example.org/ceos/Pessoa_GERALDO_SAMOR": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ANA_MATOS|iri:http://example.org/ceos/Role_ANA_MATOS": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_DANIEL_VORCARO|iri:http://example.org/ceos/Role_DANIEL_VORCARO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_FLAVIO_CARNEIRO|iri:http://example.org/ceos/Role_FLAVIO_CARNEIRO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_GERALDO_SAMOR|iri:http://example.org/ceos/Role_GERALDO_SAMOR": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ANA_MATOS|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_DANIEL_VORCARO|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_FLAVIO_CARNEIRO|iri:http://example.org/ceos/Empresa_BRAZIL_JOURNAL": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GERALDO_SAMOR|iri:http://example.org/ceos/Empresa_BRAZIL_JOURNAL": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1027": {
+   "verdicts_nodes": {
+    "n:1027:empresa:0": "correct",
+    "n:1027:fraude:1": "correct",
+    "n:1027:municipio:2": "correct",
+    "n:1027:noticia:3": "correct",
+    "n:1027:pessoa:4": "correct",
+    "n:1027:role:5": "correct"
+   },
+   "verdicts_edges": {
+    "e:1027:0": "correct",
+    "e:1027:1": "correct",
+    "e:1027:2": "correct",
+    "e:1027:8": "correct",
+    "e:1027:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_HEARTLAND_TRI_STATE": "correct",
+     "iri:http://example.org/ceos/Fraude_ABATE_DE_PORCOS": "correct",
+     "iri:http://example.org/ceos/Municipio_ELKHART": "correct",
+     "iri:http://example.org/ceos/Noticia_GOLPE_ABATE_DE_PORCOS": "correct",
+     "iri:http://example.org/ceos/Pessoa_SHAN_HANES": "correct",
+     "iri:http://example.org/ceos/Role_SHAN_HANES": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_ABATE_DE_PORCOS|iri:http://example.org/ceos/Empresa_HEARTLAND_TRI_STATE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ABATE_DE_PORCOS|iri:http://example.org/ceos/Pessoa_SHAN_HANES": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_ABATE_DE_PORCOS|iri:http://example.org/ceos/Municipio_ELKHART": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_SHAN_HANES|iri:http://example.org/ceos/Role_SHAN_HANES": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_SHAN_HANES|iri:http://example.org/ceos/Empresa_HEARTLAND_TRI_STATE": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1035": {
+   "verdicts_nodes": {
+    "n:1035:empresa:0": "correct",
+    "n:1035:fraude:1": "correct",
+    "n:1035:noticia:2": "correct",
+    "n:1035:pessoa:3": "correct",
+    "n:1035:pessoa:4": "correct",
+    "n:1035:role:5": "correct"
+   },
+   "verdicts_edges": {
+    "e:1035:0": "correct",
+    "e:1035:1": "correct",
+    "e:1035:2": "correct",
+    "e:1035:8": "correct",
+    "e:1035:9": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "iri:http://example.org/ceos/Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS": "correct",
+     "iri:http://example.org/ceos/Noticia_PF_MARCA_DEPOIMENTO_DE_AUGUSTO_LIMA": "correct",
+     "iri:http://example.org/ceos/Pessoa_AUGUSTO_FERREIRA_LIMA": "correct",
+     "iri:http://example.org/ceos/Pessoa_DANIEL_VORCARO": "correct",
+     "iri:http://example.org/ceos/Role_AUGUSTO_LIMA": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS|iri:http://example.org/ceos/Pessoa_AUGUSTO_FERREIRA_LIMA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS|iri:http://example.org/ceos/Pessoa_DANIEL_VORCARO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_AUGUSTO_FERREIRA_LIMA|iri:http://example.org/ceos/Role_AUGUSTO_LIMA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_AUGUSTO_LIMA|iri:http://example.org/ceos/Pessoa_DANIEL_VORCARO": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1029": {
+   "verdicts_nodes": {
+    "n:1029:empresa:0": "correct",
+    "n:1029:fraude:1": "correct",
+    "n:1029:noticia:2": "correct",
+    "n:1029:orgaopublico:3": "correct",
+    "n:1029:pessoa:4": "correct",
+    "n:1029:pessoa:5": "correct",
+    "n:1029:role:6": "correct",
+    "n:1029:role:7": "correct"
+   },
+   "verdicts_edges": {
+    "e:1029:0": "correct",
+    "e:1029:1": "correct",
+    "e:1029:2": "correct",
+    "e:1029:3": "correct",
+    "e:1029:10": "correct",
+    "e:1029:11": "correct",
+    "e:1029:12": "correct",
+    "e:1029:13": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BAMBINO_HOLDINGS": "correct",
+     "iri:http://example.org/ceos/Fraude_SUBORNO_ECCLESTONE": "correct",
+     "iri:http://example.org/ceos/Noticia_BERNIE_ECCLESTONE_SUBORNO": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_BAYERNLB": "correct",
+     "iri:http://example.org/ceos/Pessoa_BERNIE_ECCLESTONE": "correct",
+     "iri:http://example.org/ceos/Pessoa_GERHARD_GRIBKOWSKY": "correct",
+     "iri:http://example.org/ceos/Role_BERNIE_ECCLESTONE_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_GERHARD_GRIBKOWSKY_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SUBORNO_ECCLESTONE|iri:http://example.org/ceos/Empresa_BAMBINO_HOLDINGS": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_SUBORNO_ECCLESTONE|iri:http://example.org/ceos/OrgaoPublico_BAYERNLB": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_SUBORNO_ECCLESTONE|iri:http://example.org/ceos/Pessoa_BERNIE_ECCLESTONE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_SUBORNO_ECCLESTONE|iri:http://example.org/ceos/Pessoa_GERHARD_GRIBKOWSKY": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_BERNIE_ECCLESTONE|iri:http://example.org/ceos/Role_BERNIE_ECCLESTONE_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_GERHARD_GRIBKOWSKY|iri:http://example.org/ceos/Role_GERHARD_GRIBKOWSKY_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_BERNIE_ECCLESTONE_ROLE|iri:http://example.org/ceos/Empresa_BAMBINO_HOLDINGS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GERHARD_GRIBKOWSKY_ROLE|iri:http://example.org/ceos/OrgaoPublico_BAYERNLB": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1028": {
+   "verdicts_nodes": {
+    "n:1028:empresa:0": "correct",
+    "n:1028:empresa:1": "correct",
+    "n:1028:empresa:2": "correct",
+    "n:1028:empresa:3": "correct",
+    "n:1028:empresa:4": "correct",
+    "n:1028:fraude:5": "correct",
+    "n:1028:noticia:6": "correct",
+    "n:1028:pessoa:7": "correct",
+    "n:1028:pessoa:8": "correct",
+    "n:1028:pessoa:9": "correct",
+    "n:1028:pessoa:10": "correct",
+    "n:1028:role:11": "correct",
+    "n:1028:role:12": "correct",
+    "n:1028:role:13": "correct",
+    "n:1028:role:14": "correct"
+   },
+   "verdicts_edges": {
+    "e:1028:0": "correct",
+    "e:1028:1": "correct",
+    "e:1028:2": "incorrect",
+    "e:1028:3": "correct",
+    "e:1028:4": "correct",
+    "e:1028:5": "incorrect",
+    "e:1028:6": "incorrect",
+    "e:1028:7": "incorrect",
+    "e:1028:8": "incorrect",
+    "e:1028:20": "correct",
+    "e:1028:21": "correct",
+    "e:1028:22": "correct",
+    "e:1028:23": "correct",
+    "e:1028:24": "correct",
+    "e:1028:25": "correct",
+    "e:1028:26": "correct",
+    "e:1028:27": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BANCO_DIGIMAIS": "correct",
+     "iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "iri:http://example.org/ceos/Empresa_BA_INVESTIMENTOS": "correct",
+     "iri:http://example.org/ceos/Empresa_ID_CORRETORA": "correct",
+     "iri:http://example.org/ceos/Empresa_REAG": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS": "correct",
+     "iri:http://example.org/ceos/Noticia_BAIXIOS_DAS_ALTAS_FINANCAS": "correct",
+     "iri:http://example.org/ceos/Pessoa_ALDEMIR_BENDINE": "correct",
+     "iri:http://example.org/ceos/Pessoa_EDIR_MACEDO": "correct",
+     "iri:http://example.org/ceos/Pessoa_JOAO_URBANEJA": "correct",
+     "iri:http://example.org/ceos/Pessoa_THIAGO_URBANEJA": "correct",
+     "iri:http://example.org/ceos/Role_ALDEMIR_BENDINE_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_EDIR_MACEDO_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_JOAO_URBANEJA_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_THIAGO_URBANEJA_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS|iri:http://example.org/ceos/Empresa_BANCO_DIGIMAIS": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS|iri:http://example.org/ceos/Empresa_BA_INVESTIMENTOS": "incorrect",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS|iri:http://example.org/ceos/Empresa_ID_CORRETORA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS|iri:http://example.org/ceos/Empresa_REAG": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS|iri:http://example.org/ceos/Pessoa_ALDEMIR_BENDINE": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS|iri:http://example.org/ceos/Pessoa_EDIR_MACEDO": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS|iri:http://example.org/ceos/Pessoa_JOAO_URBANEJA": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_BANCARIA_DIGIMAIS|iri:http://example.org/ceos/Pessoa_THIAGO_URBANEJA": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ALDEMIR_BENDINE|iri:http://example.org/ceos/Role_ALDEMIR_BENDINE_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_EDIR_MACEDO|iri:http://example.org/ceos/Role_EDIR_MACEDO_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JOAO_URBANEJA|iri:http://example.org/ceos/Role_JOAO_URBANEJA_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_THIAGO_URBANEJA|iri:http://example.org/ceos/Role_THIAGO_URBANEJA_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ALDEMIR_BENDINE_ROLE|iri:http://example.org/ceos/Empresa_BANCO_DIGIMAIS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_EDIR_MACEDO_ROLE|iri:http://example.org/ceos/Empresa_BANCO_DIGIMAIS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_JOAO_URBANEJA_ROLE|iri:http://example.org/ceos/Empresa_BANCO_DIGIMAIS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_THIAGO_URBANEJA_ROLE|iri:http://example.org/ceos/Empresa_BANCO_DIGIMAIS": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1054": {
+   "verdicts_nodes": {
+    "n:1054:empresa:0": "correct",
+    "n:1054:empresa:1": "correct",
+    "n:1054:empresa:2": "correct",
+    "n:1054:empresa:3": "correct",
+    "n:1054:fraude:4": "correct",
+    "n:1054:noticia:5": "correct",
+    "n:1054:pessoa:6": "correct",
+    "n:1054:pessoa:7": "correct",
+    "n:1054:role:8": "correct",
+    "n:1054:role:9": "correct"
+   },
+   "verdicts_edges": {
+    "e:1054:0": "incorrect",
+    "e:1054:1": "correct",
+    "e:1054:2": "correct",
+    "e:1054:3": "correct",
+    "e:1054:4": "correct",
+    "e:1054:5": "correct",
+    "e:1054:14": "correct",
+    "e:1054:15": "correct",
+    "e:1054:16": "correct",
+    "e:1054:17": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BANCO_DO_BRASIL": "correct",
+     "iri:http://example.org/ceos/Empresa_BANCO_RURAL": "correct",
+     "iri:http://example.org/ceos/Empresa_BMG": "correct",
+     "iri:http://example.org/ceos/Empresa_DUSSALDORF_COMPANY_LTD": "correct",
+     "iri:http://example.org/ceos/Fraude_MENSALAO": "correct",
+     "iri:http://example.org/ceos/Noticia_MENSALAO_DUDA_MENDONCA": "correct",
+     "iri:http://example.org/ceos/Pessoa_DUDA_MENDONCA": "correct",
+     "iri:http://example.org/ceos/Pessoa_ZILMAR_FERNANDES": "correct",
+     "iri:http://example.org/ceos/Role_DUDA_MENDONCA": "correct",
+     "iri:http://example.org/ceos/Role_ZILMAR_FERNANDES": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_MENSALAO|iri:http://example.org/ceos/Empresa_BANCO_DO_BRASIL": "incorrect",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_MENSALAO|iri:http://example.org/ceos/Empresa_BANCO_RURAL": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_MENSALAO|iri:http://example.org/ceos/Empresa_BMG": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_MENSALAO|iri:http://example.org/ceos/Empresa_DUSSALDORF_COMPANY_LTD": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_MENSALAO|iri:http://example.org/ceos/Pessoa_DUDA_MENDONCA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_MENSALAO|iri:http://example.org/ceos/Pessoa_ZILMAR_FERNANDES": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_DUDA_MENDONCA|iri:http://example.org/ceos/Role_DUDA_MENDONCA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ZILMAR_FERNANDES|iri:http://example.org/ceos/Role_ZILMAR_FERNANDES": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_DUDA_MENDONCA|iri:http://example.org/ceos/Fraude_MENSALAO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ZILMAR_FERNANDES|iri:http://example.org/ceos/Pessoa_DUDA_MENDONCA": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1064": {
+   "verdicts_nodes": {
+    "n:1064:empresa:0": "correct",
+    "n:1064:empresa:1": "correct",
+    "n:1064:fraude:2": "correct",
+    "n:1064:municipio:3": "correct",
+    "n:1064:noticia:4": "correct",
+    "n:1064:orgaopublico:5": "correct",
+    "n:1064:pessoa:6": "correct",
+    "n:1064:role:7": "correct"
+   },
+   "verdicts_edges": {
+    "e:1064:0": "correct",
+    "e:1064:1": "correct",
+    "e:1064:2": "correct",
+    "e:1064:3": "correct",
+    "e:1064:4": "correct",
+    "e:1064:12": "correct",
+    "e:1064:13": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "iri:http://example.org/ceos/Empresa_CREDITO_E_MERCADO": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV": "correct",
+     "iri:http://example.org/ceos/Municipio_SAO_ROQUE": "correct",
+     "iri:http://example.org/ceos/Noticia_MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_SAO_ROQUE_PREV": "correct",
+     "iri:http://example.org/ceos/Pessoa_VANDERLEI_MASSARIOOLI": "correct",
+     "iri:http://example.org/ceos/Role_VANDERLEI_MASSARIOOLI": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV|iri:http://example.org/ceos/Empresa_CREDITO_E_MERCADO": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV|iri:http://example.org/ceos/OrgaoPublico_SAO_ROQUE_PREV": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV|iri:http://example.org/ceos/Pessoa_VANDERLEI_MASSARIOOLI": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV|iri:http://example.org/ceos/Municipio_SAO_ROQUE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_VANDERLEI_MASSARIOOLI|iri:http://example.org/ceos/Role_VANDERLEI_MASSARIOOLI": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_VANDERLEI_MASSARIOOLI|iri:http://example.org/ceos/OrgaoPublico_SAO_ROQUE_PREV": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1069": {
+   "verdicts_nodes": {
+    "n:1069:empresa:0": "correct",
+    "n:1069:empresa:1": "correct",
+    "n:1069:empresa:2": "correct",
+    "n:1069:empresa:3": "correct",
+    "n:1069:fraude:4": "correct",
+    "n:1069:noticia:5": "correct",
+    "n:1069:orgaopublico:6": "correct",
+    "n:1069:pessoa:7": "correct",
+    "n:1069:pessoa:8": "correct",
+    "n:1069:pessoa:9": "correct",
+    "n:1069:pessoa:10": "correct",
+    "n:1069:pessoa:11": "correct",
+    "n:1069:pessoa:12": "correct",
+    "n:1069:pessoa:13": "correct",
+    "n:1069:role:14": "correct",
+    "n:1069:role:15": "correct",
+    "n:1069:role:16": "correct"
+   },
+   "verdicts_edges": {
+    "e:1069:0": "correct",
+    "e:1069:1": "incorrect",
+    "e:1069:2": "correct",
+    "e:1069:3": "correct",
+    "e:1069:4": "correct",
+    "e:1069:5": "correct",
+    "e:1069:6": "correct",
+    "e:1069:7": "correct",
+    "e:1069:8": "incorrect",
+    "e:1069:9": "incorrect",
+    "e:1069:10": "correct",
+    "e:1069:11": "correct",
+    "e:1069:26": "correct",
+    "e:1069:27": "correct",
+    "e:1069:28": "correct",
+    "e:1069:29": "correct",
+    "e:1069:30": "correct",
+    "e:1069:31": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BALNEY_ENTERPRISES_CORP": "correct",
+     "iri:http://example.org/ceos/Empresa_MEGA_STAR_ENTERPRISES": "correct",
+     "iri:http://example.org/ceos/Empresa_MOSSACK_FONSECA": "correct",
+     "iri:http://example.org/ceos/Empresa_UMBELINA_SA": "correct",
+     "iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA": "correct",
+     "iri:http://example.org/ceos/Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_FIFA": "correct",
+     "iri:http://example.org/ceos/Pessoa_EUGENIO_FIGUEREDO": "correct",
+     "iri:http://example.org/ceos/Pessoa_HUGO_JINKIS": "correct",
+     "iri:http://example.org/ceos/Pessoa_JEROME_VALCKE": "correct",
+     "iri:http://example.org/ceos/Pessoa_JUAN_PEDRO_DAMIANI": "correct",
+     "iri:http://example.org/ceos/Pessoa_LIONEL_MESSI": "correct",
+     "iri:http://example.org/ceos/Pessoa_MARIANO_JINKIS": "correct",
+     "iri:http://example.org/ceos/Pessoa_MICHEL_PLATINI": "correct",
+     "iri:http://example.org/ceos/Role_DAMIANI": "correct",
+     "iri:http://example.org/ceos/Role_FIGUEREDO": "correct",
+     "iri:http://example.org/ceos/Role_VALCKE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Empresa_BALNEY_ENTERPRISES_CORP": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Empresa_MEGA_STAR_ENTERPRISES": "incorrect",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Empresa_MOSSACK_FONSECA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Empresa_UMBELINA_SA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/OrgaoPublico_FIFA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Pessoa_EUGENIO_FIGUEREDO": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Pessoa_HUGO_JINKIS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Pessoa_JEROME_VALCKE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Pessoa_JUAN_PEDRO_DAMIANI": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Pessoa_LIONEL_MESSI": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Pessoa_MARIANO_JINKIS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ESCANDALO_FIFA|iri:http://example.org/ceos/Pessoa_MICHEL_PLATINI": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_EUGENIO_FIGUEREDO|iri:http://example.org/ceos/Role_FIGUEREDO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JEROME_VALCKE|iri:http://example.org/ceos/Role_VALCKE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JUAN_PEDRO_DAMIANI|iri:http://example.org/ceos/Role_DAMIANI": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_DAMIANI|iri:http://example.org/ceos/OrgaoPublico_FIFA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_FIGUEREDO|iri:http://example.org/ceos/OrgaoPublico_FIFA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_VALCKE|iri:http://example.org/ceos/OrgaoPublico_FIFA": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1075": {
+   "verdicts_nodes": {
+    "n:1075:empresa:0": "correct",
+    "n:1075:fraude:1": "incorrect",
+    "n:1075:noticia:2": "correct",
+    "n:1075:pessoa:3": "correct",
+    "n:1075:role:4": "correct"
+   },
+   "verdicts_edges": {
+    "e:1075:0": "correct",
+    "e:1075:1": "correct",
+    "e:1075:6": "correct",
+    "e:1075:7": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:1075:fraude:1": {
+     "label": "suposta comercialização de créditos irregulares de ICMS",
+     "mencaoOriginal": "suposta comercialização de créditos irregulares de ICMS",
+     "nomeNormalizado": "COMERCIALIZACAO_CREDITOS_IRREGULARES_ICMS",
+     "tipoFraude": "DesvioRecursosPublicos"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_NELSON_WILANS_ADVOCADOS": "correct",
+     "iri:http://example.org/ceos/Fraude_OPERACAO_DISTRATO": "incorrect",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_DISTRATO": "correct",
+     "iri:http://example.org/ceos/Pessoa_NELSON_WILANS_FRATONI_RODRIGUES": "correct",
+     "iri:http://example.org/ceos/Role_NELSON_WILANS": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_OPERACAO_DISTRATO|iri:http://example.org/ceos/Empresa_NELSON_WILANS_ADVOCADOS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_OPERACAO_DISTRATO|iri:http://example.org/ceos/Pessoa_NELSON_WILANS_FRATONI_RODRIGUES": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_NELSON_WILANS_FRATONI_RODRIGUES|iri:http://example.org/ceos/Role_NELSON_WILANS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_NELSON_WILANS|iri:http://example.org/ceos/Empresa_NELSON_WILANS_ADVOCADOS": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_OPERACAO_DISTRATO": {
+      "label": "suposta comercialização de créditos irregulares de ICMS",
+      "mencaoOriginal": "suposta comercialização de créditos irregulares de ICMS",
+      "nomeNormalizado": "COMERCIALIZACAO_CREDITOS_IRREGULARES_ICMS",
+      "tipoFraude": "DesvioRecursosPublicos"
+     }
+    }
+   }
+  },
+  "1087": {
+   "verdicts_nodes": {
+    "n:1087:empresa:0": "correct",
+    "n:1087:empresa:1": "correct",
+    "n:1087:fraude:2": "correct",
+    "n:1087:noticia:3": "correct",
+    "n:1087:pessoa:4": "correct",
+    "n:1087:pessoa:5": "correct",
+    "n:1087:role:6": "correct",
+    "n:1087:role:7": "correct"
+   },
+   "verdicts_edges": {
+    "e:1087:0": "correct",
+    "e:1087:1": "correct",
+    "e:1087:8": "correct",
+    "e:1087:9": "correct",
+    "e:1087:10": "correct",
+    "e:1087:11": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "iri:http://example.org/ceos/Empresa_GLOBO": "correct",
+     "iri:http://example.org/ceos/Fraude_MANIPULACAO_PRECOS_BANCO_MASTER": "correct",
+     "iri:http://example.org/ceos/Noticia_EXECUTIVO_DA_GLOBO_DISCUTIU_LINHA_EDITORIAL_DE_JORNA": "correct",
+     "iri:http://example.org/ceos/Pessoa_DANIEL_VORCARO": "correct",
+     "iri:http://example.org/ceos/Pessoa_FREDERIC_KACHAR": "correct",
+     "iri:http://example.org/ceos/Role_KACHAR": "correct",
+     "iri:http://example.org/ceos/Role_VORCARO": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_MANIPULACAO_PRECOS_BANCO_MASTER|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_MANIPULACAO_PRECOS_BANCO_MASTER|iri:http://example.org/ceos/Pessoa_DANIEL_VORCARO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_DANIEL_VORCARO|iri:http://example.org/ceos/Role_VORCARO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_FREDERIC_KACHAR|iri:http://example.org/ceos/Role_KACHAR": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_KACHAR|iri:http://example.org/ceos/Empresa_GLOBO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_VORCARO|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1094": {
+   "verdicts_nodes": {
+    "n:1094:empresa:0": "correct",
+    "n:1094:empresa:1": "correct",
+    "n:1094:fraude:2": "incorrect",
+    "n:1094:noticia:3": "correct",
+    "n:1094:orgaopublico:4": "correct",
+    "n:1094:orgaopublico:5": "correct",
+    "n:1094:pessoa:6": "correct",
+    "n:1094:role:7": "correct"
+   },
+   "verdicts_edges": {
+    "e:1094:0": "correct",
+    "e:1094:1": "incorrect",
+    "e:1094:2": "correct",
+    "e:1094:3": "incorrect",
+    "e:1094:4": "incorrect",
+    "e:1094:12": "correct",
+    "e:1094:13": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:1094:fraude:2": {
+     "label": "suspeitas de fraudes financeiras no Banco Master",
+     "mencaoOriginal": "Caso Master",
+     "nomeNormalizado": "SUSPEITAS_FRAUDES_FINANCEIRAS_BANCO_MASTER",
+     "tipoFraude": "OutroTipo"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "iri:http://example.org/ceos/Empresa_NOAH_EMPREENDIMENTOS": "correct",
+     "iri:http://example.org/ceos/Fraude_CASO_MASTER": "incorrect",
+     "iri:http://example.org/ceos/Noticia_EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_BANCO_BRASILIA": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_BANCO_CENTRAL": "correct",
+     "iri:http://example.org/ceos/Pessoa_PAULO_SERGIO_NEVES_DE_SOUSA": "correct",
+     "iri:http://example.org/ceos/Role_PAULO_SERGIO": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CASO_MASTER|iri:http://example.org/ceos/Empresa_BANCO_MASTER": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CASO_MASTER|iri:http://example.org/ceos/Empresa_NOAH_EMPREENDIMENTOS": "incorrect",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CASO_MASTER|iri:http://example.org/ceos/OrgaoPublico_BANCO_BRASILIA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CASO_MASTER|iri:http://example.org/ceos/OrgaoPublico_BANCO_CENTRAL": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CASO_MASTER|iri:http://example.org/ceos/Pessoa_PAULO_SERGIO_NEVES_DE_SOUSA": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_PAULO_SERGIO_NEVES_DE_SOUSA|iri:http://example.org/ceos/Role_PAULO_SERGIO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_PAULO_SERGIO|iri:http://example.org/ceos/OrgaoPublico_BANCO_CENTRAL": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_CASO_MASTER": {
+      "label": "suspeitas de fraudes financeiras no Banco Master",
+      "mencaoOriginal": "Caso Master",
+      "nomeNormalizado": "SUSPEITAS_FRAUDES_FINANCEIRAS_BANCO_MASTER",
+      "tipoFraude": "OutroTipo"
+     }
+    }
+   }
+  },
+  "1100": {
+   "verdicts_nodes": {
+    "n:1100:empresa:0": "correct",
+    "n:1100:fraude:1": "incorrect",
+    "n:1100:municipio:2": "correct",
+    "n:1100:municipio:3": "correct",
+    "n:1100:municipio:4": "correct",
+    "n:1100:noticia:5": "correct",
+    "n:1100:orgaopublico:6": "correct",
+    "n:1100:orgaopublico:7": "correct",
+    "n:1100:pessoa:8": "correct",
+    "n:1100:pessoa:9": "correct",
+    "n:1100:role:10": "correct",
+    "n:1100:role:11": "correct"
+   },
+   "verdicts_edges": {
+    "e:1100:0": "correct",
+    "e:1100:1": "correct",
+    "e:1100:2": "correct",
+    "e:1100:3": "correct",
+    "e:1100:4": "correct",
+    "e:1100:5": "correct",
+    "e:1100:6": "incorrect",
+    "e:1100:7": "incorrect",
+    "e:1100:18": "correct",
+    "e:1100:19": "correct",
+    "e:1100:20": "correct",
+    "e:1100:21": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:1100:fraude:1": {
+     "label": "fraude contra fundos de pensão com investimentos no FIP Florestal",
+     "mencaoOriginal": "fraudaram fundos de pensão",
+     "nomeNormalizado": "FRAUDE_FUNDOS_PENSAO_FIP_FLORESTAL",
+     "tipoFraude": "Corrupcao"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_EUCALIPTO_BRASIL": "correct",
+     "iri:http://example.org/ceos/Fraude_GREENFIELD": "incorrect",
+     "iri:http://example.org/ceos/Municipio_ANDRADINA": "correct",
+     "iri:http://example.org/ceos/Municipio_MATO_GROSSO_DO_SUL": "correct",
+     "iri:http://example.org/ceos/Municipio_SAO_PAULO": "correct",
+     "iri:http://example.org/ceos/Noticia_OPERACAO_GREENFIELD_FASE_2": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_FUNCEF": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_PETROS": "correct",
+     "iri:http://example.org/ceos/Pessoa_MARIO_CELSO_LINCOLN_LOPES": "correct",
+     "iri:http://example.org/ceos/Pessoa_MARIO_CELSO_LOPES": "correct",
+     "iri:http://example.org/ceos/Role_MARIO_CELSO_LINCOLN_LOPES_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_MARIO_CELSO_LOPES_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_GREENFIELD|iri:http://example.org/ceos/Empresa_EUCALIPTO_BRASIL": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_GREENFIELD|iri:http://example.org/ceos/OrgaoPublico_FUNCEF": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_GREENFIELD|iri:http://example.org/ceos/OrgaoPublico_PETROS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_GREENFIELD|iri:http://example.org/ceos/Pessoa_MARIO_CELSO_LINCOLN_LOPES": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_GREENFIELD|iri:http://example.org/ceos/Pessoa_MARIO_CELSO_LOPES": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_GREENFIELD|iri:http://example.org/ceos/Municipio_ANDRADINA": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_GREENFIELD|iri:http://example.org/ceos/Municipio_MATO_GROSSO_DO_SUL": "incorrect",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_GREENFIELD|iri:http://example.org/ceos/Municipio_SAO_PAULO": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_MARIO_CELSO_LINCOLN_LOPES|iri:http://example.org/ceos/Role_MARIO_CELSO_LINCOLN_LOPES_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_MARIO_CELSO_LOPES|iri:http://example.org/ceos/Role_MARIO_CELSO_LOPES_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_MARIO_CELSO_LINCOLN_LOPES_ROLE|iri:http://example.org/ceos/Empresa_EUCALIPTO_BRASIL": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_MARIO_CELSO_LOPES_ROLE|iri:http://example.org/ceos/Empresa_EUCALIPTO_BRASIL": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_GREENFIELD": {
+      "label": "fraude contra fundos de pensão com investimentos no FIP Florestal",
+      "mencaoOriginal": "fraudaram fundos de pensão",
+      "nomeNormalizado": "FRAUDE_FUNDOS_PENSAO_FIP_FLORESTAL",
+      "tipoFraude": "Corrupcao"
+     }
+    }
+   }
+  },
+  "1101": {
+   "verdicts_nodes": {
+    "n:1101:empresa:0": "correct",
+    "n:1101:empresa:1": "correct",
+    "n:1101:empresa:2": "correct",
+    "n:1101:empresa:3": "correct",
+    "n:1101:empresa:4": "correct",
+    "n:1101:empresa:5": "correct",
+    "n:1101:empresa:6": "correct",
+    "n:1101:empresa:7": "correct",
+    "n:1101:fraude:8": "correct",
+    "n:1101:noticia:9": "correct",
+    "n:1101:pessoa:10": "correct",
+    "n:1101:pessoa:11": "correct",
+    "n:1101:pessoa:12": "correct",
+    "n:1101:pessoa:13": "correct",
+    "n:1101:pessoa:14": "correct",
+    "n:1101:role:15": "correct",
+    "n:1101:role:16": "correct",
+    "n:1101:role:17": "correct",
+    "n:1101:role:18": "correct",
+    "n:1101:role:19": "correct"
+   },
+   "verdicts_edges": {
+    "e:1101:0": "correct",
+    "e:1101:1": "correct",
+    "e:1101:2": "correct",
+    "e:1101:3": "correct",
+    "e:1101:4": "correct",
+    "e:1101:5": "correct",
+    "e:1101:6": "correct",
+    "e:1101:7": "correct",
+    "e:1101:8": "incorrect",
+    "e:1101:9": "incorrect",
+    "e:1101:10": "incorrect",
+    "e:1101:11": "incorrect",
+    "e:1101:12": "incorrect",
+    "e:1101:28": "correct",
+    "e:1101:29": "correct",
+    "e:1101:30": "correct",
+    "e:1101:31": "correct",
+    "e:1101:32": "correct",
+    "e:1101:33": "correct",
+    "e:1101:34": "correct",
+    "e:1101:35": "correct",
+    "e:1101:36": "correct",
+    "e:1101:37": "correct",
+    "e:1101:38": "correct",
+    "e:1101:39": "correct",
+    "e:1101:40": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_EMPIRE": "correct",
+     "iri:http://example.org/ceos/Empresa_GEE_EVENTOS_ESPORTIVOS": "correct",
+     "iri:http://example.org/ceos/Empresa_GLOBO": "correct",
+     "iri:http://example.org/ceos/Empresa_GLOBOSAT": "correct",
+     "iri:http://example.org/ceos/Empresa_GLOBO_OVERSEAS": "correct",
+     "iri:http://example.org/ceos/Empresa_ISMM_INVESTMENTS_AG": "correct",
+     "iri:http://example.org/ceos/Empresa_PORTO_ESPERANCA": "correct",
+     "iri:http://example.org/ceos/Empresa_POWER": "correct",
+     "iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002": "correct",
+     "iri:http://example.org/ceos/Noticia_SONEGACAO_GLOBO_COPA_2002": "correct",
+     "iri:http://example.org/ceos/Pessoa_JOAO_ROBERTO_MARINHO": "correct",
+     "iri:http://example.org/ceos/Pessoa_JOSE_AMERICO_BUENTES": "correct",
+     "iri:http://example.org/ceos/Pessoa_JOSE_ROBERTO_MARINHO": "correct",
+     "iri:http://example.org/ceos/Pessoa_MARIANA_GROSS": "correct",
+     "iri:http://example.org/ceos/Pessoa_ROBERTO_IRINEU_MARINHO": "correct",
+     "iri:http://example.org/ceos/Role_BUENTES": "correct",
+     "iri:http://example.org/ceos/Role_GROSS": "correct",
+     "iri:http://example.org/ceos/Role_JOAO_ROBERTO_MARINHO": "correct",
+     "iri:http://example.org/ceos/Role_JOSE_ROBERTO_MARINHO": "correct",
+     "iri:http://example.org/ceos/Role_ROBERTO_IRINEU_MARINHO": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Empresa_EMPIRE": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Empresa_GEE_EVENTOS_ESPORTIVOS": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Empresa_GLOBO": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Empresa_GLOBOSAT": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Empresa_GLOBO_OVERSEAS": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Empresa_ISMM_INVESTMENTS_AG": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Empresa_PORTO_ESPERANCA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Empresa_POWER": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Pessoa_JOAO_ROBERTO_MARINHO": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Pessoa_JOSE_AMERICO_BUENTES": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Pessoa_JOSE_ROBERTO_MARINHO": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Pessoa_MARIANA_GROSS": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_SONEGACAO_GLOBO_COPA_2002|iri:http://example.org/ceos/Pessoa_ROBERTO_IRINEU_MARINHO": "incorrect",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JOAO_ROBERTO_MARINHO|iri:http://example.org/ceos/Role_JOAO_ROBERTO_MARINHO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JOSE_AMERICO_BUENTES|iri:http://example.org/ceos/Role_BUENTES": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_JOSE_ROBERTO_MARINHO|iri:http://example.org/ceos/Role_JOSE_ROBERTO_MARINHO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_MARIANA_GROSS|iri:http://example.org/ceos/Role_GROSS": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ROBERTO_IRINEU_MARINHO|iri:http://example.org/ceos/Role_ROBERTO_IRINEU_MARINHO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_BUENTES|iri:http://example.org/ceos/Empresa_GLOBO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GROSS|iri:http://example.org/ceos/Empresa_GLOBO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_JOAO_ROBERTO_MARINHO|iri:http://example.org/ceos/Pessoa_JOSE_ROBERTO_MARINHO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_JOAO_ROBERTO_MARINHO|iri:http://example.org/ceos/Pessoa_ROBERTO_IRINEU_MARINHO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_JOSE_ROBERTO_MARINHO|iri:http://example.org/ceos/Pessoa_JOAO_ROBERTO_MARINHO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_JOSE_ROBERTO_MARINHO|iri:http://example.org/ceos/Pessoa_ROBERTO_IRINEU_MARINHO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ROBERTO_IRINEU_MARINHO|iri:http://example.org/ceos/Pessoa_JOAO_ROBERTO_MARINHO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ROBERTO_IRINEU_MARINHO|iri:http://example.org/ceos/Pessoa_JOSE_ROBERTO_MARINHO": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1023": {
+   "verdicts_nodes": {
+    "n:1023:empresa:0": "correct",
+    "n:1023:fraude:1": "correct",
+    "n:1023:fraude:2": "correct",
+    "n:1023:noticia:3": "correct",
+    "n:1023:orgaopublico:4": "correct",
+    "n:1023:orgaopublico:5": "correct",
+    "n:1023:pessoa:6": "correct",
+    "n:1023:pessoa:7": "correct",
+    "n:1023:pessoa:8": "correct",
+    "n:1023:pessoa:9": "correct",
+    "n:1023:pessoa:10": "correct",
+    "n:1023:role:11": "correct",
+    "n:1023:role:12": "correct",
+    "n:1023:role:13": "correct",
+    "n:1023:role:14": "correct",
+    "n:1023:role:15": "correct"
+   },
+   "verdicts_edges": {
+    "e:1023:0": "correct",
+    "e:1023:1": "correct",
+    "e:1023:2": "correct",
+    "e:1023:3": "correct",
+    "e:1023:4": "correct",
+    "e:1023:5": "correct",
+    "e:1023:6": "correct",
+    "e:1023:7": "correct",
+    "e:1023:20": "correct",
+    "e:1023:21": "correct",
+    "e:1023:22": "correct",
+    "e:1023:23": "correct",
+    "e:1023:24": "correct",
+    "e:1023:25": "correct",
+    "e:1023:26": "correct",
+    "e:1023:27": "correct",
+    "e:1023:28": "incorrect",
+    "e:1023:29": "incorrect"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_VTCLOG": "correct",
+     "iri:http://example.org/ceos/Fraude_CORRUPCAO_VTCLOG": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_INSS": "correct",
+     "iri:http://example.org/ceos/Noticia_QUESTOES_SILVESTRES": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_INSS": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_MINISTERIO_DA_SAUDE": "correct",
+     "iri:http://example.org/ceos/Pessoa_CARLOS_ALBERTO_DE_SA": "correct",
+     "iri:http://example.org/ceos/Pessoa_ROBERTO_FERREIRA_DIAS": "correct",
+     "iri:http://example.org/ceos/Pessoa_TERESA_CRISTINA_REIS_DE_SA": "correct",
+     "iri:http://example.org/ceos/Pessoa_WEVERTON_ROCHA": "correct",
+     "iri:http://example.org/ceos/Pessoa_WILLER_TOMAZ": "correct",
+     "iri:http://example.org/ceos/Role_CARLOS_ALBERTO_DE_SA_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_ROBERTO_FERREIRA_DIAS_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_TERESA_CRISTINA_REIS_DE_SA_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_WEVERTON_ROCHA_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_WILLER_TOMAZ_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CORRUPCAO_VTCLOG|iri:http://example.org/ceos/Empresa_VTCLOG": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CORRUPCAO_VTCLOG|iri:http://example.org/ceos/OrgaoPublico_MINISTERIO_DA_SAUDE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CORRUPCAO_VTCLOG|iri:http://example.org/ceos/Pessoa_CARLOS_ALBERTO_DE_SA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CORRUPCAO_VTCLOG|iri:http://example.org/ceos/Pessoa_ROBERTO_FERREIRA_DIAS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CORRUPCAO_VTCLOG|iri:http://example.org/ceos/Pessoa_TERESA_CRISTINA_REIS_DE_SA": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_INSS|iri:http://example.org/ceos/OrgaoPublico_INSS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_INSS|iri:http://example.org/ceos/Pessoa_WEVERTON_ROCHA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_INSS|iri:http://example.org/ceos/Pessoa_WILLER_TOMAZ": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_CARLOS_ALBERTO_DE_SA|iri:http://example.org/ceos/Role_CARLOS_ALBERTO_DE_SA_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ROBERTO_FERREIRA_DIAS|iri:http://example.org/ceos/Role_ROBERTO_FERREIRA_DIAS_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_TERESA_CRISTINA_REIS_DE_SA|iri:http://example.org/ceos/Role_TERESA_CRISTINA_REIS_DE_SA_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_WEVERTON_ROCHA|iri:http://example.org/ceos/Role_WEVERTON_ROCHA_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_WILLER_TOMAZ|iri:http://example.org/ceos/Role_WILLER_TOMAZ_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_CARLOS_ALBERTO_DE_SA_ROLE|iri:http://example.org/ceos/Empresa_VTCLOG": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ROBERTO_FERREIRA_DIAS_ROLE|iri:http://example.org/ceos/OrgaoPublico_MINISTERIO_DA_SAUDE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_TERESA_CRISTINA_REIS_DE_SA_ROLE|iri:http://example.org/ceos/Empresa_VTCLOG": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_WEVERTON_ROCHA_ROLE|iri:http://example.org/ceos/OrgaoPublico_INSS": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_WILLER_TOMAZ_ROLE|iri:http://example.org/ceos/OrgaoPublico_INSS": "incorrect"
+    },
+    "overrides": {}
+   }
+  },
+  "1067": {
+   "verdicts_nodes": {
+    "n:1067:empresa:0": "correct",
+    "n:1067:fraude:1": "correct",
+    "n:1067:municipio:2": "correct",
+    "n:1067:noticia:3": "correct",
+    "n:1067:orgaopublico:4": "correct",
+    "n:1067:pessoa:5": "correct",
+    "n:1067:pessoa:6": "correct",
+    "n:1067:pessoa:7": "correct",
+    "n:1067:pessoa:8": "correct",
+    "n:1067:pessoa:9": "correct",
+    "n:1067:pessoa:10": "correct",
+    "n:1067:role:11": "correct",
+    "n:1067:role:12": "correct",
+    "n:1067:role:13": "correct",
+    "n:1067:role:14": "correct",
+    "n:1067:role:15": "correct",
+    "n:1067:role:16": "correct"
+   },
+   "verdicts_edges": {
+    "e:1067:0": "correct",
+    "e:1067:1": "incorrect",
+    "e:1067:2": "correct",
+    "e:1067:3": "correct",
+    "e:1067:4": "incorrect",
+    "e:1067:5": "correct",
+    "e:1067:6": "correct",
+    "e:1067:7": "incorrect",
+    "e:1067:8": "correct",
+    "e:1067:20": "correct",
+    "e:1067:21": "correct",
+    "e:1067:22": "correct",
+    "e:1067:23": "correct",
+    "e:1067:24": "correct",
+    "e:1067:25": "correct",
+    "e:1067:26": "incorrect",
+    "e:1067:27": "correct",
+    "e:1067:28": "incorrect",
+    "e:1067:29": "correct",
+    "e:1067:30": "correct",
+    "e:1067:31": "incorrect"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_MEGALIC": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC": "correct",
+     "iri:http://example.org/ceos/Municipio_MACEIO": "correct",
+     "iri:http://example.org/ceos/Noticia_QUESTOES_VULTOSAS": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_FNDE": "correct",
+     "iri:http://example.org/ceos/Pessoa_ARTHUR_LIRA": "correct",
+     "iri:http://example.org/ceos/Pessoa_EDMUNDO_CATUNDA": "correct",
+     "iri:http://example.org/ceos/Pessoa_GLAUCIA": "correct",
+     "iri:http://example.org/ceos/Pessoa_LUCIANO_CAVACANTE": "correct",
+     "iri:http://example.org/ceos/Pessoa_ROBERTA_LINS": "correct",
+     "iri:http://example.org/ceos/Pessoa_WANDERSON_RIBEIRO_JOSINO_DE_JESUS": "correct",
+     "iri:http://example.org/ceos/Role_ARTHUR_LIRA": "correct",
+     "iri:http://example.org/ceos/Role_EDMUNDO_CATUNDA": "correct",
+     "iri:http://example.org/ceos/Role_GLAUCIA": "correct",
+     "iri:http://example.org/ceos/Role_LUCIANO_CAVACANTE": "correct",
+     "iri:http://example.org/ceos/Role_ROBERTA_LINS": "correct",
+     "iri:http://example.org/ceos/Role_WANDERSON_RIBEIRO_JOSINO_DE_JESUS": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC|iri:http://example.org/ceos/Empresa_MEGALIC": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC|iri:http://example.org/ceos/OrgaoPublico_FNDE": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC|iri:http://example.org/ceos/Pessoa_ARTHUR_LIRA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC|iri:http://example.org/ceos/Pessoa_EDMUNDO_CATUNDA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC|iri:http://example.org/ceos/Pessoa_GLAUCIA": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC|iri:http://example.org/ceos/Pessoa_LUCIANO_CAVACANTE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC|iri:http://example.org/ceos/Pessoa_ROBERTA_LINS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC|iri:http://example.org/ceos/Pessoa_WANDERSON_RIBEIRO_JOSINO_DE_JESUS": "incorrect",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_EM_LICITACAO_MEGALIC|iri:http://example.org/ceos/Municipio_MACEIO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ARTHUR_LIRA|iri:http://example.org/ceos/Role_ARTHUR_LIRA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_EDMUNDO_CATUNDA|iri:http://example.org/ceos/Role_EDMUNDO_CATUNDA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_GLAUCIA|iri:http://example.org/ceos/Role_GLAUCIA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_LUCIANO_CAVACANTE|iri:http://example.org/ceos/Role_LUCIANO_CAVACANTE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_ROBERTA_LINS|iri:http://example.org/ceos/Role_ROBERTA_LINS": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_WANDERSON_RIBEIRO_JOSINO_DE_JESUS|iri:http://example.org/ceos/Role_WANDERSON_RIBEIRO_JOSINO_DE_JESUS": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ARTHUR_LIRA|iri:http://example.org/ceos/OrgaoPublico_FNDE": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_EDMUNDO_CATUNDA|iri:http://example.org/ceos/Empresa_MEGALIC": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GLAUCIA|iri:http://example.org/ceos/Empresa_MEGALIC": "incorrect",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_LUCIANO_CAVACANTE|iri:http://example.org/ceos/Empresa_MEGALIC": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_ROBERTA_LINS|iri:http://example.org/ceos/Empresa_MEGALIC": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_WANDERSON_RIBEIRO_JOSINO_DE_JESUS|iri:http://example.org/ceos/Empresa_MEGALIC": "incorrect"
+    },
+    "overrides": {}
+   }
+  },
+  "1089": {
+   "verdicts_nodes": {
+    "n:1089:empresa:0": "correct",
+    "n:1089:empresa:1": "correct",
+    "n:1089:empresa:2": "correct",
+    "n:1089:fraude:3": "correct",
+    "n:1089:fraude:4": "correct",
+    "n:1089:fraude:5": "correct",
+    "n:1089:localidade:6": "correct",
+    "n:1089:localidade:7": "correct",
+    "n:1089:localidade:8": "correct",
+    "n:1089:noticia:9": "correct",
+    "n:1089:pessoa:10": "correct",
+    "n:1089:pessoa:11": "correct",
+    "n:1089:pessoa:12": "correct",
+    "n:1089:role:13": "correct",
+    "n:1089:role:14": "correct",
+    "n:1089:role:15": "correct"
+   },
+   "verdicts_edges": {
+    "e:1089:0": "correct",
+    "e:1089:1": "correct",
+    "e:1089:2": "correct",
+    "e:1089:3": "correct",
+    "e:1089:4": "correct",
+    "e:1089:5": "correct",
+    "e:1089:6": "correct",
+    "e:1089:7": "correct",
+    "e:1089:8": "correct",
+    "e:1089:24": "correct",
+    "e:1089:25": "correct",
+    "e:1089:26": "correct",
+    "e:1089:27": "correct",
+    "e:1089:28": "correct",
+    "e:1089:29": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {},
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_DOLCE_GABBANA": "correct",
+     "iri:http://example.org/ceos/Empresa_GLOBO": "correct",
+     "iri:http://example.org/ceos/Empresa_MEDIASET": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_BERLUSCONI": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_DOLCE_GABBANA": "correct",
+     "iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_GLOBO": "correct",
+     "iri:http://example.org/ceos/Localidade_ILHAS_VIRGENS_BRITANICAS": "correct",
+     "iri:http://example.org/ceos/Localidade_ITALIA": "correct",
+     "iri:http://example.org/ceos/Localidade_LUXEMBURGO": "correct",
+     "iri:http://example.org/ceos/Noticia_FRAUDE_DA_GLOBO": "correct",
+     "iri:http://example.org/ceos/Pessoa_DOMENICO_DOLCE": "correct",
+     "iri:http://example.org/ceos/Pessoa_SILVIO_BERLUSCONI": "correct",
+     "iri:http://example.org/ceos/Pessoa_STEFANO_GABBANA": "correct",
+     "iri:http://example.org/ceos/Role_DOMENICO_DOLCE_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_SILVIO_BERLUSCONI_ROLE": "correct",
+     "iri:http://example.org/ceos/Role_STEFANO_GABBANA_ROLE": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_BERLUSCONI|iri:http://example.org/ceos/Empresa_MEDIASET": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_BERLUSCONI|iri:http://example.org/ceos/Pessoa_SILVIO_BERLUSCONI": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_BERLUSCONI|iri:http://example.org/ceos/Localidade_ITALIA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_DOLCE_GABBANA|iri:http://example.org/ceos/Empresa_DOLCE_GABBANA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_DOLCE_GABBANA|iri:http://example.org/ceos/Pessoa_DOMENICO_DOLCE": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_DOLCE_GABBANA|iri:http://example.org/ceos/Pessoa_STEFANO_GABBANA": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_DOLCE_GABBANA|iri:http://example.org/ceos/Localidade_ITALIA": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_GLOBO|iri:http://example.org/ceos/Empresa_GLOBO": "correct",
+     "tri:fr:ocorreEm|iri:http://example.org/ceos/Fraude_FRAUDE_FISCAL_GLOBO|iri:http://example.org/ceos/Localidade_ILHAS_VIRGENS_BRITANICAS": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_DOMENICO_DOLCE|iri:http://example.org/ceos/Role_DOMENICO_DOLCE_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_SILVIO_BERLUSCONI|iri:http://example.org/ceos/Role_SILVIO_BERLUSCONI_ROLE": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_STEFANO_GABBANA|iri:http://example.org/ceos/Role_STEFANO_GABBANA_ROLE": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_DOMENICO_DOLCE_ROLE|iri:http://example.org/ceos/Empresa_DOLCE_GABBANA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_SILVIO_BERLUSCONI_ROLE|iri:http://example.org/ceos/Empresa_MEDIASET": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_STEFANO_GABBANA_ROLE|iri:http://example.org/ceos/Empresa_DOLCE_GABBANA": "correct"
+    },
+    "overrides": {}
+   }
+  },
+  "1005": {
+   "verdicts_nodes": {
+    "n:1005:empresa:0": "correct",
+    "n:1005:fraude:1": "incorrect",
+    "n:1005:noticia:2": "correct",
+    "n:1005:pessoa:3": "correct",
+    "n:1005:pessoa:4": "correct",
+    "n:1005:role:5": "correct",
+    "n:1005:role:6": "correct"
+   },
+   "verdicts_edges": {
+    "e:1005:0": "incorrect",
+    "e:1005:1": "correct",
+    "e:1005:2": "correct",
+    "e:1005:8": "correct",
+    "e:1005:9": "correct",
+    "e:1005:10": "correct",
+    "e:1005:11": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:1005:fraude:1": {
+     "label": "golpe com falsa criptomoeda OneCoin",
+     "mencaoOriginal": "golpe envolvendo falsa criptomoeda",
+     "nomeNormalizado": "GOLPE_FALSA_CRIPTOMOEDA_ONECOIN",
+     "tipoFraude": "FraudeBancaria"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_ONE_LIFE": "correct",
+     "iri:http://example.org/ceos/Fraude_ONE_LIFE": "incorrect",
+     "iri:http://example.org/ceos/Noticia_ONE_LIFE_FRAUDE": "correct",
+     "iri:http://example.org/ceos/Pessoa_KONSTANTIN_IGNATOVA": "correct",
+     "iri:http://example.org/ceos/Pessoa_RUJA_IGNATOVA": "correct",
+     "iri:http://example.org/ceos/Role_KONSTANTIN_IGNATOVA": "correct",
+     "iri:http://example.org/ceos/Role_RUJA_IGNATOVA": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_ONE_LIFE|iri:http://example.org/ceos/Empresa_ONE_LIFE": "incorrect",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ONE_LIFE|iri:http://example.org/ceos/Pessoa_KONSTANTIN_IGNATOVA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_ONE_LIFE|iri:http://example.org/ceos/Pessoa_RUJA_IGNATOVA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_KONSTANTIN_IGNATOVA|iri:http://example.org/ceos/Role_KONSTANTIN_IGNATOVA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_RUJA_IGNATOVA|iri:http://example.org/ceos/Role_RUJA_IGNATOVA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_KONSTANTIN_IGNATOVA|iri:http://example.org/ceos/Pessoa_RUJA_IGNATOVA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_RUJA_IGNATOVA|iri:http://example.org/ceos/Empresa_ONE_LIFE": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_ONE_LIFE": {
+      "label": "golpe com falsa criptomoeda OneCoin",
+      "mencaoOriginal": "golpe envolvendo falsa criptomoeda",
+      "nomeNormalizado": "GOLPE_FALSA_CRIPTOMOEDA_ONECOIN",
+      "tipoFraude": "FraudeBancaria"
+     }
+    }
+   }
+  },
+  "1016": {
+   "verdicts_nodes": {
+    "n:1016:empresa:0": "correct",
+    "n:1016:empresa:1": "correct",
+    "n:1016:empresa:2": "correct",
+    "n:1016:empresa:3": "correct",
+    "n:1016:empresa:4": "correct",
+    "n:1016:fraude:5": "incorrect",
+    "n:1016:noticia:6": "correct",
+    "n:1016:orgaopublico:7": "correct",
+    "n:1016:orgaopublico:8": "correct",
+    "n:1016:pessoa:9": "correct",
+    "n:1016:pessoa:10": "correct",
+    "n:1016:pessoa:11": "correct",
+    "n:1016:pessoa:12": "correct",
+    "n:1016:pessoa:13": "correct",
+    "n:1016:role:14": "correct",
+    "n:1016:role:15": "correct",
+    "n:1016:role:16": "correct",
+    "n:1016:role:17": "correct",
+    "n:1016:role:18": "correct"
+   },
+   "verdicts_edges": {
+    "e:1016:0": "correct",
+    "e:1016:1": "correct",
+    "e:1016:2": "correct",
+    "e:1016:3": "correct",
+    "e:1016:4": "correct",
+    "e:1016:5": "correct",
+    "e:1016:6": "correct",
+    "e:1016:7": "correct",
+    "e:1016:8": "correct",
+    "e:1016:9": "correct",
+    "e:1016:10": "correct",
+    "e:1016:11": "correct",
+    "e:1016:26": "correct",
+    "e:1016:27": "correct",
+    "e:1016:28": "correct",
+    "e:1016:29": "correct",
+    "e:1016:30": "correct",
+    "e:1016:31": "correct",
+    "e:1016:32": "correct",
+    "e:1016:33": "correct",
+    "e:1016:34": "correct",
+    "e:1016:35": "correct"
+   },
+   "added_nodes": [],
+   "added_edges": [],
+   "overrides": {
+    "n:1016:fraude:5": {
+     "label": "fraudes na liberação de empréstimos da Caixa e do FGTS",
+     "mencaoOriginal": "fraudes na liberação de empréstimos",
+     "nomeNormalizado": "FRAUDES_LIBERACAO_EMPRESTIMOS_CAIXA_FGTS",
+     "tipoFraude": "Corrupcao"
+    }
+   },
+   "note": "",
+   "done": true,
+   "estavel": {
+    "verdicts_nodes": {
+     "iri:http://example.org/ceos/Empresa_BERTIN": "correct",
+     "iri:http://example.org/ceos/Empresa_GRUPO_BR_VIAS": "correct",
+     "iri:http://example.org/ceos/Empresa_J_F": "correct",
+     "iri:http://example.org/ceos/Empresa_MARFRIG": "correct",
+     "iri:http://example.org/ceos/Empresa_OESTE_SUL_EMPREENDIMENTOS_IMOBILIARIOS": "correct",
+     "iri:http://example.org/ceos/Fraude_CUI_BONO": "incorrect",
+     "iri:http://example.org/ceos/Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_CAIXA_ECONOMICA_FEDERAL": "correct",
+     "iri:http://example.org/ceos/OrgaoPublico_FGTS": "correct",
+     "iri:http://example.org/ceos/Pessoa_EDUARDO_CUNHA": "correct",
+     "iri:http://example.org/ceos/Pessoa_FABIO_CLETO": "correct",
+     "iri:http://example.org/ceos/Pessoa_GEDDEL_VIEIRA_LIMA": "correct",
+     "iri:http://example.org/ceos/Pessoa_HENRIQUE_EDUARDO_ALVES": "correct",
+     "iri:http://example.org/ceos/Pessoa_LUCIO_BOLONHA_FUNARO": "correct",
+     "iri:http://example.org/ceos/Role_CLETO": "correct",
+     "iri:http://example.org/ceos/Role_CUNHA": "correct",
+     "iri:http://example.org/ceos/Role_FUNARO": "correct",
+     "iri:http://example.org/ceos/Role_GEDDEL": "correct",
+     "iri:http://example.org/ceos/Role_HENRIQUE_ALVES": "correct"
+    },
+    "verdicts_edges": {
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Empresa_BERTIN": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Empresa_GRUPO_BR_VIAS": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Empresa_J_F": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Empresa_MARFRIG": "correct",
+     "tri:fr:envolveEmpresa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Empresa_OESTE_SUL_EMPREENDIMENTOS_IMOBILIARIOS": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/OrgaoPublico_CAIXA_ECONOMICA_FEDERAL": "correct",
+     "tri:fr:envolveOrgao|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/OrgaoPublico_FGTS": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Pessoa_EDUARDO_CUNHA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Pessoa_FABIO_CLETO": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Pessoa_GEDDEL_VIEIRA_LIMA": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Pessoa_HENRIQUE_EDUARDO_ALVES": "correct",
+     "tri:fr:envolvePessoa|iri:http://example.org/ceos/Fraude_CUI_BONO|iri:http://example.org/ceos/Pessoa_LUCIO_BOLONHA_FUNARO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_EDUARDO_CUNHA|iri:http://example.org/ceos/Role_CUNHA": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_FABIO_CLETO|iri:http://example.org/ceos/Role_CLETO": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_GEDDEL_VIEIRA_LIMA|iri:http://example.org/ceos/Role_GEDDEL": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_HENRIQUE_EDUARDO_ALVES|iri:http://example.org/ceos/Role_HENRIQUE_ALVES": "correct",
+     "tri:fr:atuouComo|iri:http://example.org/ceos/Pessoa_LUCIO_BOLONHA_FUNARO|iri:http://example.org/ceos/Role_FUNARO": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_CLETO|iri:http://example.org/ceos/OrgaoPublico_CAIXA_ECONOMICA_FEDERAL": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_CUNHA|iri:http://example.org/ceos/OrgaoPublico_CAIXA_ECONOMICA_FEDERAL": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_FUNARO|iri:http://example.org/ceos/Pessoa_EDUARDO_CUNHA": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_GEDDEL|iri:http://example.org/ceos/OrgaoPublico_CAIXA_ECONOMICA_FEDERAL": "correct",
+     "tri:fr:relacionadaCom|iri:http://example.org/ceos/Role_HENRIQUE_ALVES|iri:http://example.org/ceos/OrgaoPublico_CAIXA_ECONOMICA_FEDERAL": "correct"
+    },
+    "overrides": {
+     "iri:http://example.org/ceos/Fraude_CUI_BONO": {
+      "label": "fraudes na liberação de empréstimos da Caixa e do FGTS",
+      "mencaoOriginal": "fraudes na liberação de empréstimos",
+      "nomeNormalizado": "FRAUDES_LIBERACAO_EMPRESTIMOS_CAIXA_FGTS",
+      "tipoFraude": "Corrupcao"
+     }
+    }
+   }
+  }
+ },
+ "schema": 2,
+ "base_arquivo": "grafo_base_kg.json",
+ "base_sha256": "581a7086157ea769dc9e7216a2faa69d4277b4a6f23c383490a7a566560abb1e"
+}

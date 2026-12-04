@@ -1,0 +1,366 @@
+{
+ "docs_avaliados": 52,
+ "docs_totais": 82,
+ "docs_excluidos": 30,
+ "pendentes_itens": 17,
+ "por_elemento": {
+  "fr:Pessoa": {
+   "label": "Pessoa",
+   "kind": "nó",
+   "tp": 102,
+   "fp": 2,
+   "fn": 5,
+   "precisao": 0.9807692307692307,
+   "recall": 0.9532710280373832,
+   "f1": 0.966824644549763,
+   "fp_items": [
+    "Rodrigo Cesari",
+    "prefeito de itapoá"
+   ],
+   "fn_items": []
+  },
+  "fr:Empresa": {
+   "label": "Empresa",
+   "kind": "nó",
+   "tp": 89,
+   "fp": 1,
+   "fn": 0,
+   "precisao": 0.9888888888888889,
+   "recall": 1.0,
+   "f1": 0.9944134078212291,
+   "fp_items": [
+    "Instituto Bem Possível"
+   ],
+   "fn_items": []
+  },
+  "fr:OrgaoPublico": {
+   "label": "Órgão Público",
+   "kind": "nó",
+   "tp": 39,
+   "fp": 2,
+   "fn": 0,
+   "precisao": 0.9512195121951219,
+   "recall": 1.0,
+   "f1": 0.975,
+   "fp_items": [
+    "FRBL (Fundo de Reconstituição de Bens Lesados)",
+    "Ministério do Desenvolvimento Regional"
+   ],
+   "fn_items": []
+  },
+  "fr:Municipio": {
+   "label": "Município",
+   "kind": "nó",
+   "tp": 54,
+   "fp": 1,
+   "fn": 0,
+   "precisao": 0.9818181818181818,
+   "recall": 1.0,
+   "f1": 0.9908256880733944,
+   "fp_items": [
+    "SC-401"
+   ],
+   "fn_items": []
+  },
+  "fr:Localidade": {
+   "label": "Localidade",
+   "kind": "nó",
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "precisao": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "fp_items": [],
+   "fn_items": []
+  },
+  "fr:Licitacao": {
+   "label": "Licitação",
+   "kind": "nó",
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "precisao": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "fp_items": [],
+   "fn_items": []
+  },
+  "fr:Fraude": {
+   "label": "Fraude",
+   "kind": "nó",
+   "tp": 40,
+   "fp": 14,
+   "fn": 1,
+   "precisao": 0.7407407407407407,
+   "recall": 0.975609756097561,
+   "f1": 0.8421052631578947,
+   "fp_items": [
+    "Câmbio Fantasma",
+    "Operação Haras do Crime",
+    "Operação Parquímetro",
+    "Operação Oxigênio",
+    "Operação Pleumon",
+    "Operação Control C",
+    "Pirâmide Sobre Rodas",
+    "Operação Fast",
+    "golpe",
+    "Operação Distrato",
+    "Caso Master",
+    "Operação Greenfield",
+    "One Life",
+    "Cui Bono"
+   ],
+   "fn_items": []
+  },
+  "fr:Role": {
+   "label": "Role (Cargo)",
+   "kind": "nó",
+   "tp": 96,
+   "fp": 1,
+   "fn": 2,
+   "precisao": 0.9896907216494846,
+   "recall": 0.9795918367346939,
+   "f1": 0.9846153846153847,
+   "fp_items": [
+    "diretor-presidente do Samae de Brusque"
+   ],
+   "fn_items": []
+  },
+  "fr:atuouComo": {
+   "label": "atuouComo",
+   "kind": "aresta",
+   "tp": 96,
+   "fp": 1,
+   "fn": 2,
+   "precisao": 0.9896907216494846,
+   "recall": 0.9795918367346939,
+   "f1": 0.9846153846153847,
+   "fp_items": [
+    "fr:atuouComo"
+   ],
+   "fn_items": []
+  },
+  "fr:envolvePessoa": {
+   "label": "envolvePessoa",
+   "kind": "aresta",
+   "tp": 76,
+   "fp": 28,
+   "fn": 3,
+   "precisao": 0.7307692307692307,
+   "recall": 0.9620253164556962,
+   "f1": 0.8306010928961749,
+   "fp_items": [
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa",
+    "fr:envolvePessoa"
+   ],
+   "fn_items": []
+  },
+  "fr:envolveEmpresa": {
+   "label": "envolveEmpresa",
+   "kind": "aresta",
+   "tp": 76,
+   "fp": 11,
+   "fn": 1,
+   "precisao": 0.8735632183908046,
+   "recall": 0.987012987012987,
+   "f1": 0.9268292682926829,
+   "fp_items": [
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa",
+    "fr:envolveEmpresa"
+   ],
+   "fn_items": []
+  },
+  "fr:envolveOrgao": {
+   "label": "envolveOrgao",
+   "kind": "aresta",
+   "tp": 36,
+   "fp": 5,
+   "fn": 1,
+   "precisao": 0.8780487804878049,
+   "recall": 0.972972972972973,
+   "f1": 0.923076923076923,
+   "fp_items": [
+    "fr:envolveOrgao",
+    "fr:envolveOrgao",
+    "fr:envolveOrgao",
+    "fr:envolveOrgao",
+    "fr:envolveOrgao"
+   ],
+   "fn_items": []
+  },
+  "fr:ocorreEm": {
+   "label": "ocorreEm",
+   "kind": "aresta",
+   "tp": 36,
+   "fp": 13,
+   "fn": 0,
+   "precisao": 0.7346938775510204,
+   "recall": 1.0,
+   "f1": 0.8470588235294119,
+   "fp_items": [
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm",
+    "fr:ocorreEm"
+   ],
+   "fn_items": []
+  },
+  "fr:tipoFraude": {
+   "label": "tipoFraude",
+   "kind": "aresta",
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "precisao": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "fp_items": [],
+   "fn_items": []
+  },
+  "fr:menciona": {
+   "label": "menciona",
+   "kind": "aresta",
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "precisao": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "fp_items": [],
+   "fn_items": []
+  },
+  "fr:relataFraude": {
+   "label": "relataFraude",
+   "kind": "aresta",
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "precisao": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "fp_items": [],
+   "fn_items": []
+  },
+  "fr:relacionadaCom": {
+   "label": "relacionadaCom",
+   "kind": "aresta",
+   "tp": 88,
+   "fp": 13,
+   "fn": 1,
+   "precisao": 0.8712871287128713,
+   "recall": 0.9887640449438202,
+   "f1": 0.9263157894736842,
+   "fp_items": [
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom",
+    "fr:relacionadaCom"
+   ],
+   "fn_items": []
+  },
+  "fr:socioDe": {
+   "label": "socioDe",
+   "kind": "aresta",
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "precisao": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "fp_items": [],
+   "fn_items": []
+  },
+  "fr:realizadaPor": {
+   "label": "realizadaPor",
+   "kind": "aresta",
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "precisao": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "fp_items": [],
+   "fn_items": []
+  },
+  "fr:possuiModalidade": {
+   "label": "possuiModalidade",
+   "kind": "aresta",
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "precisao": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "fp_items": [],
+   "fn_items": []
+  }
+ },
+ "micro": {
+  "tp": 840,
+  "fp": 92,
+  "fn": 16,
+  "precisao": 0.9012875536480687,
+  "recall": 0.9813084112149533,
+  "f1": 0.9395973154362416
+ },
+ "macro": {
+  "precisao": 0.6855590116811433,
+  "recall": 0.7399419889494905,
+  "f1": 0.7096140835050964
+ },
+ "_nota": " removido; nao usado; P/R/F1 + accuracy; computado por metricas_kg; sem inventar."
+}

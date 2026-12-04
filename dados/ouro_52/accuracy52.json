@@ -1,0 +1,145 @@
+{
+ "definition": "Accuracy=guarda-chuva; syntactic=1-invalid/total por propriedade; semantic=PRECISAO vs ouro humano (Régua A) + humano/gold; sem ouro humano=>nao calculavel; timeliness NAO implementada; sem fórmula inventada p/ combinar; NOTHING invented.",
+ "syntactic_accuracy": {
+  "definition": "syntactic_accuracy(property)=1-invalid_values/total_values; overall=1-total_invalid/total_total; invalid!=missing (missing=completeness); rules only from ontology + simple well-formedness; NOTHING invented; NOT semantic accuracy; NOT .",
+  "rdflib_parseable": true,
+  "total_triples": 2494,
+  "overall": {
+   "total_values": 2033,
+   "invalid_values": 0,
+   "syntactic_accuracy": 1.0
+  },
+  "per_property": {
+   "atuouComo": {
+    "total": 94,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "cargo": {
+    "total": 98,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "envolveEmpresa": {
+    "total": 77,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "envolveOrgao": {
+    "total": 38,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "envolvePessoa": {
+    "total": 82,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "mencaoOriginal": {
+    "total": 475,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "menciona": {
+    "total": 356,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "nomeNormalizado": {
+    "total": 408,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "ocorreEm": {
+    "total": 38,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "realizadaPor": {
+    "total": 3,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "relacionadaCom": {
+    "total": 88,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "relataFraude": {
+    "total": 56,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "relativaALicitacao": {
+    "total": 3,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "statusPessoa": {
+    "total": 105,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "tipoFraude": {
+    "total": 57,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   },
+   "trechoOrigem": {
+    "total": 55,
+    "invalid": 0,
+    "syntactic_accuracy": 1.0,
+    "examples_invalid": []
+   }
+  },
+  "shacl": {
+   "conforms": false,
+   "violations": 505,
+   "note": "SHACL (formas completas incl. minCount/maxCount) reportado; nao fundido em syntactic_accuracy per-property; NOT conforms != NOT syntactic-accuracy-invalid."
+  },
+  "arquivo": "/home/paulo/CascadeProjects/IE_COMPANIES/validacao/grafo_ouro.ttl"
+ },
+ "semantic_accuracy": {
+  "available": true,
+  "definition": "livro.txt: semantic accuracy = real-world correctness; auto option = PRECISION + human/gold.",
+  "semantic_accuracy_model_precision": 0.9013,
+  "semantic_accuracy_gold_human_verified": 1.0,
+  "also_see_recall_separate": 0.9813,
+  "f1_separate": 0.9396,
+  "note": "P itself already measures semantic accuracy here; not a second invented number. P=semantic accuracy(model vs human gold). recall/F1 separate."
+ },
+ "accuracy": {
+  "definition": "Accuracy=guarda-chuva; syntactic=1-invalid/total por propriedade; semantic=PRECISAO vs ouro humano (Régua A) + humano/gold; sem ouro humano=>nao calculavel; timeliness NAO implementada; sem fórmula inventada p/ combinar; NOTHING invented.",
+  "syntactic_accuracy_overall": 1.0,
+  "semantic_accuracy_model": 0.9013,
+  "semantic_accuracy_gold": 1.0,
+  "accuracy_total_combined_number": null,
+  "timeliness": "not implemented",
+  "note_accuracy": "Accuracy guarda-chuva = syntactic + semantic (+timeliness); reportamos os dois; sem numero unico inventado."
+ },
+ "p_r_f1": {
+  "micro": {
+   "precision": 0.9013,
+   "recall": 0.9813,
+   "f1": 0.9396
+  },
+  "macro_f1": 0.7096,
+  "docs": 52,
+  "note": "P/R/F1 mantidos; semantic accuracy=P; "
+ }
+}

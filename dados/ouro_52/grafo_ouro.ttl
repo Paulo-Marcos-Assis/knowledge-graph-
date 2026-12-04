@@ -1,0 +1,3162 @@
+@prefix fr: <http://example.org/ceos/fraude#> .
+@prefix ex: <http://example.org/ceos/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+ex:OrgaoPublico_MUNICIPIO_IRANI a fr:OrgaoPublico ;
+    fr:mencaoOriginal "município" ;
+    fr:nomeNormalizado "MUNICIPIO_IRANI" .
+
+ex:Pessoa_DARIO_FRANCISCO_BRESOLA a fr:Pessoa ;
+    fr:mencaoOriginal "dario francisco bresola" ;
+    fr:nomeNormalizado "DARIO_FRANCISCO_BRESOLA" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Municipio_IRANI a fr:Municipio ;
+    fr:mencaoOriginal "irani" ;
+    fr:nomeNormalizado "IRANI" .
+
+ex:Licitacao_PREGAO_PRESENCIAL_36_2018 a fr:Licitacao ;
+    fr:mencaoOriginal "pregão presencial n. 36/2018" ;
+    fr:nomeNormalizado "PREGAO_PRESENCIAL_36_2018" .
+
+ex:Noticia_FRAUDE_EM_LICITACAO_IRANI a fr:Noticia ;
+    fr:mencaoOriginal "em irani, dois empresários denunciados pelo mpsc são condenados por fraude em licitação" ;
+    fr:nomeNormalizado "FRAUDE_EM_LICITACAO_IRANI" .
+
+ex:Pessoa_VANDERLEI_BIAGENTINI a fr:Pessoa ;
+    fr:mencaoOriginal "vanderlei biagentini" ;
+    fr:nomeNormalizado "VANDERLEI_BIAGENTINI" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Fraude_FRAUDE_EM_LICITACAO_IRANI a fr:Fraude ;
+    fr:mencaoOriginal "fraude em licitação" ;
+    fr:nomeNormalizado "FRAUDE_EM_LICITACAO_IRANI" ;
+    fr:tipoFraude fr:CartelConluio ;
+    fr:trechoOrigem "a fraude ocorreu por meio de um ajuste prévio entre as empresas dos acusados, que combinaram dividir os lotes da licitação. vanderlei propôs a dario que cada um ficasse com determinados itens, de modo que um desistisse para garantir a vitória do outro." .
+
+ex:Noticia_FRAUDE_EM_LICITACAO_IRANI fr:menciona ex:Pessoa_DARIO_FRANCISCO_BRESOLA .
+ex:Noticia_FRAUDE_EM_LICITACAO_IRANI fr:relataFraude ex:Fraude_FRAUDE_EM_LICITACAO_IRANI .
+ex:Fraude_FRAUDE_EM_LICITACAO_IRANI fr:ocorreEm ex:Municipio_IRANI .
+ex:Licitacao_PREGAO_PRESENCIAL_36_2018 fr:realizadaPor ex:OrgaoPublico_MUNICIPIO_IRANI .
+ex:Fraude_FRAUDE_EM_LICITACAO_IRANI fr:relativaALicitacao ex:Licitacao_PREGAO_PRESENCIAL_36_2018 .
+ex:Noticia_FRAUDE_EM_LICITACAO_IRANI fr:menciona ex:Municipio_IRANI .
+ex:Fraude_FRAUDE_EM_LICITACAO_IRANI fr:envolvePessoa ex:Pessoa_VANDERLEI_BIAGENTINI .
+ex:Noticia_FRAUDE_EM_LICITACAO_IRANI fr:menciona ex:Fraude_FRAUDE_EM_LICITACAO_IRANI .
+ex:Fraude_FRAUDE_EM_LICITACAO_IRANI fr:envolvePessoa ex:Pessoa_DARIO_FRANCISCO_BRESOLA .
+ex:Noticia_FRAUDE_EM_LICITACAO_IRANI fr:menciona ex:Licitacao_PREGAO_PRESENCIAL_36_2018 .
+ex:Noticia_FRAUDE_EM_LICITACAO_IRANI fr:menciona ex:OrgaoPublico_MUNICIPIO_IRANI .
+ex:Fraude_FRAUDE_EM_LICITACAO_IRANI fr:envolveOrgao ex:OrgaoPublico_MUNICIPIO_IRANI .
+ex:Noticia_FRAUDE_EM_LICITACAO_IRANI fr:menciona ex:Pessoa_VANDERLEI_BIAGENTINI .
+ex:Empresa_BANCO_MASTER a fr:Empresa ;
+    fr:mencaoOriginal "Banco Master" ;
+    fr:nomeNormalizado "BANCO_MASTER" .
+
+ex:Empresa_GRUPO_FICTOR a fr:Empresa ;
+    fr:mencaoOriginal "Grupo Fictor" ;
+    fr:nomeNormalizado "GRUPO_FICTOR" .
+
+ex:Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER a fr:Fraude ;
+    fr:mencaoOriginal "fraudes bilionárias" ;
+    fr:nomeNormalizado "FRAUDES_BILIONARIAS" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "O Grupo Fictor, que entrou com pedido de recuperação judicial em fevereiro após declarar dívidas de R$ 4,3 bilhões, ficou conhecido pela frustrada tentativa de compra do Banco Master, liquidado pelo Banco Central (BC) em novembro de 2025 e investigado por supostas fraudes bilionárias no âmbito da Operação Compliance Zero, da Polícia Federal (PF)." .
+
+ex:Noticia_JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA a fr:Noticia ;
+    fr:mencaoOriginal "Justiça autoriza busca e arresto de criptoativos de executivos ligados à Fictor, que tentou comprar o Banco Master" ;
+    fr:nomeNormalizado "JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA" .
+
+ex:Pessoa_LUIZ_PHILLIPPE_GOMES_RUBINI a fr:Pessoa ;
+    fr:mencaoOriginal "Luiz Phillippe Gomes Rubini" ;
+    fr:nomeNormalizado "LUIZ_PHILLIPPE_GOMES_RUBINI" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_RAFAEL_PAIXAO_FERREIRA_GIUSEPPE a fr:Pessoa ;
+    fr:mencaoOriginal "Rafael Paixão Ferreira Giuseppe" ;
+    fr:nomeNormalizado "RAFAEL_PAIXAO_FERREIRA_GIUSEPPE" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_RAFAEL_RIBEIRO_LEITE_DE_GOIS a fr:Pessoa ;
+    fr:mencaoOriginal "Rafael Ribeiro Leite de Góis" ;
+    fr:nomeNormalizado "RAFAEL_RIBEIRO_LEITE_DE_GOIS" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_GIUSEPPE a fr:Role ;
+    fr:mencaoOriginal "ex-sócios" ;
+    fr:nomeNormalizado "EX_SOCIO" ;
+    fr:cargo "ex-sócio" .
+
+ex:Role_GOIS a fr:Role ;
+    fr:mencaoOriginal "sócio, fundador e CEO da Fictor" ;
+    fr:nomeNormalizado "SOCIO_FUNDADOR_E_CEO_DA_FICTOR" ;
+    fr:cargo "sócio, fundador e CEO da Fictor" .
+
+ex:Role_RUBINI a fr:Role ;
+    fr:mencaoOriginal "ex-sócios" ;
+    fr:nomeNormalizado "EX_SOCIO" ;
+    fr:cargo "ex-sócio" .
+
+ex:Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER fr:envolveEmpresa ex:Empresa_BANCO_MASTER .
+ex:Noticia_JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA fr:menciona ex:Empresa_BANCO_MASTER .
+ex:Noticia_JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA fr:menciona ex:Empresa_GRUPO_FICTOR .
+ex:Noticia_JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA fr:menciona ex:Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER .
+ex:Noticia_JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA fr:menciona ex:Pessoa_LUIZ_PHILLIPPE_GOMES_RUBINI .
+ex:Noticia_JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA fr:menciona ex:Pessoa_RAFAEL_PAIXAO_FERREIRA_GIUSEPPE .
+ex:Noticia_JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA fr:menciona ex:Pessoa_RAFAEL_RIBEIRO_LEITE_DE_GOIS .
+ex:Noticia_JUSTICA_AUTORIZA_BUSCA_E_ARRESTO_DE_CRIPTOA fr:relataFraude ex:Fraude_FRAUDES_BILIONARIAS_BANCO_MASTER .
+ex:Pessoa_LUIZ_PHILLIPPE_GOMES_RUBINI fr:atuouComo ex:Role_RUBINI .
+ex:Pessoa_RAFAEL_PAIXAO_FERREIRA_GIUSEPPE fr:atuouComo ex:Role_GIUSEPPE .
+ex:Pessoa_RAFAEL_RIBEIRO_LEITE_DE_GOIS fr:atuouComo ex:Role_GOIS .
+ex:Role_GIUSEPPE fr:relacionadaCom ex:Empresa_GRUPO_FICTOR .
+ex:Role_GOIS fr:relacionadaCom ex:Empresa_GRUPO_FICTOR .
+ex:Role_RUBINI fr:relacionadaCom ex:Empresa_GRUPO_FICTOR .
+ex:Empresa_ONE_LIFE a fr:Empresa ;
+    fr:mencaoOriginal "One Life" ;
+    fr:nomeNormalizado "ONE_LIFE" .
+
+ex:Fraude_ONE_LIFE a fr:Fraude ;
+    fr:mencaoOriginal "golpe envolvendo falsa criptomoeda" ;
+    fr:nomeNormalizado "GOLPE_FALSA_CRIPTOMOEDA_ONECOIN" ;
+    fr:tipoFraude fr:FraudeBancaria ;
+    fr:trechoOrigem "Agora, a empresa é investigada internacionalmente por fraude bancária." .
+
+ex:Noticia_ONE_LIFE_FRAUDE a fr:Noticia ;
+    fr:mencaoOriginal "One Life" .
+
+ex:Pessoa_KONSTANTIN_IGNATOVA a fr:Pessoa ;
+    fr:mencaoOriginal "Konstantin Ignatova" ;
+    fr:nomeNormalizado "KONSTANTIN_IGNATOVA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_RUJA_IGNATOVA a fr:Pessoa ;
+    fr:mencaoOriginal "Ruja Ignatova" ;
+    fr:nomeNormalizado "RUJA_IGNATOVA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_KONSTANTIN_IGNATOVA a fr:Role ;
+    fr:mencaoOriginal "Konstantin Ignatova" ;
+    fr:cargo "irmão da fundadora Ruja Ignatova" .
+
+ex:Role_RUJA_IGNATOVA a fr:Role ;
+    fr:mencaoOriginal "Ruja Ignatova" ;
+    fr:cargo "fundadora" .
+
+ex:Fraude_ONE_LIFE fr:envolvePessoa ex:Pessoa_KONSTANTIN_IGNATOVA .
+ex:Fraude_ONE_LIFE fr:envolvePessoa ex:Pessoa_RUJA_IGNATOVA .
+ex:Noticia_ONE_LIFE_FRAUDE fr:menciona ex:Empresa_ONE_LIFE .
+ex:Noticia_ONE_LIFE_FRAUDE fr:menciona ex:Fraude_ONE_LIFE .
+ex:Noticia_ONE_LIFE_FRAUDE fr:menciona ex:Pessoa_KONSTANTIN_IGNATOVA .
+ex:Noticia_ONE_LIFE_FRAUDE fr:menciona ex:Pessoa_RUJA_IGNATOVA .
+ex:Noticia_ONE_LIFE_FRAUDE fr:relataFraude ex:Fraude_ONE_LIFE .
+ex:Pessoa_KONSTANTIN_IGNATOVA fr:atuouComo ex:Role_KONSTANTIN_IGNATOVA .
+ex:Pessoa_RUJA_IGNATOVA fr:atuouComo ex:Role_RUJA_IGNATOVA .
+ex:Role_KONSTANTIN_IGNATOVA fr:relacionadaCom ex:Pessoa_RUJA_IGNATOVA .
+ex:Role_RUJA_IGNATOVA fr:relacionadaCom ex:Empresa_ONE_LIFE .
+ex:Empresa_ELISA_AGRO_SUSTENTAVEL a fr:Empresa ;
+    fr:mencaoOriginal "Elisa Agro Sustentável" ;
+    fr:nomeNormalizado "ELISA_AGRO_SUSTENTAVEL" .
+
+ex:Empresa_MITRE_EMPREENDIMENTOS_E_PARTICIPACOES a fr:Empresa ;
+    fr:mencaoOriginal "Mitre Empreendimentos e Participações" ;
+    fr:nomeNormalizado "MITRE_EMPREENDIMENTOS_E_PARTICIPACOES" .
+
+ex:Empresa_MITRE_REALTY a fr:Empresa ;
+    fr:mencaoOriginal "Mitre Realty" ;
+    fr:nomeNormalizado "MITRE_REALTY" .
+
+ex:Empresa_MTR_AGRO a fr:Empresa ;
+    fr:mencaoOriginal "MTR Agro" ;
+    fr:nomeNormalizado "MTR_AGRO" .
+
+ex:Fraude_FRAUDE_DOCUMENTAL_E_DESVIO a fr:Fraude ;
+    fr:mencaoOriginal "fraude documental e desvio" ;
+    fr:nomeNormalizado "FRAUDE_DOCUMENTAL_E_DESVIO" ;
+    fr:tipoFraude fr:DocumentoFalso ;
+    fr:trechoOrigem "No cerne desse litígio está a transferência de três fazendas que eram de Jorge e Maria Elisa, como pessoas físicas, para a MTR Agro, empresa criada para receber os bens com fins tributários e patrimoniais. Julio e Juliana Mitre entraram com um pedido de anulação dessa transferência, por entenderem que houve falsificação da assinatura e uso do certificado digital de Jorge, que se encontrava na UTI quando ela foi feita." .
+
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD a fr:Noticia ;
+    fr:mencaoOriginal "A herança de Silvio Santos e as mudanças no ITCMD sobre bens e doações" ;
+    fr:nomeNormalizado "HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD" .
+
+ex:Pessoa_FABRICIO_MITRE a fr:Pessoa ;
+    fr:mencaoOriginal "Fabrício Mitre" ;
+    fr:nomeNormalizado "FABRICIO_MITRE" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_JORGE_MITRE a fr:Pessoa ;
+    fr:mencaoOriginal "Jorge Mitre" ;
+    fr:nomeNormalizado "JORGE_MITRE" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_JULIA_MITRE a fr:Pessoa ;
+    fr:mencaoOriginal "Juliana Mitre Felício" ;
+    fr:nomeNormalizado "JULIA_MITRE" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_JULIO_MITRE a fr:Pessoa ;
+    fr:mencaoOriginal "Julio Mitre" ;
+    fr:nomeNormalizado "JULIO_MITRE" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_MARIA_ELISA_MITRE a fr:Pessoa ;
+    fr:mencaoOriginal "Maria Elisa Marcondes Mitre" ;
+    fr:nomeNormalizado "MARIA_ELISA_MITRE" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_FABRICIO_MITRE_ROLE a fr:Role ;
+    fr:mencaoOriginal "CEO da Mitre Empreendimentos e Participações" ;
+    fr:nomeNormalizado "CEO_DA_MITRE_EMPREENDIMENTOS_E_PARTICIPACOES" ;
+    fr:cargo "CEO da Mitre Empreendimentos e Participações" .
+
+ex:Role_JORGE_MITRE_ROLE a fr:Role ;
+    fr:mencaoOriginal "fundador da Mitre Realty" ;
+    fr:nomeNormalizado "FUNDADOR_DA_MITRE_REALTY" ;
+    fr:cargo "fundador da Mitre Realty" .
+
+ex:Role_JULIA_MITRE_ROLE a fr:Role ;
+    fr:mencaoOriginal "sócia do Grupo Hosp" ;
+    fr:nomeNormalizado "SOCIA_DO_GRUPO_HOSP" ;
+    fr:cargo "sócia do Grupo Hosp" .
+
+ex:Role_JULIO_MITRE_ROLE a fr:Role ;
+    fr:mencaoOriginal "herdeiro" ;
+    fr:nomeNormalizado "HERDEIRO" ;
+    fr:cargo "herdeiro" .
+
+ex:Role_MARIA_ELISA_MITRE_ROLE a fr:Role ;
+    fr:mencaoOriginal "matriarca" ;
+    fr:nomeNormalizado "MATRIARCA" ;
+    fr:cargo "matriarca" .
+
+ex:Fraude_FRAUDE_DOCUMENTAL_E_DESVIO fr:envolveEmpresa ex:Empresa_ELISA_AGRO_SUSTENTAVEL .
+ex:Fraude_FRAUDE_DOCUMENTAL_E_DESVIO fr:envolveEmpresa ex:Empresa_MTR_AGRO .
+ex:Fraude_FRAUDE_DOCUMENTAL_E_DESVIO fr:envolvePessoa ex:Pessoa_FABRICIO_MITRE .
+ex:Fraude_FRAUDE_DOCUMENTAL_E_DESVIO fr:envolvePessoa ex:Pessoa_MARIA_ELISA_MITRE .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Empresa_ELISA_AGRO_SUSTENTAVEL .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Empresa_MITRE_EMPREENDIMENTOS_E_PARTICIPACOES .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Empresa_MITRE_REALTY .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Empresa_MTR_AGRO .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Fraude_FRAUDE_DOCUMENTAL_E_DESVIO .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Pessoa_FABRICIO_MITRE .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Pessoa_JORGE_MITRE .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Pessoa_JULIA_MITRE .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Pessoa_JULIO_MITRE .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:menciona ex:Pessoa_MARIA_ELISA_MITRE .
+ex:Noticia_HERANCA_SILVIO_SANTOS_E_AS_MUDANCAS_NO_ITCMD fr:relataFraude ex:Fraude_FRAUDE_DOCUMENTAL_E_DESVIO .
+ex:Pessoa_FABRICIO_MITRE fr:atuouComo ex:Role_FABRICIO_MITRE_ROLE .
+ex:Pessoa_JORGE_MITRE fr:atuouComo ex:Role_JORGE_MITRE_ROLE .
+ex:Pessoa_JULIA_MITRE fr:atuouComo ex:Role_JULIA_MITRE_ROLE .
+ex:Pessoa_JULIO_MITRE fr:atuouComo ex:Role_JULIO_MITRE_ROLE .
+ex:Pessoa_MARIA_ELISA_MITRE fr:atuouComo ex:Role_MARIA_ELISA_MITRE_ROLE .
+ex:Role_FABRICIO_MITRE_ROLE fr:relacionadaCom ex:Empresa_MITRE_EMPREENDIMENTOS_E_PARTICIPACOES .
+ex:Role_JORGE_MITRE_ROLE fr:relacionadaCom ex:Empresa_MITRE_REALTY .
+ex:Empresa_BANCO_MASTER a fr:Empresa ;
+    fr:mencaoOriginal "Banco Master" ;
+    fr:nomeNormalizado "BANCO_MASTER" .
+
+ex:Empresa_BIOMM a fr:Empresa ;
+    fr:mencaoOriginal "Biomm" ;
+    fr:nomeNormalizado "BIOMM" .
+
+ex:Empresa_BRAZIL_JOURNAL a fr:Empresa ;
+    fr:mencaoOriginal "Brazil Journal" ;
+    fr:nomeNormalizado "BRAZIL_JOURNAL" .
+
+ex:Empresa_ONCOCLINICAS a fr:Empresa ;
+    fr:mencaoOriginal "Oncoclínicas" ;
+    fr:nomeNormalizado "ONCOCLINICAS" .
+
+ex:Empresa_VOITER a fr:Empresa ;
+    fr:mencaoOriginal "banco Voiter" ;
+    fr:nomeNormalizado "VOITER" .
+
+ex:Empresa_WILL_BANK a fr:Empresa ;
+    fr:mencaoOriginal "Will Bank" ;
+    fr:nomeNormalizado "WILL_BANK" .
+
+ex:Fraude_FRAUDE_BANCARIA_VORCARO a fr:Fraude ;
+    fr:mencaoOriginal "fraude bancária" ;
+    fr:tipoFraude fr:FraudeBancaria ;
+    fr:trechoOrigem "Mensagens trocadas pelo banqueiro Daniel Vorcaro, preso preventivamente por suspeitas de fraude bancária e formação de organização criminosa, revelam que ele teve influência sobre diversos conteúdos publicados no site Brazil Journal." .
+
+ex:Noticia_VORCARO_BRAZIL_JOURNAL a fr:Noticia ;
+    fr:mencaoOriginal "Mensagens trocadas pelo banqueiro Daniel Vorcaro, preso preventivamente por suspeitas de fraude bancária e formação de organização criminosa, revelam que ele teve influência sobre diversos conteúdos publicados no site Brazil Journal." .
+
+ex:Pessoa_ANA_MATOS a fr:Pessoa ;
+    fr:mencaoOriginal "Ana Matos" ;
+    fr:nomeNormalizado "ANA_MATOS" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_DANIEL_VORCARO a fr:Pessoa ;
+    fr:mencaoOriginal "Daniel Vorcaro" ;
+    fr:nomeNormalizado "DANIEL_VORCARO" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_FLAVIO_CARNEIRO a fr:Pessoa ;
+    fr:mencaoOriginal "Flávio Carneiro" ;
+    fr:nomeNormalizado "FLAVIO_CARNEIRO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_GERALDO_SAMOR a fr:Pessoa ;
+    fr:mencaoOriginal "Geraldo Samor" ;
+    fr:nomeNormalizado "GERALDO_SAMOR" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_ANA_MATOS a fr:Role ;
+    fr:mencaoOriginal "gerente de marketing Ana Matos, do Banco Master" ;
+    fr:cargo "gerente de marketing do Banco Master" .
+
+ex:Role_DANIEL_VORCARO a fr:Role ;
+    fr:mencaoOriginal "banqueiro Daniel Vorcaro" ;
+    fr:cargo "banqueiro" .
+
+ex:Role_FLAVIO_CARNEIRO a fr:Role ;
+    fr:mencaoOriginal "empresário Flávio Carneiro" ;
+    fr:cargo "empresário" .
+
+ex:Role_GERALDO_SAMOR a fr:Role ;
+    fr:mencaoOriginal "Geraldo Samor, fundador e publisher do site" ;
+    fr:cargo "fundador e publisher do site" .
+
+ex:Fraude_FRAUDE_BANCARIA_VORCARO fr:envolveEmpresa ex:Empresa_BANCO_MASTER .
+ex:Fraude_FRAUDE_BANCARIA_VORCARO fr:envolvePessoa ex:Pessoa_DANIEL_VORCARO .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Empresa_BANCO_MASTER .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Empresa_BIOMM .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Empresa_BRAZIL_JOURNAL .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Empresa_ONCOCLINICAS .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Empresa_VOITER .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Empresa_WILL_BANK .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Fraude_FRAUDE_BANCARIA_VORCARO .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Pessoa_ANA_MATOS .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Pessoa_DANIEL_VORCARO .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Pessoa_FLAVIO_CARNEIRO .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:menciona ex:Pessoa_GERALDO_SAMOR .
+ex:Noticia_VORCARO_BRAZIL_JOURNAL fr:relataFraude ex:Fraude_FRAUDE_BANCARIA_VORCARO .
+ex:Pessoa_ANA_MATOS fr:atuouComo ex:Role_ANA_MATOS .
+ex:Pessoa_DANIEL_VORCARO fr:atuouComo ex:Role_DANIEL_VORCARO .
+ex:Pessoa_FLAVIO_CARNEIRO fr:atuouComo ex:Role_FLAVIO_CARNEIRO .
+ex:Pessoa_GERALDO_SAMOR fr:atuouComo ex:Role_GERALDO_SAMOR .
+ex:Role_ANA_MATOS fr:relacionadaCom ex:Empresa_BANCO_MASTER .
+ex:Role_DANIEL_VORCARO fr:relacionadaCom ex:Empresa_BANCO_MASTER .
+ex:Role_GERALDO_SAMOR fr:relacionadaCom ex:Empresa_BRAZIL_JOURNAL .
+ex:Empresa_BERTIN a fr:Empresa ;
+    fr:mencaoOriginal "Bertin" ;
+    fr:nomeNormalizado "BERTIN" .
+
+ex:Empresa_GRUPO_BR_VIAS a fr:Empresa ;
+    fr:mencaoOriginal "Grupo BR Vias" ;
+    fr:nomeNormalizado "GRUPO_BR_VIAS" .
+
+ex:Empresa_J_F a fr:Empresa ;
+    fr:mencaoOriginal "J&F" ;
+    fr:nomeNormalizado "J_F" .
+
+ex:Empresa_MARFRIG a fr:Empresa ;
+    fr:mencaoOriginal "Marfrig" ;
+    fr:nomeNormalizado "MARFRIG" .
+
+ex:Empresa_OESTE_SUL_EMPREENDIMENTOS_IMOBILIARIOS a fr:Empresa ;
+    fr:mencaoOriginal "Oeste Sul Empreendimentos Imobiliários" ;
+    fr:nomeNormalizado "OESTE_SUL_EMPREENDIMENTOS_IMOBILIARIOS" .
+
+ex:Fraude_CUI_BONO a fr:Fraude ;
+    fr:mencaoOriginal "fraudes na liberação de empréstimos" ;
+    fr:nomeNormalizado "FRAUDES_LIBERACAO_EMPRESTIMOS_CAIXA_FGTS" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "O Ministério Público Federal apresentou na 5ª (4.out.2018) 4 denúncias na operação Cui Bono, que investiga fraudes na liberação de empréstimos da Caixa Econômica Federal que somam mais de R$ 3 bilhões." .
+
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH a fr:Noticia ;
+    fr:mencaoOriginal "MPF apresenta 4 denúncias por fraude de R$ 3 bilhões na Caixa e no FGTS" ;
+    fr:nomeNormalizado "MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH" .
+
+ex:OrgaoPublico_CAIXA_ECONOMICA_FEDERAL a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Caixa Econômica Federal" ;
+    fr:nomeNormalizado "CAIXA_ECONOMICA_FEDERAL" .
+
+ex:OrgaoPublico_FGTS a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Fundo de Investimento do FGTS" ;
+    fr:nomeNormalizado "FGTS" .
+
+ex:Pessoa_EDUARDO_CUNHA a fr:Pessoa ;
+    fr:mencaoOriginal "Eduardo Cunha" ;
+    fr:nomeNormalizado "EDUARDO_CUNHA" ;
+    fr:statusPessoa fr:Denunciado .
+
+ex:Pessoa_FABIO_CLETO a fr:Pessoa ;
+    fr:mencaoOriginal "Fábio Cleto" ;
+    fr:nomeNormalizado "FABIO_CLETO" ;
+    fr:statusPessoa fr:Denunciado .
+
+ex:Pessoa_GEDDEL_VIEIRA_LIMA a fr:Pessoa ;
+    fr:mencaoOriginal "Geddel Vieira Lima" ;
+    fr:nomeNormalizado "GEDDEL_VIEIRA_LIMA" ;
+    fr:statusPessoa fr:Denunciado .
+
+ex:Pessoa_HENRIQUE_EDUARDO_ALVES a fr:Pessoa ;
+    fr:mencaoOriginal "Henrique Eduardo Alves" ;
+    fr:nomeNormalizado "HENRIQUE_EDUARDO_ALVES" ;
+    fr:statusPessoa fr:Denunciado .
+
+ex:Pessoa_LUCIO_BOLONHA_FUNARO a fr:Pessoa ;
+    fr:mencaoOriginal "Lucio Bolonha Funaro" ;
+    fr:nomeNormalizado "LUCIO_BOLONHA_FUNARO" ;
+    fr:statusPessoa fr:Denunciado .
+
+ex:Role_CLETO a fr:Role ;
+    fr:mencaoOriginal "ex-vice-presidente da Caixa" ;
+    fr:cargo "ex-vice-presidente da Caixa" .
+
+ex:Role_CUNHA a fr:Role ;
+    fr:mencaoOriginal "ex-presidente da Câmara" ;
+    fr:cargo "ex-presidente da Câmara" .
+
+ex:Role_FUNARO a fr:Role ;
+    fr:mencaoOriginal "operador financeiro" ;
+    fr:cargo "operador financeiro" .
+
+ex:Role_GEDDEL a fr:Role ;
+    fr:mencaoOriginal "ex-ministros" ;
+    fr:cargo "ex-ministro" .
+
+ex:Role_HENRIQUE_ALVES a fr:Role ;
+    fr:mencaoOriginal "ex-ministros" ;
+    fr:cargo "ex-ministro" .
+
+ex:Fraude_CUI_BONO fr:envolveEmpresa ex:Empresa_BERTIN .
+ex:Fraude_CUI_BONO fr:envolveEmpresa ex:Empresa_GRUPO_BR_VIAS .
+ex:Fraude_CUI_BONO fr:envolveEmpresa ex:Empresa_J_F .
+ex:Fraude_CUI_BONO fr:envolveEmpresa ex:Empresa_MARFRIG .
+ex:Fraude_CUI_BONO fr:envolveEmpresa ex:Empresa_OESTE_SUL_EMPREENDIMENTOS_IMOBILIARIOS .
+ex:Fraude_CUI_BONO fr:envolveOrgao ex:OrgaoPublico_CAIXA_ECONOMICA_FEDERAL .
+ex:Fraude_CUI_BONO fr:envolveOrgao ex:OrgaoPublico_FGTS .
+ex:Fraude_CUI_BONO fr:envolvePessoa ex:Pessoa_EDUARDO_CUNHA .
+ex:Fraude_CUI_BONO fr:envolvePessoa ex:Pessoa_FABIO_CLETO .
+ex:Fraude_CUI_BONO fr:envolvePessoa ex:Pessoa_GEDDEL_VIEIRA_LIMA .
+ex:Fraude_CUI_BONO fr:envolvePessoa ex:Pessoa_HENRIQUE_EDUARDO_ALVES .
+ex:Fraude_CUI_BONO fr:envolvePessoa ex:Pessoa_LUCIO_BOLONHA_FUNARO .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Empresa_BERTIN .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Empresa_GRUPO_BR_VIAS .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Empresa_J_F .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Empresa_MARFRIG .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Empresa_OESTE_SUL_EMPREENDIMENTOS_IMOBILIARIOS .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Fraude_CUI_BONO .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:OrgaoPublico_CAIXA_ECONOMICA_FEDERAL .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:OrgaoPublico_FGTS .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Pessoa_EDUARDO_CUNHA .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Pessoa_FABIO_CLETO .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Pessoa_GEDDEL_VIEIRA_LIMA .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Pessoa_HENRIQUE_EDUARDO_ALVES .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:menciona ex:Pessoa_LUCIO_BOLONHA_FUNARO .
+ex:Noticia_MPF_APRESENTA_4_DENUNCIAS_POR_FRAUDE_DE_R_3_BILH fr:relataFraude ex:Fraude_CUI_BONO .
+ex:Pessoa_EDUARDO_CUNHA fr:atuouComo ex:Role_CUNHA .
+ex:Pessoa_FABIO_CLETO fr:atuouComo ex:Role_CLETO .
+ex:Pessoa_GEDDEL_VIEIRA_LIMA fr:atuouComo ex:Role_GEDDEL .
+ex:Pessoa_HENRIQUE_EDUARDO_ALVES fr:atuouComo ex:Role_HENRIQUE_ALVES .
+ex:Pessoa_LUCIO_BOLONHA_FUNARO fr:atuouComo ex:Role_FUNARO .
+ex:Role_CLETO fr:relacionadaCom ex:OrgaoPublico_CAIXA_ECONOMICA_FEDERAL .
+ex:Role_CUNHA fr:relacionadaCom ex:OrgaoPublico_CAIXA_ECONOMICA_FEDERAL .
+ex:Role_FUNARO fr:relacionadaCom ex:Pessoa_EDUARDO_CUNHA .
+ex:Role_GEDDEL fr:relacionadaCom ex:OrgaoPublico_CAIXA_ECONOMICA_FEDERAL .
+ex:Role_HENRIQUE_ALVES fr:relacionadaCom ex:OrgaoPublico_CAIXA_ECONOMICA_FEDERAL .
+ex:Empresa_VTCLOG a fr:Empresa ;
+    fr:mencaoOriginal "VTCLog" ;
+    fr:nomeNormalizado "VTCLOG" .
+
+ex:Fraude_CORRUPCAO_VTCLOG a fr:Fraude ;
+    fr:mencaoOriginal "corrupção ativa" ;
+    fr:nomeNormalizado "CORRUPCAO_VTCLOG" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "A suspeita da comissão era de que a VTCLog, empresa de logística da qual ele é sócio, havia oferecido vantagens indevidas a um diretor do Ministério da Saúde em troca de um aditivo num contrato para armazenamento e distribuição de insumos, entre eles vacinas." .
+
+ex:Fraude_FRAUDE_INSS a fr:Fraude ;
+    fr:mencaoOriginal "fraude do INSS" ;
+    fr:nomeNormalizado "FRAUDE_INSS" ;
+    fr:tipoFraude fr:DesvioRecursosPublicos ;
+    fr:trechoOrigem "Tanto Weverton quanto Willer são investigados no escândalo do INSS, sob suspeita de terem se beneficiado do esquema que roubou bilhões de reais de aposentadorias." .
+
+ex:Noticia_QUESTOES_SILVESTRES a fr:Noticia ;
+    fr:mencaoOriginal "questões silvestres" ;
+    fr:nomeNormalizado "QUESTOES_SILVESTRES" .
+
+ex:OrgaoPublico_INSS a fr:OrgaoPublico ;
+    fr:mencaoOriginal "INSS" ;
+    fr:nomeNormalizado "INSS" .
+
+ex:OrgaoPublico_MINISTERIO_DA_SAUDE a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Ministério da Saúde" ;
+    fr:nomeNormalizado "MINISTERIO_DA_SAUDE" .
+
+ex:Pessoa_CARLOS_ALBERTO_DE_SA a fr:Pessoa ;
+    fr:mencaoOriginal "Carlos Alberto de Sá" ;
+    fr:nomeNormalizado "CARLOS_ALBERTO_DE_SA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_ROBERTO_FERREIRA_DIAS a fr:Pessoa ;
+    fr:mencaoOriginal "Roberto Ferreira Dias" ;
+    fr:nomeNormalizado "ROBERTO_FERREIRA_DIAS" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_TERESA_CRISTINA_REIS_DE_SA a fr:Pessoa ;
+    fr:mencaoOriginal "Teresa Cristina Reis de Sá" ;
+    fr:nomeNormalizado "TERESA_CRISTINA_REIS_DE_SA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_WEVERTON_ROCHA a fr:Pessoa ;
+    fr:mencaoOriginal "Weverton Rocha" ;
+    fr:nomeNormalizado "WEVERTON_ROCHA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_WILLER_TOMAZ a fr:Pessoa ;
+    fr:mencaoOriginal "Willer Tomaz" ;
+    fr:nomeNormalizado "WILLER_TOMAZ" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_CARLOS_ALBERTO_DE_SA_ROLE a fr:Role ;
+    fr:mencaoOriginal "sócio" ;
+    fr:cargo "sócio da VTCLog" .
+
+ex:Role_ROBERTO_FERREIRA_DIAS_ROLE a fr:Role ;
+    fr:mencaoOriginal "diretor de Logística do Ministério da Saúde" ;
+    fr:cargo "diretor de Logística do Ministério da Saúde" .
+
+ex:Role_TERESA_CRISTINA_REIS_DE_SA_ROLE a fr:Role ;
+    fr:mencaoOriginal "sócia" ;
+    fr:cargo "sócia da VTCLog" .
+
+ex:Role_WEVERTON_ROCHA_ROLE a fr:Role ;
+    fr:mencaoOriginal "senador" ;
+    fr:cargo "senador" .
+
+ex:Role_WILLER_TOMAZ_ROLE a fr:Role ;
+    fr:mencaoOriginal "advogado" ;
+    fr:cargo "advogado" .
+
+ex:Fraude_CORRUPCAO_VTCLOG fr:envolveEmpresa ex:Empresa_VTCLOG .
+ex:Fraude_CORRUPCAO_VTCLOG fr:envolveOrgao ex:OrgaoPublico_MINISTERIO_DA_SAUDE .
+ex:Fraude_CORRUPCAO_VTCLOG fr:envolvePessoa ex:Pessoa_CARLOS_ALBERTO_DE_SA .
+ex:Fraude_CORRUPCAO_VTCLOG fr:envolvePessoa ex:Pessoa_ROBERTO_FERREIRA_DIAS .
+ex:Fraude_CORRUPCAO_VTCLOG fr:envolvePessoa ex:Pessoa_TERESA_CRISTINA_REIS_DE_SA .
+ex:Fraude_FRAUDE_INSS fr:envolveOrgao ex:OrgaoPublico_INSS .
+ex:Fraude_FRAUDE_INSS fr:envolvePessoa ex:Pessoa_WEVERTON_ROCHA .
+ex:Fraude_FRAUDE_INSS fr:envolvePessoa ex:Pessoa_WILLER_TOMAZ .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:Empresa_VTCLOG .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:Fraude_CORRUPCAO_VTCLOG .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:Fraude_FRAUDE_INSS .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:OrgaoPublico_INSS .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:OrgaoPublico_MINISTERIO_DA_SAUDE .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:Pessoa_CARLOS_ALBERTO_DE_SA .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:Pessoa_ROBERTO_FERREIRA_DIAS .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:Pessoa_TERESA_CRISTINA_REIS_DE_SA .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:Pessoa_WEVERTON_ROCHA .
+ex:Noticia_QUESTOES_SILVESTRES fr:menciona ex:Pessoa_WILLER_TOMAZ .
+ex:Noticia_QUESTOES_SILVESTRES fr:relataFraude ex:Fraude_CORRUPCAO_VTCLOG .
+ex:Noticia_QUESTOES_SILVESTRES fr:relataFraude ex:Fraude_FRAUDE_INSS .
+ex:Pessoa_CARLOS_ALBERTO_DE_SA fr:atuouComo ex:Role_CARLOS_ALBERTO_DE_SA_ROLE .
+ex:Pessoa_ROBERTO_FERREIRA_DIAS fr:atuouComo ex:Role_ROBERTO_FERREIRA_DIAS_ROLE .
+ex:Pessoa_TERESA_CRISTINA_REIS_DE_SA fr:atuouComo ex:Role_TERESA_CRISTINA_REIS_DE_SA_ROLE .
+ex:Pessoa_WEVERTON_ROCHA fr:atuouComo ex:Role_WEVERTON_ROCHA_ROLE .
+ex:Pessoa_WILLER_TOMAZ fr:atuouComo ex:Role_WILLER_TOMAZ_ROLE .
+ex:Role_CARLOS_ALBERTO_DE_SA_ROLE fr:relacionadaCom ex:Empresa_VTCLOG .
+ex:Role_ROBERTO_FERREIRA_DIAS_ROLE fr:relacionadaCom ex:OrgaoPublico_MINISTERIO_DA_SAUDE .
+ex:Role_TERESA_CRISTINA_REIS_DE_SA_ROLE fr:relacionadaCom ex:Empresa_VTCLOG .
+ex:Empresa_HEARTLAND_TRI_STATE a fr:Empresa ;
+    fr:mencaoOriginal "Heartland Tri-State" ;
+    fr:nomeNormalizado "HEARTLAND_TRI_STATE" .
+
+ex:Fraude_ABATE_DE_PORCOS a fr:Fraude ;
+    fr:mencaoOriginal "abate de porcos" ;
+    fr:nomeNormalizado "ABATE_DE_PORCOS" ;
+    fr:tipoFraude fr:FraudeBancaria ;
+    fr:trechoOrigem "O golpe, conhecido como \"abate de porcos\", é comum no segmento de ativos virtuais, no qual as vítimas são enganadas a investir em sistemas fraudulentos." .
+
+ex:Municipio_ELKHART a fr:Municipio ;
+    fr:mencaoOriginal "Elkhart" ;
+    fr:nomeNormalizado "ELKHART" .
+
+ex:Noticia_GOLPE_ABATE_DE_PORCOS a fr:Noticia ;
+    fr:mencaoOriginal "Golpe âabate de porcosâ: homem que desviou milhÃµes pega 24 anos de prisÃ£o" ;
+    fr:nomeNormalizado "GOLPE_ABATE_DE_PORCOS" .
+
+ex:Pessoa_SHAN_HANES a fr:Pessoa ;
+    fr:mencaoOriginal "Shan Hanes" ;
+    fr:nomeNormalizado "SHAN_HANES" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Role_SHAN_HANES a fr:Role ;
+    fr:mencaoOriginal "executivo Shan Hanes" ;
+    fr:nomeNormalizado "EXECUTIVO_SHAN_HANES" ;
+    fr:cargo "executivo no banco Heartland Tri-State" .
+
+ex:Fraude_ABATE_DE_PORCOS fr:envolveEmpresa ex:Empresa_HEARTLAND_TRI_STATE .
+ex:Fraude_ABATE_DE_PORCOS fr:envolvePessoa ex:Pessoa_SHAN_HANES .
+ex:Fraude_ABATE_DE_PORCOS fr:ocorreEm ex:Municipio_ELKHART .
+ex:Noticia_GOLPE_ABATE_DE_PORCOS fr:menciona ex:Empresa_HEARTLAND_TRI_STATE .
+ex:Noticia_GOLPE_ABATE_DE_PORCOS fr:menciona ex:Fraude_ABATE_DE_PORCOS .
+ex:Noticia_GOLPE_ABATE_DE_PORCOS fr:menciona ex:Municipio_ELKHART .
+ex:Noticia_GOLPE_ABATE_DE_PORCOS fr:menciona ex:Pessoa_SHAN_HANES .
+ex:Noticia_GOLPE_ABATE_DE_PORCOS fr:relataFraude ex:Fraude_ABATE_DE_PORCOS .
+ex:Pessoa_SHAN_HANES fr:atuouComo ex:Role_SHAN_HANES .
+ex:Role_SHAN_HANES fr:relacionadaCom ex:Empresa_HEARTLAND_TRI_STATE .
+ex:Empresa_BANCO_DIGIMAIS a fr:Empresa ;
+    fr:mencaoOriginal "Digimais" ;
+    fr:nomeNormalizado "BANCO_DIGIMAIS" .
+
+ex:Empresa_BANCO_MASTER a fr:Empresa ;
+    fr:mencaoOriginal "Banco Master" ;
+    fr:nomeNormalizado "BANCO_MASTER" .
+
+ex:Empresa_BA_INVESTIMENTOS a fr:Empresa ;
+    fr:mencaoOriginal "BA Investimentos" ;
+    fr:nomeNormalizado "BA_INVESTIMENTOS" .
+
+ex:Empresa_ID_CORRETORA a fr:Empresa ;
+    fr:mencaoOriginal "ID" ;
+    fr:nomeNormalizado "ID_CORRETORA" .
+
+ex:Empresa_REAG a fr:Empresa ;
+    fr:mencaoOriginal "Reag" ;
+    fr:nomeNormalizado "REAG" .
+
+ex:Fraude_FRAUDE_BANCARIA_DIGIMAIS a fr:Fraude ;
+    fr:mencaoOriginal "fraude bancária" ;
+    fr:nomeNormalizado "FRAUDE_BANCARIA_DIGIMAIS" ;
+    fr:tipoFraude fr:FraudeBancaria ;
+    fr:trechoOrigem "O escândalo do finado Banco Master, que desde o ano passado vem sacudindo os três poderes da República e o mercado financeiro, tem camuflado uma nova crise na praça. Trata-se do Digimais, o banco do bispo Edir Macedo, da Igreja Universal, que tem como braço político o partido Republicanos. Segundo estimativas de mercado, o patrimônio líquido da instituição está negativo em cerca de 8,5 bilhões de reais." .
+
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS a fr:Noticia ;
+    fr:mencaoOriginal "baixios das altas finanças" ;
+    fr:nomeNormalizado "BAIXIOS_DAS_ALTAS_FINANCAS" .
+
+ex:Pessoa_ALDEMIR_BENDINE a fr:Pessoa ;
+    fr:mencaoOriginal "Aldemir Bendine" ;
+    fr:nomeNormalizado "ALDEMIR_BENDINE" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_EDIR_MACEDO a fr:Pessoa ;
+    fr:mencaoOriginal "Edir Macedo" ;
+    fr:nomeNormalizado "EDIR_MACEDO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_JOAO_URBANEJA a fr:Pessoa ;
+    fr:mencaoOriginal "João Urbaneja" ;
+    fr:nomeNormalizado "JOAO_URBANEJA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_THIAGO_URBANEJA a fr:Pessoa ;
+    fr:mencaoOriginal "Thiago Urbaneja" ;
+    fr:nomeNormalizado "THIAGO_URBANEJA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_ALDEMIR_BENDINE_ROLE a fr:Role ;
+    fr:mencaoOriginal "presidente do Digimais" ;
+    fr:nomeNormalizado "PRESIDENTE_DO_DIGIMAIS" ;
+    fr:cargo "presidente do Digimais" .
+
+ex:Role_EDIR_MACEDO_ROLE a fr:Role ;
+    fr:mencaoOriginal "controlador" ;
+    fr:nomeNormalizado "CONTROLADOR" ;
+    fr:cargo "controlador do Digimais" .
+
+ex:Role_JOAO_URBANEJA_ROLE a fr:Role ;
+    fr:mencaoOriginal "responsável pelo Digimais" ;
+    fr:nomeNormalizado "RESPONSAVEL_PELA_DIGIMAIS" ;
+    fr:cargo "responsável pelo Digimais" .
+
+ex:Role_THIAGO_URBANEJA_ROLE a fr:Role ;
+    fr:mencaoOriginal "presidente do Digimais" ;
+    fr:nomeNormalizado "PRESIDENTE_DO_DIGIMAIS" ;
+    fr:cargo "presidente do Digimais" .
+
+ex:Fraude_FRAUDE_BANCARIA_DIGIMAIS fr:envolveEmpresa ex:Empresa_BANCO_DIGIMAIS .
+ex:Fraude_FRAUDE_BANCARIA_DIGIMAIS fr:envolveEmpresa ex:Empresa_BANCO_MASTER .
+ex:Fraude_FRAUDE_BANCARIA_DIGIMAIS fr:envolveEmpresa ex:Empresa_ID_CORRETORA .
+ex:Fraude_FRAUDE_BANCARIA_DIGIMAIS fr:envolveEmpresa ex:Empresa_REAG .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Empresa_BANCO_DIGIMAIS .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Empresa_BANCO_MASTER .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Empresa_BA_INVESTIMENTOS .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Empresa_ID_CORRETORA .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Empresa_REAG .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Fraude_FRAUDE_BANCARIA_DIGIMAIS .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Pessoa_ALDEMIR_BENDINE .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Pessoa_EDIR_MACEDO .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Pessoa_JOAO_URBANEJA .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:menciona ex:Pessoa_THIAGO_URBANEJA .
+ex:Noticia_BAIXIOS_DAS_ALTAS_FINANCAS fr:relataFraude ex:Fraude_FRAUDE_BANCARIA_DIGIMAIS .
+ex:Pessoa_ALDEMIR_BENDINE fr:atuouComo ex:Role_ALDEMIR_BENDINE_ROLE .
+ex:Pessoa_EDIR_MACEDO fr:atuouComo ex:Role_EDIR_MACEDO_ROLE .
+ex:Pessoa_JOAO_URBANEJA fr:atuouComo ex:Role_JOAO_URBANEJA_ROLE .
+ex:Pessoa_THIAGO_URBANEJA fr:atuouComo ex:Role_THIAGO_URBANEJA_ROLE .
+ex:Role_ALDEMIR_BENDINE_ROLE fr:relacionadaCom ex:Empresa_BANCO_DIGIMAIS .
+ex:Role_EDIR_MACEDO_ROLE fr:relacionadaCom ex:Empresa_BANCO_DIGIMAIS .
+ex:Role_JOAO_URBANEJA_ROLE fr:relacionadaCom ex:Empresa_BANCO_DIGIMAIS .
+ex:Role_THIAGO_URBANEJA_ROLE fr:relacionadaCom ex:Empresa_BANCO_DIGIMAIS .
+ex:Empresa_BAMBINO_HOLDINGS a fr:Empresa ;
+    fr:mencaoOriginal "Bambino Holdings" ;
+    fr:nomeNormalizado "BAMBINO_HOLDINGS" .
+
+ex:Fraude_SUBORNO_ECCLESTONE a fr:Fraude ;
+    fr:mencaoOriginal "suborno" ;
+    fr:nomeNormalizado "SUBORNO" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "A procuradoria de Munique acusou-lhe de suborno. Em causa está o suposto pagamento por parte do inglês de 33,5 milhões de euros a um antigo diretor do banco público BayernLB." .
+
+ex:Noticia_BERNIE_ECCLESTONE_SUBORNO a fr:Noticia ;
+    fr:mencaoOriginal "O dirigente inglês, que está sob investigação pela venda dos direitos comerciais da categoria, conversou com o Diário." ;
+    fr:nomeNormalizado "BERNIE_ECCLESTONE_SUBORNO" .
+
+ex:OrgaoPublico_BAYERNLB a fr:OrgaoPublico ;
+    fr:mencaoOriginal "BayernLB" ;
+    fr:nomeNormalizado "BAYERNLB" .
+
+ex:Pessoa_BERNIE_ECCLESTONE a fr:Pessoa ;
+    fr:mencaoOriginal "Bernie Ecclestone" ;
+    fr:nomeNormalizado "BERNIE_ECCLESTONE" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_GERHARD_GRIBKOWSKY a fr:Pessoa ;
+    fr:mencaoOriginal "Gerhard Gribkowsky" ;
+    fr:nomeNormalizado "GERHARD_GRIBKOWSKY" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Role_BERNIE_ECCLESTONE_ROLE a fr:Role ;
+    fr:mencaoOriginal "dirigente" ;
+    fr:nomeNormalizado "DIRIGENTE" ;
+    fr:cargo "dirigente da Fórmula 1" .
+
+ex:Role_GERHARD_GRIBKOWSKY_ROLE a fr:Role ;
+    fr:mencaoOriginal "antigo diretor do banco público BayernLB" ;
+    fr:nomeNormalizado "ANTIGO_DIRETOR_DO_BANCO_PUBLICO_BAYERNLB" ;
+    fr:cargo "antigo diretor do banco público BayernLB" .
+
+ex:Fraude_SUBORNO_ECCLESTONE fr:envolveEmpresa ex:Empresa_BAMBINO_HOLDINGS .
+ex:Fraude_SUBORNO_ECCLESTONE fr:envolveOrgao ex:OrgaoPublico_BAYERNLB .
+ex:Fraude_SUBORNO_ECCLESTONE fr:envolvePessoa ex:Pessoa_BERNIE_ECCLESTONE .
+ex:Fraude_SUBORNO_ECCLESTONE fr:envolvePessoa ex:Pessoa_GERHARD_GRIBKOWSKY .
+ex:Noticia_BERNIE_ECCLESTONE_SUBORNO fr:menciona ex:Empresa_BAMBINO_HOLDINGS .
+ex:Noticia_BERNIE_ECCLESTONE_SUBORNO fr:menciona ex:Fraude_SUBORNO_ECCLESTONE .
+ex:Noticia_BERNIE_ECCLESTONE_SUBORNO fr:menciona ex:OrgaoPublico_BAYERNLB .
+ex:Noticia_BERNIE_ECCLESTONE_SUBORNO fr:menciona ex:Pessoa_BERNIE_ECCLESTONE .
+ex:Noticia_BERNIE_ECCLESTONE_SUBORNO fr:menciona ex:Pessoa_GERHARD_GRIBKOWSKY .
+ex:Noticia_BERNIE_ECCLESTONE_SUBORNO fr:relataFraude ex:Fraude_SUBORNO_ECCLESTONE .
+ex:Pessoa_BERNIE_ECCLESTONE fr:atuouComo ex:Role_BERNIE_ECCLESTONE_ROLE .
+ex:Pessoa_GERHARD_GRIBKOWSKY fr:atuouComo ex:Role_GERHARD_GRIBKOWSKY_ROLE .
+ex:Role_BERNIE_ECCLESTONE_ROLE fr:relacionadaCom ex:Empresa_BAMBINO_HOLDINGS .
+ex:Role_GERHARD_GRIBKOWSKY_ROLE fr:relacionadaCom ex:OrgaoPublico_BAYERNLB .
+ex:Empresa_BANCO_MASTER a fr:Empresa ;
+    fr:mencaoOriginal "Banco Master" ;
+    fr:nomeNormalizado "BANCO_MASTER" .
+
+ex:Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS a fr:Fraude ;
+    fr:mencaoOriginal "esquema de emissão e negociação de títulos de crédito fraudulentos" ;
+    fr:nomeNormalizado "ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS" ;
+    fr:tipoFraude fr:FraudeBancaria ;
+    fr:trechoOrigem "Augusto Ferreira Lima foi preso em novembro de 2025, durante a primeira fase da Operação Compliance Zero, deflagrada pela Polícia Federal para investigar um suposto esquema de emissão e negociação de títulos de crédito fraudulentos envolvendo instituições financeiras." .
+
+ex:Noticia_PF_MARCA_DEPOIMENTO_DE_AUGUSTO_LIMA a fr:Noticia ;
+    fr:mencaoOriginal "PF marca depoimento de Augusto Lima, ex-sócio de Vorcaro, para sexta" ;
+    fr:nomeNormalizado "PF_MARCA_DEPOIMENTO_DE_AUGUSTO_LIMA" .
+
+ex:Pessoa_AUGUSTO_FERREIRA_LIMA a fr:Pessoa ;
+    fr:mencaoOriginal "Augusto Ferreira Lima" ;
+    fr:nomeNormalizado "AUGUSTO_FERREIRA_LIMA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_DANIEL_VORCARO a fr:Pessoa ;
+    fr:mencaoOriginal "Daniel Vorcaro" ;
+    fr:nomeNormalizado "DANIEL_VORCARO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_AUGUSTO_LIMA a fr:Role ;
+    fr:mencaoOriginal "ex-sócio do banqueiro Daniel Vorcaro" ;
+    fr:nomeNormalizado "EX_SOCIO_DO_BANQUEIRO_DANIEL_VORCARO" ;
+    fr:cargo "ex-sócio do banqueiro Daniel Vorcaro" .
+
+ex:Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS fr:envolveEmpresa ex:Empresa_BANCO_MASTER .
+ex:Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS fr:envolvePessoa ex:Pessoa_AUGUSTO_FERREIRA_LIMA .
+ex:Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS fr:envolvePessoa ex:Pessoa_DANIEL_VORCARO .
+ex:Noticia_PF_MARCA_DEPOIMENTO_DE_AUGUSTO_LIMA fr:menciona ex:Empresa_BANCO_MASTER .
+ex:Noticia_PF_MARCA_DEPOIMENTO_DE_AUGUSTO_LIMA fr:menciona ex:Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS .
+ex:Noticia_PF_MARCA_DEPOIMENTO_DE_AUGUSTO_LIMA fr:menciona ex:Pessoa_AUGUSTO_FERREIRA_LIMA .
+ex:Noticia_PF_MARCA_DEPOIMENTO_DE_AUGUSTO_LIMA fr:menciona ex:Pessoa_DANIEL_VORCARO .
+ex:Noticia_PF_MARCA_DEPOIMENTO_DE_AUGUSTO_LIMA fr:relataFraude ex:Fraude_ESQUEMA_TITULOS_CREDITO_FRAUDULENTOS .
+ex:Pessoa_AUGUSTO_FERREIRA_LIMA fr:atuouComo ex:Role_AUGUSTO_LIMA .
+ex:Role_AUGUSTO_LIMA fr:relacionadaCom ex:Pessoa_DANIEL_VORCARO .
+ex:Empresa_BANCO_DO_BRASIL a fr:Empresa ;
+    fr:mencaoOriginal "Banco do Brasil" ;
+    fr:nomeNormalizado "BANCO_DO_BRASIL" .
+
+ex:Empresa_BANCO_RURAL a fr:Empresa ;
+    fr:mencaoOriginal "Banco Rural" ;
+    fr:nomeNormalizado "BANCO_RURAL" .
+
+ex:Empresa_BMG a fr:Empresa ;
+    fr:mencaoOriginal "BMG" ;
+    fr:nomeNormalizado "BMG" .
+
+ex:Empresa_DUSSALDORF_COMPANY_LTD a fr:Empresa ;
+    fr:mencaoOriginal "Dusseldorf Company Ltda" ;
+    fr:nomeNormalizado "DUSSALDORF_COMPANY_LTD" .
+
+ex:Fraude_MENSALAO a fr:Fraude ;
+    fr:mencaoOriginal "mensalão" ;
+    fr:tipoFraude fr:LavagemDinheiro ;
+    fr:trechoOrigem "No Supremo Tribunal Federal (STF), ele é acusado de evasão de divisas e lavagem de dinheiro por ter recebido em uma conta no exterior cerca de 10 milhões de reais pela campanha do PT, advindos supostamente do esquema." .
+
+ex:Noticia_MENSALAO_DUDA_MENDONCA a fr:Noticia ;
+    fr:mencaoOriginal "Personagens do ‘mensalão’: Duda Mendonça, o marqueteiro" .
+
+ex:Pessoa_DUDA_MENDONCA a fr:Pessoa ;
+    fr:mencaoOriginal "Duda Mendonça" ;
+    fr:nomeNormalizado "DUDA_MENDONCA" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Pessoa_ZILMAR_FERNANDES a fr:Pessoa ;
+    fr:mencaoOriginal "Zilmar Fernandes" ;
+    fr:nomeNormalizado "ZILMAR_FERNANDES" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Role_DUDA_MENDONCA a fr:Role ;
+    fr:mencaoOriginal "Duda Mendonça" ;
+    fr:cargo "publicitário da campanha que levou Lula ao Planalto" .
+
+ex:Role_ZILMAR_FERNANDES a fr:Role ;
+    fr:mencaoOriginal "Zilmar Fernandes" ;
+    fr:cargo "sócia de Mendonça" .
+
+ex:Fraude_MENSALAO fr:envolveEmpresa ex:Empresa_BANCO_RURAL .
+ex:Fraude_MENSALAO fr:envolveEmpresa ex:Empresa_BMG .
+ex:Fraude_MENSALAO fr:envolveEmpresa ex:Empresa_DUSSALDORF_COMPANY_LTD .
+ex:Fraude_MENSALAO fr:envolvePessoa ex:Pessoa_DUDA_MENDONCA .
+ex:Fraude_MENSALAO fr:envolvePessoa ex:Pessoa_ZILMAR_FERNANDES .
+ex:Noticia_MENSALAO_DUDA_MENDONCA fr:menciona ex:Empresa_BANCO_DO_BRASIL .
+ex:Noticia_MENSALAO_DUDA_MENDONCA fr:menciona ex:Empresa_BANCO_RURAL .
+ex:Noticia_MENSALAO_DUDA_MENDONCA fr:menciona ex:Empresa_BMG .
+ex:Noticia_MENSALAO_DUDA_MENDONCA fr:menciona ex:Empresa_DUSSALDORF_COMPANY_LTD .
+ex:Noticia_MENSALAO_DUDA_MENDONCA fr:menciona ex:Fraude_MENSALAO .
+ex:Noticia_MENSALAO_DUDA_MENDONCA fr:menciona ex:Pessoa_DUDA_MENDONCA .
+ex:Noticia_MENSALAO_DUDA_MENDONCA fr:menciona ex:Pessoa_ZILMAR_FERNANDES .
+ex:Noticia_MENSALAO_DUDA_MENDONCA fr:relataFraude ex:Fraude_MENSALAO .
+ex:Pessoa_DUDA_MENDONCA fr:atuouComo ex:Role_DUDA_MENDONCA .
+ex:Pessoa_ZILMAR_FERNANDES fr:atuouComo ex:Role_ZILMAR_FERNANDES .
+ex:Role_DUDA_MENDONCA fr:relacionadaCom ex:Fraude_MENSALAO .
+ex:Role_ZILMAR_FERNANDES fr:relacionadaCom ex:Pessoa_DUDA_MENDONCA .
+ex:Empresa_BANCO_MASTER a fr:Empresa ;
+    fr:mencaoOriginal "Banco Master" ;
+    fr:nomeNormalizado "BANCO_MASTER" .
+
+ex:Empresa_CREDITO_E_MERCADO a fr:Empresa ;
+    fr:mencaoOriginal "Crédito e Mercado" ;
+    fr:nomeNormalizado "CREDITO_E_MERCADO" .
+
+ex:Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV a fr:Fraude ;
+    fr:mencaoOriginal "fraude em investimentos" ;
+    fr:nomeNormalizado "FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "Alvo de operação da Polícia Federal (PF) nesta terça-feira (27/10), o ex-presidente do São Roque Prev, Vanderlei Massarioli, foi condenado a ressarcir R$ 93,1 milhões ao Instituto de Previdência Social dos Servidores Municipais por investimentos no Banco Master." .
+
+ex:Municipio_SAO_ROQUE a fr:Municipio ;
+    fr:mencaoOriginal "São Roque" ;
+    fr:nomeNormalizado "SAO_ROQUE" .
+
+ex:Noticia_MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES a fr:Noticia ;
+    fr:mencaoOriginal "Master: ex-gestor do São Roque Prev foi condenado a devolver R$ 93 milhões" ;
+    fr:nomeNormalizado "MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES" .
+
+ex:OrgaoPublico_SAO_ROQUE_PREV a fr:OrgaoPublico ;
+    fr:mencaoOriginal "São Roque Prev" ;
+    fr:nomeNormalizado "SAO_ROQUE_PREV" .
+
+ex:Pessoa_VANDERLEI_MASSARIOOLI a fr:Pessoa ;
+    fr:mencaoOriginal "Vanderlei Massarioli" ;
+    fr:nomeNormalizado "VANDERLEI_MASSARIOOLI" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Role_VANDERLEI_MASSARIOOLI a fr:Role ;
+    fr:mencaoOriginal "ex-presidente do São Roque Prev" ;
+    fr:nomeNormalizado "EX_PRESIDENTE_DO_SAO_ROQUE_PREV" ;
+    fr:cargo "ex-presidente do São Roque Prev" .
+
+ex:Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV fr:envolveEmpresa ex:Empresa_BANCO_MASTER .
+ex:Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV fr:envolveEmpresa ex:Empresa_CREDITO_E_MERCADO .
+ex:Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV fr:envolveOrgao ex:OrgaoPublico_SAO_ROQUE_PREV .
+ex:Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV fr:envolvePessoa ex:Pessoa_VANDERLEI_MASSARIOOLI .
+ex:Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV fr:ocorreEm ex:Municipio_SAO_ROQUE .
+ex:Noticia_MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES fr:menciona ex:Empresa_BANCO_MASTER .
+ex:Noticia_MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES fr:menciona ex:Empresa_CREDITO_E_MERCADO .
+ex:Noticia_MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES fr:menciona ex:Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV .
+ex:Noticia_MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES fr:menciona ex:Municipio_SAO_ROQUE .
+ex:Noticia_MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES fr:menciona ex:OrgaoPublico_SAO_ROQUE_PREV .
+ex:Noticia_MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES fr:menciona ex:Pessoa_VANDERLEI_MASSARIOOLI .
+ex:Noticia_MASTER_EX_GESTOR_DO_SAO_ROQUE_PREV_FOI_CONDENADO_A_DEVOLVER_R_93_MILHOES fr:relataFraude ex:Fraude_FRAUDE_INVESTIMENTOS_SAO_ROQUE_PREV .
+ex:Pessoa_VANDERLEI_MASSARIOOLI fr:atuouComo ex:Role_VANDERLEI_MASSARIOOLI .
+ex:Role_VANDERLEI_MASSARIOOLI fr:relacionadaCom ex:OrgaoPublico_SAO_ROQUE_PREV .
+ex:Empresa_MEGALIC a fr:Empresa ;
+    fr:mencaoOriginal "Megalic" ;
+    fr:nomeNormalizado "MEGALIC" .
+
+ex:Fraude_FRAUDE_EM_LICITACAO_MEGALIC a fr:Fraude ;
+    fr:mencaoOriginal "fraude na licitação" ;
+    fr:nomeNormalizado "FRAUDE_EM_LICITACAO" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "Tal aberração só foi possível, soube-se depois, porque houve fraude na licitação para beneficiá-la." .
+
+ex:Municipio_MACEIO a fr:Municipio ;
+    fr:mencaoOriginal "Maceió" ;
+    fr:nomeNormalizado "MACEIO" .
+
+ex:Noticia_QUESTOES_VULTOSAS a fr:Noticia ;
+    fr:mencaoOriginal "questões vultosas" ;
+    fr:nomeNormalizado "QUESTOES_VULTOSAS" .
+
+ex:OrgaoPublico_FNDE a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Fundo Nacional de Desenvolvimento da Educação (FNDE)" ;
+    fr:nomeNormalizado "FNDE" .
+
+ex:Pessoa_ARTHUR_LIRA a fr:Pessoa ;
+    fr:mencaoOriginal "Arthur Lira" ;
+    fr:nomeNormalizado "ARTHUR_LIRA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_EDMUNDO_CATUNDA a fr:Pessoa ;
+    fr:mencaoOriginal "Edmundo Catunda" ;
+    fr:nomeNormalizado "EDMUNDO_CATUNDA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_GLAUCIA a fr:Pessoa ;
+    fr:mencaoOriginal "Glaucia" ;
+    fr:nomeNormalizado "GLAUCIA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_LUCIANO_CAVACANTE a fr:Pessoa ;
+    fr:mencaoOriginal "Luciano Cavalcante" ;
+    fr:nomeNormalizado "LUCIANO_CAVACANTE" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_ROBERTA_LINS a fr:Pessoa ;
+    fr:mencaoOriginal "Roberta Lins" ;
+    fr:nomeNormalizado "ROBERTA_LINS" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_WANDERSON_RIBEIRO_JOSINO_DE_JESUS a fr:Pessoa ;
+    fr:mencaoOriginal "Wanderson Ribeiro Josino de Jesus" ;
+    fr:nomeNormalizado "WANDERSON_RIBEIRO_JOSINO_DE_JESUS" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_ARTHUR_LIRA a fr:Role ;
+    fr:mencaoOriginal "presidente da Câmara" ;
+    fr:nomeNormalizado "PRESIDENTE_DA_CAMARA" ;
+    fr:cargo "presidente da Câmara" .
+
+ex:Role_EDMUNDO_CATUNDA a fr:Role ;
+    fr:mencaoOriginal "dono da Megalic" ;
+    fr:nomeNormalizado "DONO_DA_MEGALIC" ;
+    fr:cargo "dono da Megalic" .
+
+ex:Role_GLAUCIA a fr:Role ;
+    fr:mencaoOriginal "trabalhou no gabinete de Lira entre 2015 e 2016" ;
+    fr:nomeNormalizado "TRABALHOU_NO_GABINETE_DE_LIRA_ENTRE_2015_E_2016" ;
+    fr:cargo "trabalhou no gabinete de Lira entre 2015 e 2016" .
+
+ex:Role_LUCIANO_CAVACANTE a fr:Role ;
+    fr:mencaoOriginal "faz-tudo da família" ;
+    fr:nomeNormalizado "FAZ_TUDO_DA_FAMILIA" ;
+    fr:cargo "faz-tudo da família" .
+
+ex:Role_ROBERTA_LINS a fr:Role ;
+    fr:mencaoOriginal "dona da Megalic" ;
+    fr:nomeNormalizado "DONA_DA_MEGALIC" ;
+    fr:cargo "dona da Megalic" .
+
+ex:Role_WANDERSON_RIBEIRO_JOSINO_DE_JESUS a fr:Role ;
+    fr:mencaoOriginal "motorista" ;
+    fr:nomeNormalizado "MOTORISTA" ;
+    fr:cargo "motorista" .
+
+ex:Fraude_FRAUDE_EM_LICITACAO_MEGALIC fr:envolveEmpresa ex:Empresa_MEGALIC .
+ex:Fraude_FRAUDE_EM_LICITACAO_MEGALIC fr:envolvePessoa ex:Pessoa_ARTHUR_LIRA .
+ex:Fraude_FRAUDE_EM_LICITACAO_MEGALIC fr:envolvePessoa ex:Pessoa_EDMUNDO_CATUNDA .
+ex:Fraude_FRAUDE_EM_LICITACAO_MEGALIC fr:envolvePessoa ex:Pessoa_LUCIANO_CAVACANTE .
+ex:Fraude_FRAUDE_EM_LICITACAO_MEGALIC fr:envolvePessoa ex:Pessoa_ROBERTA_LINS .
+ex:Fraude_FRAUDE_EM_LICITACAO_MEGALIC fr:ocorreEm ex:Municipio_MACEIO .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:Empresa_MEGALIC .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:Fraude_FRAUDE_EM_LICITACAO_MEGALIC .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:Municipio_MACEIO .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:OrgaoPublico_FNDE .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:Pessoa_ARTHUR_LIRA .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:Pessoa_EDMUNDO_CATUNDA .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:Pessoa_GLAUCIA .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:Pessoa_LUCIANO_CAVACANTE .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:Pessoa_ROBERTA_LINS .
+ex:Noticia_QUESTOES_VULTOSAS fr:menciona ex:Pessoa_WANDERSON_RIBEIRO_JOSINO_DE_JESUS .
+ex:Noticia_QUESTOES_VULTOSAS fr:relataFraude ex:Fraude_FRAUDE_EM_LICITACAO_MEGALIC .
+ex:Pessoa_ARTHUR_LIRA fr:atuouComo ex:Role_ARTHUR_LIRA .
+ex:Pessoa_EDMUNDO_CATUNDA fr:atuouComo ex:Role_EDMUNDO_CATUNDA .
+ex:Pessoa_GLAUCIA fr:atuouComo ex:Role_GLAUCIA .
+ex:Pessoa_LUCIANO_CAVACANTE fr:atuouComo ex:Role_LUCIANO_CAVACANTE .
+ex:Pessoa_ROBERTA_LINS fr:atuouComo ex:Role_ROBERTA_LINS .
+ex:Pessoa_WANDERSON_RIBEIRO_JOSINO_DE_JESUS fr:atuouComo ex:Role_WANDERSON_RIBEIRO_JOSINO_DE_JESUS .
+ex:Role_EDMUNDO_CATUNDA fr:relacionadaCom ex:Empresa_MEGALIC .
+ex:Role_LUCIANO_CAVACANTE fr:relacionadaCom ex:Empresa_MEGALIC .
+ex:Role_ROBERTA_LINS fr:relacionadaCom ex:Empresa_MEGALIC .
+ex:Empresa_BALNEY_ENTERPRISES_CORP a fr:Empresa ;
+    fr:mencaoOriginal "Balney Enterprises Corp." ;
+    fr:nomeNormalizado "BALNEY_ENTERPRISES_CORP" .
+
+ex:Empresa_MEGA_STAR_ENTERPRISES a fr:Empresa ;
+    fr:mencaoOriginal "Mega Star Enterprises" ;
+    fr:nomeNormalizado "MEGA_STAR_ENTERPRISES" .
+
+ex:Empresa_MOSSACK_FONSECA a fr:Empresa ;
+    fr:mencaoOriginal "Mossack Fonseca" ;
+    fr:nomeNormalizado "MOSSACK_FONSECA" .
+
+ex:Empresa_UMBELINA_SA a fr:Empresa ;
+    fr:mencaoOriginal "Umbelina S.A." ;
+    fr:nomeNormalizado "UMBELINA_SA" .
+
+ex:Fraude_ESCANDALO_FIFA a fr:Fraude ;
+    fr:mencaoOriginal "escândalo de corrupção da Fifa" ;
+    fr:nomeNormalizado "ESCANDALO_CORRUPCAO_FIFA" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "Documentos revelam que o escritório de advocacia pertencente a um integrante do comitê de ética na Fifa tinha relações comerciais com 3 homens que foram indiciados no escândalo de corrupção da entidade que coordena o futebol mundial." .
+
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA a fr:Noticia ;
+    fr:mencaoOriginal "Documentos ligam comitê de ética a 3 acusados no escândalo da Fifa" ;
+    fr:nomeNormalizado "DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA" .
+
+ex:OrgaoPublico_FIFA a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Fifa" ;
+    fr:nomeNormalizado "FIFA" .
+
+ex:Pessoa_EUGENIO_FIGUEREDO a fr:Pessoa ;
+    fr:mencaoOriginal "Eugenio Figueredo" ;
+    fr:nomeNormalizado "EUGENIO_FIGUEREDO" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_HUGO_JINKIS a fr:Pessoa ;
+    fr:mencaoOriginal "Hugo Jinkis" ;
+    fr:nomeNormalizado "HUGO_JINKIS" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_JEROME_VALCKE a fr:Pessoa ;
+    fr:mencaoOriginal "Jérôme Valcke" ;
+    fr:nomeNormalizado "JEROME_VALCKE" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_JUAN_PEDRO_DAMIANI a fr:Pessoa ;
+    fr:mencaoOriginal "Juan Pedro Damiani" ;
+    fr:nomeNormalizado "JUAN_PEDRO_DAMIANI" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_LIONEL_MESSI a fr:Pessoa ;
+    fr:mencaoOriginal "Lionel Messi" ;
+    fr:nomeNormalizado "LIONEL_MESSI" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_MARIANO_JINKIS a fr:Pessoa ;
+    fr:mencaoOriginal "Mariano Jinkis" ;
+    fr:nomeNormalizado "MARIANO_JINKIS" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_MICHEL_PLATINI a fr:Pessoa ;
+    fr:mencaoOriginal "Michel Platini" ;
+    fr:nomeNormalizado "MICHEL_PLATINI" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_DAMIANI a fr:Role ;
+    fr:mencaoOriginal "Juan Pedro Damiani" ;
+    fr:cargo "integrante do Comitê Independente de Ética da Fifa" .
+
+ex:Role_FIGUEREDO a fr:Role ;
+    fr:mencaoOriginal "Eugenio Figueredo" ;
+    fr:cargo "ex-vice-presidente da Fifa" .
+
+ex:Role_VALCKE a fr:Role ;
+    fr:mencaoOriginal "Jérôme Valcke" ;
+    fr:cargo "secretário-geral da Fifa" .
+
+ex:Fraude_ESCANDALO_FIFA fr:envolveEmpresa ex:Empresa_BALNEY_ENTERPRISES_CORP .
+ex:Fraude_ESCANDALO_FIFA fr:envolveEmpresa ex:Empresa_MOSSACK_FONSECA .
+ex:Fraude_ESCANDALO_FIFA fr:envolveEmpresa ex:Empresa_UMBELINA_SA .
+ex:Fraude_ESCANDALO_FIFA fr:envolveOrgao ex:OrgaoPublico_FIFA .
+ex:Fraude_ESCANDALO_FIFA fr:envolvePessoa ex:Pessoa_EUGENIO_FIGUEREDO .
+ex:Fraude_ESCANDALO_FIFA fr:envolvePessoa ex:Pessoa_HUGO_JINKIS .
+ex:Fraude_ESCANDALO_FIFA fr:envolvePessoa ex:Pessoa_JEROME_VALCKE .
+ex:Fraude_ESCANDALO_FIFA fr:envolvePessoa ex:Pessoa_MARIANO_JINKIS .
+ex:Fraude_ESCANDALO_FIFA fr:envolvePessoa ex:Pessoa_MICHEL_PLATINI .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Empresa_BALNEY_ENTERPRISES_CORP .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Empresa_MEGA_STAR_ENTERPRISES .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Empresa_MOSSACK_FONSECA .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Empresa_UMBELINA_SA .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Fraude_ESCANDALO_FIFA .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:OrgaoPublico_FIFA .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Pessoa_EUGENIO_FIGUEREDO .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Pessoa_HUGO_JINKIS .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Pessoa_JEROME_VALCKE .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Pessoa_JUAN_PEDRO_DAMIANI .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Pessoa_LIONEL_MESSI .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Pessoa_MARIANO_JINKIS .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:menciona ex:Pessoa_MICHEL_PLATINI .
+ex:Noticia_DOCUMENTOS_LIGAM_COMITE_DE_ETICA_A_3_ACUSADOS_NO_ESCANDALO_DA_FIFA fr:relataFraude ex:Fraude_ESCANDALO_FIFA .
+ex:Pessoa_EUGENIO_FIGUEREDO fr:atuouComo ex:Role_FIGUEREDO .
+ex:Pessoa_JEROME_VALCKE fr:atuouComo ex:Role_VALCKE .
+ex:Pessoa_JUAN_PEDRO_DAMIANI fr:atuouComo ex:Role_DAMIANI .
+ex:Role_DAMIANI fr:relacionadaCom ex:OrgaoPublico_FIFA .
+ex:Role_FIGUEREDO fr:relacionadaCom ex:OrgaoPublico_FIFA .
+ex:Role_VALCKE fr:relacionadaCom ex:OrgaoPublico_FIFA .
+ex:Empresa_NELSON_WILANS_ADVOCADOS a fr:Empresa ;
+    fr:mencaoOriginal "Nelson Wilians Advogados" ;
+    fr:nomeNormalizado "NELSON_WILANS_ADVOCADOS" .
+
+ex:Fraude_OPERACAO_DISTRATO a fr:Fraude ;
+    fr:mencaoOriginal "suposta comercialização de créditos irregulares de ICMS" ;
+    fr:nomeNormalizado "COMERCIALIZACAO_CREDITOS_IRREGULARES_ICMS" ;
+    fr:tipoFraude fr:DesvioRecursosPublicos ;
+    fr:trechoOrigem "O advogado foi alvo da Operação Distrato, que investiga suposta comercialização de créditos irregulares de ICMS em São Paulo" .
+
+ex:Noticia_OPERACAO_DISTRATO a fr:Noticia ;
+    fr:mencaoOriginal "Operação Distrato" .
+
+ex:Pessoa_NELSON_WILANS_FRATONI_RODRIGUES a fr:Pessoa ;
+    fr:mencaoOriginal "Nelson Wilians Fratoni Rodrigues" ;
+    fr:nomeNormalizado "NELSON_WILANS_FRATONI_RODRIGUES" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_NELSON_WILANS a fr:Role ;
+    fr:mencaoOriginal "Nelson Wilians Fratoni Rodrigues" ;
+    fr:cargo "fundador e CEO do escritório Nelson Wilians Advogados" .
+
+ex:Fraude_OPERACAO_DISTRATO fr:envolveEmpresa ex:Empresa_NELSON_WILANS_ADVOCADOS .
+ex:Fraude_OPERACAO_DISTRATO fr:envolvePessoa ex:Pessoa_NELSON_WILANS_FRATONI_RODRIGUES .
+ex:Noticia_OPERACAO_DISTRATO fr:menciona ex:Empresa_NELSON_WILANS_ADVOCADOS .
+ex:Noticia_OPERACAO_DISTRATO fr:menciona ex:Fraude_OPERACAO_DISTRATO .
+ex:Noticia_OPERACAO_DISTRATO fr:menciona ex:Pessoa_NELSON_WILANS_FRATONI_RODRIGUES .
+ex:Noticia_OPERACAO_DISTRATO fr:relataFraude ex:Fraude_OPERACAO_DISTRATO .
+ex:Pessoa_NELSON_WILANS_FRATONI_RODRIGUES fr:atuouComo ex:Role_NELSON_WILANS .
+ex:Role_NELSON_WILANS fr:relacionadaCom ex:Empresa_NELSON_WILANS_ADVOCADOS .
+ex:Empresa_BANCO_MASTER a fr:Empresa ;
+    fr:mencaoOriginal "Banco Master" ;
+    fr:nomeNormalizado "BANCO_MASTER" .
+
+ex:Empresa_GLOBO a fr:Empresa ;
+    fr:mencaoOriginal "Globo" ;
+    fr:nomeNormalizado "GLOBO" .
+
+ex:Fraude_MANIPULACAO_PRECOS_BANCO_MASTER a fr:Fraude ;
+    fr:mencaoOriginal "MANIPULACAO_PRECOS_BANCO_MASTER" ;
+    fr:nomeNormalizado "MANIPULACAO_PRECOS_BANCO_MASTER" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "O ex-banqueiro estava incomodado com uma reportagem de abril de 2025 intitulada “Gestores do Master respondem a processo por operações fraudulentas e manipulação de preços”." .
+
+ex:Noticia_EXECUTIVO_DA_GLOBO_DISCUTIU_LINHA_EDITORIAL_DE_JORNA a fr:Noticia ;
+    fr:mencaoOriginal "Executivo da Globo discutiu linha editorial de jornal com Vorcaro" ;
+    fr:nomeNormalizado "EXECUTIVO_DA_GLOBO_DISCUTIU_LINHA_EDITORIAL_DE_JORNA" .
+
+ex:Pessoa_DANIEL_VORCARO a fr:Pessoa ;
+    fr:mencaoOriginal "Daniel Vorcaro" ;
+    fr:nomeNormalizado "DANIEL_VORCARO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_FREDERIC_KACHAR a fr:Pessoa ;
+    fr:mencaoOriginal "Frederic Kachar" ;
+    fr:nomeNormalizado "FREDERIC_KACHAR" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_KACHAR a fr:Role ;
+    fr:mencaoOriginal "KACHAR" ;
+    fr:cargo "CEO da Editora Globo, InfoGlobo e Globo Condé Nast" .
+
+ex:Role_VORCARO a fr:Role ;
+    fr:mencaoOriginal "VORCARO" ;
+    fr:cargo "ex-dono do Banco Master" .
+
+ex:Fraude_MANIPULACAO_PRECOS_BANCO_MASTER fr:envolveEmpresa ex:Empresa_BANCO_MASTER .
+ex:Fraude_MANIPULACAO_PRECOS_BANCO_MASTER fr:envolvePessoa ex:Pessoa_DANIEL_VORCARO .
+ex:Noticia_EXECUTIVO_DA_GLOBO_DISCUTIU_LINHA_EDITORIAL_DE_JORNA fr:menciona ex:Empresa_BANCO_MASTER .
+ex:Noticia_EXECUTIVO_DA_GLOBO_DISCUTIU_LINHA_EDITORIAL_DE_JORNA fr:menciona ex:Empresa_GLOBO .
+ex:Noticia_EXECUTIVO_DA_GLOBO_DISCUTIU_LINHA_EDITORIAL_DE_JORNA fr:menciona ex:Fraude_MANIPULACAO_PRECOS_BANCO_MASTER .
+ex:Noticia_EXECUTIVO_DA_GLOBO_DISCUTIU_LINHA_EDITORIAL_DE_JORNA fr:menciona ex:Pessoa_DANIEL_VORCARO .
+ex:Noticia_EXECUTIVO_DA_GLOBO_DISCUTIU_LINHA_EDITORIAL_DE_JORNA fr:menciona ex:Pessoa_FREDERIC_KACHAR .
+ex:Noticia_EXECUTIVO_DA_GLOBO_DISCUTIU_LINHA_EDITORIAL_DE_JORNA fr:relataFraude ex:Fraude_MANIPULACAO_PRECOS_BANCO_MASTER .
+ex:Pessoa_DANIEL_VORCARO fr:atuouComo ex:Role_VORCARO .
+ex:Pessoa_FREDERIC_KACHAR fr:atuouComo ex:Role_KACHAR .
+ex:Role_KACHAR fr:relacionadaCom ex:Empresa_GLOBO .
+ex:Role_VORCARO fr:relacionadaCom ex:Empresa_BANCO_MASTER .
+ex:Empresa_DOLCE_GABBANA a fr:Empresa ;
+    fr:mencaoOriginal "Dolce & Gabbana" ;
+    fr:nomeNormalizado "DOLCE_GABBANA" .
+
+ex:Empresa_GLOBO a fr:Empresa ;
+    fr:mencaoOriginal "Globo" ;
+    fr:nomeNormalizado "GLOBO" .
+
+ex:Empresa_MEDIASET a fr:Empresa ;
+    fr:mencaoOriginal "Mediaset" ;
+    fr:nomeNormalizado "MEDIASET" .
+
+ex:Fraude_FRAUDE_FISCAL_BERLUSCONI a fr:Fraude ;
+    fr:mencaoOriginal "sonegação" ;
+    fr:nomeNormalizado "FRAUDE_FISCAL_BERLUSCONI" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "Outro caso notável de sonegação está em julgamento na Itália: o ex-premiê Silvio Berlusconi é acusado também de uso de paraíso fiscal para fugir dos impostos relativos a seu império de mídia, a Mediaset." .
+
+ex:Fraude_FRAUDE_FISCAL_DOLCE_GABBANA a fr:Fraude ;
+    fr:mencaoOriginal "fraude fiscal" ;
+    fr:nomeNormalizado "FRAUDE_FISCAL_DOLCE_GABBANA" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "Dois estilistas muito bem sucedidos, Domenico Dolce e Stefano Gabbana, os criadores da Dolce & Gabbana, foram pilhados numa fraude fiscal." .
+
+ex:Fraude_FRAUDE_FISCAL_GLOBO a fr:Fraude ;
+    fr:mencaoOriginal "fraude da Globo" ;
+    fr:nomeNormalizado "FRAUDE_FISCAL_GLOBO" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "Já faz mais de um mês que um documento publicado pelo blog Cafezinho explicitou uma sonegação particularmente selvagem da Globo." .
+
+ex:Localidade_ILHAS_VIRGENS_BRITANICAS a fr:Localidade ;
+    fr:mencaoOriginal "Ilhas Virgens, britânicas" ;
+    fr:nomeNormalizado "ILHAS_VIRGENS_BRITANICAS" .
+
+ex:Localidade_ITALIA a fr:Localidade ;
+    fr:mencaoOriginal "Itália" ;
+    fr:nomeNormalizado "ITALIA" .
+
+ex:Localidade_LUXEMBURGO a fr:Localidade ;
+    fr:mencaoOriginal "Luxemburgo" ;
+    fr:nomeNormalizado "LUXEMBURGO" .
+
+ex:Noticia_FRAUDE_DA_GLOBO a fr:Noticia ;
+    fr:mencaoOriginal "A inaceitável falta de ação da mídia, da justiça e dos políticos em relação à fraude da Globo." ;
+    fr:nomeNormalizado "FRAUDE_DA_GLOBO" .
+
+ex:Pessoa_DOMENICO_DOLCE a fr:Pessoa ;
+    fr:mencaoOriginal "Domenico Dolce" ;
+    fr:nomeNormalizado "DOMENICO_DOLCE" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Pessoa_SILVIO_BERLUSCONI a fr:Pessoa ;
+    fr:mencaoOriginal "Silvio Berlusconi" ;
+    fr:nomeNormalizado "SILVIO_BERLUSCONI" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Pessoa_STEFANO_GABBANA a fr:Pessoa ;
+    fr:mencaoOriginal "Stefano Gabbana" ;
+    fr:nomeNormalizado "STEFANO_GABBANA" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Role_DOMENICO_DOLCE_ROLE a fr:Role ;
+    fr:mencaoOriginal "Domenico Dolce" ;
+    fr:nomeNormalizado "DOMENICO_DOLCE" ;
+    fr:cargo "estilista" .
+
+ex:Role_SILVIO_BERLUSCONI_ROLE a fr:Role ;
+    fr:mencaoOriginal "Silvio Berlusconi" ;
+    fr:nomeNormalizado "SILVIO_BERLUSCONI" ;
+    fr:cargo "ex-premiê" .
+
+ex:Role_STEFANO_GABBANA_ROLE a fr:Role ;
+    fr:mencaoOriginal "Stefano Gabbana" ;
+    fr:nomeNormalizado "STEFANO_GABBANA" ;
+    fr:cargo "estilista" .
+
+ex:Fraude_FRAUDE_FISCAL_BERLUSCONI fr:envolveEmpresa ex:Empresa_MEDIASET .
+ex:Fraude_FRAUDE_FISCAL_BERLUSCONI fr:envolvePessoa ex:Pessoa_SILVIO_BERLUSCONI .
+ex:Fraude_FRAUDE_FISCAL_BERLUSCONI fr:ocorreEm ex:Localidade_ITALIA .
+ex:Fraude_FRAUDE_FISCAL_DOLCE_GABBANA fr:envolveEmpresa ex:Empresa_DOLCE_GABBANA .
+ex:Fraude_FRAUDE_FISCAL_DOLCE_GABBANA fr:envolvePessoa ex:Pessoa_DOMENICO_DOLCE .
+ex:Fraude_FRAUDE_FISCAL_DOLCE_GABBANA fr:envolvePessoa ex:Pessoa_STEFANO_GABBANA .
+ex:Fraude_FRAUDE_FISCAL_DOLCE_GABBANA fr:ocorreEm ex:Localidade_ITALIA .
+ex:Fraude_FRAUDE_FISCAL_GLOBO fr:envolveEmpresa ex:Empresa_GLOBO .
+ex:Fraude_FRAUDE_FISCAL_GLOBO fr:ocorreEm ex:Localidade_ILHAS_VIRGENS_BRITANICAS .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Empresa_DOLCE_GABBANA .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Empresa_GLOBO .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Empresa_MEDIASET .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Fraude_FRAUDE_FISCAL_BERLUSCONI .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Fraude_FRAUDE_FISCAL_DOLCE_GABBANA .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Fraude_FRAUDE_FISCAL_GLOBO .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Localidade_ILHAS_VIRGENS_BRITANICAS .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Localidade_ITALIA .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Localidade_LUXEMBURGO .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Pessoa_DOMENICO_DOLCE .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Pessoa_SILVIO_BERLUSCONI .
+ex:Noticia_FRAUDE_DA_GLOBO fr:menciona ex:Pessoa_STEFANO_GABBANA .
+ex:Noticia_FRAUDE_DA_GLOBO fr:relataFraude ex:Fraude_FRAUDE_FISCAL_BERLUSCONI .
+ex:Noticia_FRAUDE_DA_GLOBO fr:relataFraude ex:Fraude_FRAUDE_FISCAL_DOLCE_GABBANA .
+ex:Noticia_FRAUDE_DA_GLOBO fr:relataFraude ex:Fraude_FRAUDE_FISCAL_GLOBO .
+ex:Pessoa_DOMENICO_DOLCE fr:atuouComo ex:Role_DOMENICO_DOLCE_ROLE .
+ex:Pessoa_SILVIO_BERLUSCONI fr:atuouComo ex:Role_SILVIO_BERLUSCONI_ROLE .
+ex:Pessoa_STEFANO_GABBANA fr:atuouComo ex:Role_STEFANO_GABBANA_ROLE .
+ex:Role_DOMENICO_DOLCE_ROLE fr:relacionadaCom ex:Empresa_DOLCE_GABBANA .
+ex:Role_SILVIO_BERLUSCONI_ROLE fr:relacionadaCom ex:Empresa_MEDIASET .
+ex:Role_STEFANO_GABBANA_ROLE fr:relacionadaCom ex:Empresa_DOLCE_GABBANA .
+ex:Empresa_BANCO_MASTER a fr:Empresa ;
+    fr:mencaoOriginal "Banco Master" ;
+    fr:nomeNormalizado "BANCO_MASTER" .
+
+ex:Empresa_NOAH_EMPREENDIMENTOS a fr:Empresa ;
+    fr:mencaoOriginal "Noah Empreendimentos" ;
+    fr:nomeNormalizado "NOAH_EMPREENDIMENTOS" .
+
+ex:Fraude_CASO_MASTER a fr:Fraude ;
+    fr:mencaoOriginal "Caso Master" ;
+    fr:nomeNormalizado "SUSPEITAS_FRAUDES_FINANCEIRAS_BANCO_MASTER" ;
+    fr:tipoFraude fr:OutroTipo .
+
+ex:Noticia_EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS a fr:Noticia ;
+    fr:mencaoOriginal "Ex-diretor do BC diz que alertou para riscos na compra do Master pelo BRB" ;
+    fr:nomeNormalizado "EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS" .
+
+ex:OrgaoPublico_BANCO_BRASILIA a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Banco de Brasília (BRB)" ;
+    fr:nomeNormalizado "BANCO_BRASILIA" .
+
+ex:OrgaoPublico_BANCO_CENTRAL a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Banco Central (BC)" ;
+    fr:nomeNormalizado "BANCO_CENTRAL" .
+
+ex:Pessoa_PAULO_SERGIO_NEVES_DE_SOUSA a fr:Pessoa ;
+    fr:mencaoOriginal "Paulo Sérgio Neves de Souza" ;
+    fr:nomeNormalizado "PAULO_SERGIO_NEVES_DE_SOUSA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_PAULO_SERGIO a fr:Role ;
+    fr:mencaoOriginal "ex-integrante do Banco Central" ;
+    fr:nomeNormalizado "EX_INTEGRANTE_DO_BANCO_CENTRAL" ;
+    fr:cargo "ex-integrante do Banco Central" .
+
+ex:Fraude_CASO_MASTER fr:envolveEmpresa ex:Empresa_BANCO_MASTER .
+ex:Fraude_CASO_MASTER fr:envolveOrgao ex:OrgaoPublico_BANCO_BRASILIA .
+ex:Noticia_EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS fr:menciona ex:Empresa_BANCO_MASTER .
+ex:Noticia_EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS fr:menciona ex:Empresa_NOAH_EMPREENDIMENTOS .
+ex:Noticia_EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS fr:menciona ex:Fraude_CASO_MASTER .
+ex:Noticia_EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS fr:menciona ex:OrgaoPublico_BANCO_BRASILIA .
+ex:Noticia_EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS fr:menciona ex:OrgaoPublico_BANCO_CENTRAL .
+ex:Noticia_EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS fr:menciona ex:Pessoa_PAULO_SERGIO_NEVES_DE_SOUSA .
+ex:Noticia_EX_DIRETOR_DO_BC_DIZ_QUE_ALERTOU_PARA_RISCOS fr:relataFraude ex:Fraude_CASO_MASTER .
+ex:Pessoa_PAULO_SERGIO_NEVES_DE_SOUSA fr:atuouComo ex:Role_PAULO_SERGIO .
+ex:Role_PAULO_SERGIO fr:relacionadaCom ex:OrgaoPublico_BANCO_CENTRAL .
+ex:Empresa_EUCALIPTO_BRASIL a fr:Empresa ;
+    fr:mencaoOriginal "Eucalipto Brasil" ;
+    fr:nomeNormalizado "EUCALIPTO_BRASIL" .
+
+ex:Fraude_GREENFIELD a fr:Fraude ;
+    fr:mencaoOriginal "fraudaram fundos de pensão" ;
+    fr:nomeNormalizado "FRAUDE_FUNDOS_PENSAO_FIP_FLORESTAL" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "De acordo com o MPF (Ministério Público Federal), eles fraudaram fundos de pensão como o Petros e o Funcef." .
+
+ex:Municipio_ANDRADINA a fr:Municipio ;
+    fr:mencaoOriginal "Andradina" ;
+    fr:nomeNormalizado "ANDRADINA" .
+
+ex:Municipio_MATO_GROSSO_DO_SUL a fr:Municipio ;
+    fr:mencaoOriginal "Mato Grosso do Sul" ;
+    fr:nomeNormalizado "MATO_GROSSO_DO_SUL" .
+
+ex:Municipio_SAO_PAULO a fr:Municipio ;
+    fr:mencaoOriginal "São Paulo" ;
+    fr:nomeNormalizado "SAO_PAULO" .
+
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 a fr:Noticia ;
+    fr:mencaoOriginal "Polícia Federal investiga fundos de pensão na 2º fase da Operação Greenfield" ;
+    fr:nomeNormalizado "OPERACAO_GREENFIELD_FASE_2" .
+
+ex:OrgaoPublico_FUNCEF a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Funcef" ;
+    fr:nomeNormalizado "FUNCEF" .
+
+ex:OrgaoPublico_PETROS a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Petros" ;
+    fr:nomeNormalizado "PETROS" .
+
+ex:Pessoa_MARIO_CELSO_LINCOLN_LOPES a fr:Pessoa ;
+    fr:mencaoOriginal "Mário Celso Lincoln Lopes" ;
+    fr:nomeNormalizado "MARIO_CELSO_LINCOLN_LOPES" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_MARIO_CELSO_LOPES a fr:Pessoa ;
+    fr:mencaoOriginal "Mário Celso Lopes" ;
+    fr:nomeNormalizado "MARIO_CELSO_LOPES" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_MARIO_CELSO_LINCOLN_LOPES_ROLE a fr:Role ;
+    fr:mencaoOriginal "Mário Celso Lincoln Lopes" ;
+    fr:nomeNormalizado "MARIO_CELSO_LINCOLN_LOPES" ;
+    fr:cargo "sócio da empresa Eucalipto Brasil" .
+
+ex:Role_MARIO_CELSO_LOPES_ROLE a fr:Role ;
+    fr:mencaoOriginal "Mário Celso Lopes" ;
+    fr:nomeNormalizado "MARIO_CELSO_LOPES" ;
+    fr:cargo "sócio da empresa Eucalipto Brasil" .
+
+ex:Fraude_GREENFIELD fr:envolveEmpresa ex:Empresa_EUCALIPTO_BRASIL .
+ex:Fraude_GREENFIELD fr:envolveOrgao ex:OrgaoPublico_FUNCEF .
+ex:Fraude_GREENFIELD fr:envolveOrgao ex:OrgaoPublico_PETROS .
+ex:Fraude_GREENFIELD fr:envolvePessoa ex:Pessoa_MARIO_CELSO_LINCOLN_LOPES .
+ex:Fraude_GREENFIELD fr:envolvePessoa ex:Pessoa_MARIO_CELSO_LOPES .
+ex:Fraude_GREENFIELD fr:ocorreEm ex:Municipio_ANDRADINA .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:menciona ex:Empresa_EUCALIPTO_BRASIL .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:menciona ex:Fraude_GREENFIELD .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:menciona ex:Municipio_ANDRADINA .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:menciona ex:Municipio_MATO_GROSSO_DO_SUL .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:menciona ex:Municipio_SAO_PAULO .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:menciona ex:OrgaoPublico_FUNCEF .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:menciona ex:OrgaoPublico_PETROS .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:menciona ex:Pessoa_MARIO_CELSO_LINCOLN_LOPES .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:menciona ex:Pessoa_MARIO_CELSO_LOPES .
+ex:Noticia_OPERACAO_GREENFIELD_FASE_2 fr:relataFraude ex:Fraude_GREENFIELD .
+ex:Pessoa_MARIO_CELSO_LINCOLN_LOPES fr:atuouComo ex:Role_MARIO_CELSO_LINCOLN_LOPES_ROLE .
+ex:Pessoa_MARIO_CELSO_LOPES fr:atuouComo ex:Role_MARIO_CELSO_LOPES_ROLE .
+ex:Role_MARIO_CELSO_LINCOLN_LOPES_ROLE fr:relacionadaCom ex:Empresa_EUCALIPTO_BRASIL .
+ex:Role_MARIO_CELSO_LOPES_ROLE fr:relacionadaCom ex:Empresa_EUCALIPTO_BRASIL .
+ex:Empresa_EMPIRE a fr:Empresa ;
+    fr:mencaoOriginal "Empire" ;
+    fr:nomeNormalizado "EMPIRE" .
+
+ex:Empresa_GEE_EVENTOS_ESPORTIVOS a fr:Empresa ;
+    fr:mencaoOriginal "GEE Eventos Esportivos Ltda" ;
+    fr:nomeNormalizado "GEE_EVENTOS_ESPORTIVOS" .
+
+ex:Empresa_GLOBO a fr:Empresa ;
+    fr:mencaoOriginal "TV Globo" ;
+    fr:nomeNormalizado "GLOBO" .
+
+ex:Empresa_GLOBOSAT a fr:Empresa ;
+    fr:mencaoOriginal "Globosat" ;
+    fr:nomeNormalizado "GLOBOSAT" .
+
+ex:Empresa_GLOBO_OVERSEAS a fr:Empresa ;
+    fr:mencaoOriginal "Globo Overseas" ;
+    fr:nomeNormalizado "GLOBO_OVERSEAS" .
+
+ex:Empresa_ISMM_INVESTMENTS_AG a fr:Empresa ;
+    fr:mencaoOriginal "ISMM Investments AG" ;
+    fr:nomeNormalizado "ISMM_INVESTMENTS_AG" .
+
+ex:Empresa_PORTO_ESPERANCA a fr:Empresa ;
+    fr:mencaoOriginal "Porto Esperança" ;
+    fr:nomeNormalizado "PORTO_ESPERANCA" .
+
+ex:Empresa_POWER a fr:Empresa ;
+    fr:mencaoOriginal "Power" ;
+    fr:nomeNormalizado "POWER" .
+
+ex:Fraude_SONEGACAO_GLOBO_COPA_2002 a fr:Fraude ;
+    fr:mencaoOriginal "sonegação de impostos da Globo" ;
+    fr:nomeNormalizado "SONEGACAO_GLOBO" ;
+    fr:tipoFraude fr:DesvioRecursosPublicos ;
+    fr:trechoOrigem "A Globo sonegou impostos, mediante fraude, no montante de 183 milhões de reais, em valores atualizados em 2006." .
+
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 a fr:Noticia ;
+    fr:mencaoOriginal "sonegação de impostos da Globo envolvendo os direitos de transmissão da Copa do Mundo de 2002" ;
+    fr:nomeNormalizado "SONEGACAO_GLOBO_COPA_2002" .
+
+ex:Pessoa_JOAO_ROBERTO_MARINHO a fr:Pessoa ;
+    fr:mencaoOriginal "João Roberto Marinho" ;
+    fr:nomeNormalizado "JOAO_ROBERTO_MARINHO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_JOSE_AMERICO_BUENTES a fr:Pessoa ;
+    fr:mencaoOriginal "José Américo Buentes" ;
+    fr:nomeNormalizado "JOSE_AMERICO_BUENTES" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_JOSE_ROBERTO_MARINHO a fr:Pessoa ;
+    fr:mencaoOriginal "José Roberto Marinho" ;
+    fr:nomeNormalizado "JOSE_ROBERTO_MARINHO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_MARIANA_GROSS a fr:Pessoa ;
+    fr:mencaoOriginal "Mariana Gross" ;
+    fr:nomeNormalizado "MARIANA_GROSS" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Pessoa_ROBERTO_IRINEU_MARINHO a fr:Pessoa ;
+    fr:mencaoOriginal "Roberto Irineu Marinho" ;
+    fr:nomeNormalizado "ROBERTO_IRINEU_MARINHO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_BUENTES a fr:Role ;
+    fr:mencaoOriginal "advogado" ;
+    fr:cargo "advogado" .
+
+ex:Role_GROSS a fr:Role ;
+    fr:mencaoOriginal "apresentadora da TV Globo" ;
+    fr:cargo "apresentadora da TV Globo" .
+
+ex:Role_JOAO_ROBERTO_MARINHO a fr:Role ;
+    fr:mencaoOriginal "irmão" ;
+    fr:cargo "irmão de Roberto Irineu Marinho e José Roberto Marinho" .
+
+ex:Role_JOSE_ROBERTO_MARINHO a fr:Role ;
+    fr:mencaoOriginal "irmão" ;
+    fr:cargo "irmão de Roberto Irineu Marinho e João Roberto Marinho" .
+
+ex:Role_ROBERTO_IRINEU_MARINHO a fr:Role ;
+    fr:mencaoOriginal "irmão" ;
+    fr:cargo "irmão de João Roberto Marinho e José Roberto Marinho" .
+
+ex:Fraude_SONEGACAO_GLOBO_COPA_2002 fr:envolveEmpresa ex:Empresa_EMPIRE .
+ex:Fraude_SONEGACAO_GLOBO_COPA_2002 fr:envolveEmpresa ex:Empresa_GEE_EVENTOS_ESPORTIVOS .
+ex:Fraude_SONEGACAO_GLOBO_COPA_2002 fr:envolveEmpresa ex:Empresa_GLOBO .
+ex:Fraude_SONEGACAO_GLOBO_COPA_2002 fr:envolveEmpresa ex:Empresa_GLOBOSAT .
+ex:Fraude_SONEGACAO_GLOBO_COPA_2002 fr:envolveEmpresa ex:Empresa_GLOBO_OVERSEAS .
+ex:Fraude_SONEGACAO_GLOBO_COPA_2002 fr:envolveEmpresa ex:Empresa_ISMM_INVESTMENTS_AG .
+ex:Fraude_SONEGACAO_GLOBO_COPA_2002 fr:envolveEmpresa ex:Empresa_PORTO_ESPERANCA .
+ex:Fraude_SONEGACAO_GLOBO_COPA_2002 fr:envolveEmpresa ex:Empresa_POWER .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Empresa_EMPIRE .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Empresa_GEE_EVENTOS_ESPORTIVOS .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Empresa_GLOBO .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Empresa_GLOBOSAT .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Empresa_GLOBO_OVERSEAS .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Empresa_ISMM_INVESTMENTS_AG .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Empresa_PORTO_ESPERANCA .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Empresa_POWER .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Fraude_SONEGACAO_GLOBO_COPA_2002 .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Pessoa_JOAO_ROBERTO_MARINHO .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Pessoa_JOSE_AMERICO_BUENTES .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Pessoa_JOSE_ROBERTO_MARINHO .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Pessoa_MARIANA_GROSS .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:menciona ex:Pessoa_ROBERTO_IRINEU_MARINHO .
+ex:Noticia_SONEGACAO_GLOBO_COPA_2002 fr:relataFraude ex:Fraude_SONEGACAO_GLOBO_COPA_2002 .
+ex:Pessoa_JOAO_ROBERTO_MARINHO fr:atuouComo ex:Role_JOAO_ROBERTO_MARINHO .
+ex:Pessoa_JOSE_AMERICO_BUENTES fr:atuouComo ex:Role_BUENTES .
+ex:Pessoa_JOSE_ROBERTO_MARINHO fr:atuouComo ex:Role_JOSE_ROBERTO_MARINHO .
+ex:Pessoa_MARIANA_GROSS fr:atuouComo ex:Role_GROSS .
+ex:Pessoa_ROBERTO_IRINEU_MARINHO fr:atuouComo ex:Role_ROBERTO_IRINEU_MARINHO .
+ex:Role_BUENTES fr:relacionadaCom ex:Empresa_GLOBO .
+ex:Role_GROSS fr:relacionadaCom ex:Empresa_GLOBO .
+ex:Role_JOAO_ROBERTO_MARINHO fr:relacionadaCom ex:Pessoa_JOSE_ROBERTO_MARINHO .
+ex:Role_JOAO_ROBERTO_MARINHO fr:relacionadaCom ex:Pessoa_ROBERTO_IRINEU_MARINHO .
+ex:Role_JOSE_ROBERTO_MARINHO fr:relacionadaCom ex:Pessoa_JOAO_ROBERTO_MARINHO .
+ex:Role_JOSE_ROBERTO_MARINHO fr:relacionadaCom ex:Pessoa_ROBERTO_IRINEU_MARINHO .
+ex:Role_ROBERTO_IRINEU_MARINHO fr:relacionadaCom ex:Pessoa_JOAO_ROBERTO_MARINHO .
+ex:Role_ROBERTO_IRINEU_MARINHO fr:relacionadaCom ex:Pessoa_JOSE_ROBERTO_MARINHO .
+ex:Municipio_ORLEANS a fr:Municipio ;
+    fr:mencaoOriginal "orleans" ;
+    fr:nomeNormalizado "ORLEANS" .
+
+ex:Role_EX_SECRETARIO_ORLEANS a fr:Role ;
+    fr:mencaoOriginal "ex-secretário de administração" ;
+    fr:cargo "ex-secretário de administração do município de orleans" .
+
+ex:Role_EMPRESARIO_ORLEANS a fr:Role ;
+    fr:mencaoOriginal "proprietário" ;
+    fr:cargo "proprietário da empresa de consultoria" .
+
+ex:Pessoa_EMPRESARIO_ORLEANS a fr:Pessoa ;
+    fr:mencaoOriginal "empresário" ;
+    fr:nomeNormalizado "EMPRESARIO_ORLEANS" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Noticia_FRAUDE_EM_LICITACAO_ORLEANS a fr:Noticia ;
+    fr:mencaoOriginal "por fraude em licitação, agente público e empresário ressarcirão erário em r$ 100 mil" .
+
+ex:Fraude_FRAUDE_EM_LICITACAO_ORLEANS a fr:Fraude ;
+    fr:mencaoOriginal "fraude em licitação" ;
+    fr:tipoFraude fr:DirecionamentoLicitacao ;
+    fr:trechoOrigem "foi então constatado que o ex-secretário elaborou o edital da licitação com uma série de artifícios que macularam o caráter competitivo do certame, direcionando deliberadamente a contratação da empresa com cláusulas ilícitas e discriminatórias." .
+
+ex:OrgaoPublico_PREFEITURA_ORLEANS a fr:OrgaoPublico ;
+    fr:mencaoOriginal "administração municipal" ;
+    fr:nomeNormalizado "PREFEITURA_ORLEANS" .
+
+ex:Pessoa_EX_SECRETARIO_ORLEANS a fr:Pessoa ;
+    fr:mencaoOriginal "ex-secretário" ;
+    fr:nomeNormalizado "EX_SECRETARIO_ORLEANS" ;
+    fr:statusPessoa fr:Condenado .
+
+ex:Empresa_CONSULTORIA_ORLEANS a fr:Empresa ;
+    fr:mencaoOriginal "empresa de consultoria" ;
+    fr:nomeNormalizado "CONSULTORIA_ORLEANS" .
+
+ex:Noticia_FRAUDE_EM_LICITACAO_ORLEANS fr:menciona ex:Pessoa_EMPRESARIO_ORLEANS .
+ex:Role_EX_SECRETARIO_ORLEANS fr:relacionadaCom ex:OrgaoPublico_PREFEITURA_ORLEANS .
+ex:Noticia_FRAUDE_EM_LICITACAO_ORLEANS fr:menciona ex:Pessoa_EX_SECRETARIO_ORLEANS .
+ex:Fraude_FRAUDE_EM_LICITACAO_ORLEANS fr:envolvePessoa ex:Pessoa_EMPRESARIO_ORLEANS .
+ex:Fraude_FRAUDE_EM_LICITACAO_ORLEANS fr:envolvePessoa ex:Pessoa_EX_SECRETARIO_ORLEANS .
+ex:Fraude_FRAUDE_EM_LICITACAO_ORLEANS fr:envolveEmpresa ex:Empresa_CONSULTORIA_ORLEANS .
+ex:Noticia_FRAUDE_EM_LICITACAO_ORLEANS fr:relataFraude ex:Fraude_FRAUDE_EM_LICITACAO_ORLEANS .
+ex:Noticia_FRAUDE_EM_LICITACAO_ORLEANS fr:menciona ex:Municipio_ORLEANS .
+ex:Noticia_FRAUDE_EM_LICITACAO_ORLEANS fr:menciona ex:OrgaoPublico_PREFEITURA_ORLEANS .
+ex:Fraude_FRAUDE_EM_LICITACAO_ORLEANS fr:ocorreEm ex:Municipio_ORLEANS .
+ex:Noticia_FRAUDE_EM_LICITACAO_ORLEANS fr:menciona ex:Empresa_CONSULTORIA_ORLEANS .
+ex:Role_EMPRESARIO_ORLEANS fr:relacionadaCom ex:Empresa_CONSULTORIA_ORLEANS .
+ex:Pessoa_EX_SECRETARIO_ORLEANS fr:atuouComo ex:Role_EX_SECRETARIO_ORLEANS .
+ex:Noticia_FRAUDE_EM_LICITACAO_ORLEANS fr:menciona ex:Fraude_FRAUDE_EM_LICITACAO_ORLEANS .
+ex:Pessoa_EMPRESARIO_ORLEANS fr:atuouComo ex:Role_EMPRESARIO_ORLEANS .
+ex:Pessoa_HELTON_ZEFERINO a fr:Pessoa ;
+    fr:mencaoOriginal "helton zeferino" ;
+    fr:nomeNormalizado "HELTON_ZEFERINO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:OrgaoPublico_CGE a fr:OrgaoPublico ;
+    fr:mencaoOriginal "cge (controladoria-geral do estado)" ;
+    fr:nomeNormalizado "CGE" .
+
+ex:OrgaoPublico_CASA_CIVIL a fr:OrgaoPublico ;
+    fr:mencaoOriginal "casa civil" ;
+    fr:nomeNormalizado "CASA_CIVIL" .
+
+ex:Pessoa_DOUGLAS_BORBA a fr:Pessoa ;
+    fr:mencaoOriginal "douglas borba" ;
+    fr:nomeNormalizado "DOUGLAS_BORBA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Empresa_VEIGAMED a fr:Empresa ;
+    fr:mencaoOriginal "veigamed" ;
+    fr:nomeNormalizado "VEIGAMED" .
+
+ex:Empresa_TS_ELETRONIC a fr:Empresa ;
+    fr:mencaoOriginal "ts eletronic" ;
+    fr:nomeNormalizado "TS_ELETRONIC" .
+
+ex:Empresa_MMJS a fr:Empresa ;
+    fr:mencaoOriginal "mmjs" ;
+    fr:nomeNormalizado "MMJS" .
+
+ex:Pessoa_ANDRE_MOTTA_RIBEIRO a fr:Pessoa ;
+    fr:mencaoOriginal "andré motta ribeiro" ;
+    fr:nomeNormalizado "ANDRE_MOTTA_RIBEIRO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_ANDRE_MOTTA_RIBEIRO_ROLE a fr:Role ;
+    fr:mencaoOriginal "atual secretário da saúde" ;
+    fr:nomeNormalizado "ATUAL_SECRETARIO_DA_SAUDE" ;
+    fr:cargo "atual secretário da saúde" .
+
+ex:OrgaoPublico_SECRETARIA_DE_SAUDE a fr:OrgaoPublico ;
+    fr:mencaoOriginal "secretaria da saúde" ;
+    fr:nomeNormalizado "SECRETARIA_DE_SAUDE" .
+
+ex:Role_HELTON_ZEFERINO_ROLE a fr:Role ;
+    fr:mencaoOriginal "ex-secretário da saúde" ;
+    fr:nomeNormalizado "EX_SECRETARIO_DA_SAUDE" ;
+    fr:cargo "ex-secretário da saúde" .
+
+ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES a fr:Fraude ;
+    fr:mencaoOriginal "compra dos 200 respiradores da veigamed" ;
+    fr:nomeNormalizado "FRAUDE_EM_COMPRA_DE_RESPIRADORES" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "o relatório, ao qual ogrupo ndteve acesso, aponta indícios de irregularidades de oito pessoas. entre elas está o atual secretário da saúde, andré motta ribeiro, e os ex-secretários da casa civil, douglas borba, e da saúde, helton zeferino." .
+
+ex:Role_DOUGLAS_BORBA_ROLE a fr:Role ;
+    fr:mencaoOriginal "ex-secretário da casa civil" ;
+    fr:nomeNormalizado "EX_SECRETARIO_DA_CASA_CIVIL" ;
+    fr:cargo "ex-secretário da casa civil" .
+
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU a fr:Noticia ;
+    fr:mencaoOriginal "a cge (controladoria-geral do estado) entregou, nesta quinta-feira (25), um relatório preliminar de apuração interna no caso da compra dos 200 respiradores da veigamed." ;
+    fr:nomeNormalizado "CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU" .
+
+ex:Empresa_REMOCENTER a fr:Empresa ;
+    fr:mencaoOriginal "remocenter" ;
+    fr:nomeNormalizado "REMOCENTER" .
+
+ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES fr:envolveEmpresa ex:Empresa_VEIGAMED .
+ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES fr:envolveEmpresa ex:Empresa_TS_ELETRONIC .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:relataFraude ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES .
+ex:Role_HELTON_ZEFERINO_ROLE fr:relacionadaCom ex:OrgaoPublico_SECRETARIA_DE_SAUDE .
+ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES fr:envolveOrgao ex:OrgaoPublico_SECRETARIA_DE_SAUDE .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:OrgaoPublico_CGE .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:Pessoa_DOUGLAS_BORBA .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:OrgaoPublico_SECRETARIA_DE_SAUDE .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:Empresa_MMJS .
+ex:Role_DOUGLAS_BORBA_ROLE fr:relacionadaCom ex:OrgaoPublico_CASA_CIVIL .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:Empresa_REMOCENTER .
+ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES fr:envolvePessoa ex:Pessoa_HELTON_ZEFERINO .
+ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES fr:envolvePessoa ex:Pessoa_DOUGLAS_BORBA .
+ex:Pessoa_DOUGLAS_BORBA fr:atuouComo ex:Role_DOUGLAS_BORBA_ROLE .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:Empresa_VEIGAMED .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:Empresa_TS_ELETRONIC .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:Pessoa_HELTON_ZEFERINO .
+ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES fr:envolvePessoa ex:Pessoa_ANDRE_MOTTA_RIBEIRO .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES .
+ex:Role_ANDRE_MOTTA_RIBEIRO_ROLE fr:relacionadaCom ex:OrgaoPublico_SECRETARIA_DE_SAUDE .
+ex:Pessoa_ANDRE_MOTTA_RIBEIRO fr:atuouComo ex:Role_ANDRE_MOTTA_RIBEIRO_ROLE .
+ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES fr:envolveEmpresa ex:Empresa_MMJS .
+ex:Fraude_FRAUDE_EM_COMPRA_DE_RESPIRADORES fr:envolveEmpresa ex:Empresa_REMOCENTER .
+ex:Pessoa_HELTON_ZEFERINO fr:atuouComo ex:Role_HELTON_ZEFERINO_ROLE .
+ex:Noticia_CGE_ENTREGA_RELATORIO_PRELIMINAR_DE_APU fr:menciona ex:Pessoa_ANDRE_MOTTA_RIBEIRO .
+ex:Licitacao_CONTRATO_2020 a fr:Licitacao ;
+    fr:mencaoOriginal "contrato firmado em março deste ano com dispensa de licitação" ;
+    fr:nomeNormalizado "CONTRATO_2020" .
+
+ex:OrgaoPublico_SCPAR_SAO_FRANCISCO_DO_SUL a fr:OrgaoPublico ;
+    fr:mencaoOriginal "scpar de são francisco do sul" ;
+    fr:nomeNormalizado "SCPAR_SAO_FRANCISCO_DO_SUL" .
+
+ex:Municipio_SAO_FRANCISCO_DO_SUL a fr:Municipio ;
+    fr:mencaoOriginal "são francisco do sul" ;
+    fr:nomeNormalizado "SAO_FRANCISCO_DO_SUL" .
+
+ex:Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR a fr:Noticia ;
+    fr:mencaoOriginal "contrato alfa imunização scpar" ;
+    fr:nomeNormalizado "CONTRATO_ALFA_IMUNIZACAO_SCPAR" .
+
+ex:Empresa_ALFA_IMUNIZACAO a fr:Empresa ;
+    fr:mencaoOriginal "alfa imunização e serviços eireli me" ;
+    fr:nomeNormalizado "ALFA_IMUNIZACAO" .
+
+ex:Municipio_IMBITUBA a fr:Municipio ;
+    fr:mencaoOriginal "imbituba" ;
+    fr:nomeNormalizado "IMBITUBA" .
+
+ex:Municipio_URUGUAIANA a fr:Municipio ;
+    fr:mencaoOriginal "uruguaiana" ;
+    fr:nomeNormalizado "URUGUAIANA" .
+
+ex:Fraude_CONTRATO_ALFA_IMUNIZACAO a fr:Fraude ;
+    fr:mencaoOriginal "contrato firmado em março deste ano com dispensa de licitação" ;
+    fr:nomeNormalizado "CONTRATO_ALFA_IMUNIZACAO" ;
+    fr:tipoFraude fr:Superfaturamento ;
+    fr:trechoOrigem "a scpar de são francisco do sul, sociedade de economia mista do estado de sc, divulgou uma nota oficial para tentar explicar o contrato firmado em março deste ano com dispensa de licitação no valor r$ 2.109.561,50." .
+
+ex:Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR fr:menciona ex:Municipio_SAO_FRANCISCO_DO_SUL .
+ex:Licitacao_CONTRATO_2020 fr:realizadaPor ex:OrgaoPublico_SCPAR_SAO_FRANCISCO_DO_SUL .
+ex:Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR fr:menciona ex:Empresa_ALFA_IMUNIZACAO .
+ex:Fraude_CONTRATO_ALFA_IMUNIZACAO fr:envolveOrgao ex:OrgaoPublico_SCPAR_SAO_FRANCISCO_DO_SUL .
+ex:Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR fr:relataFraude ex:Fraude_CONTRATO_ALFA_IMUNIZACAO .
+ex:Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR fr:menciona ex:Municipio_IMBITUBA .
+ex:Fraude_CONTRATO_ALFA_IMUNIZACAO fr:ocorreEm ex:Municipio_SAO_FRANCISCO_DO_SUL .
+ex:Fraude_CONTRATO_ALFA_IMUNIZACAO fr:relativaALicitacao ex:Licitacao_CONTRATO_2020 .
+ex:Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR fr:menciona ex:OrgaoPublico_SCPAR_SAO_FRANCISCO_DO_SUL .
+ex:Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR fr:menciona ex:Licitacao_CONTRATO_2020 .
+ex:Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR fr:menciona ex:Municipio_URUGUAIANA .
+ex:Fraude_CONTRATO_ALFA_IMUNIZACAO fr:envolveEmpresa ex:Empresa_ALFA_IMUNIZACAO .
+ex:Noticia_CONTRATO_ALFA_IMUNIZACAO_SCPAR fr:menciona ex:Fraude_CONTRATO_ALFA_IMUNIZACAO .
+ex:OrgaoPublico_SAMASA_TRES_BARRAS a fr:OrgaoPublico ;
+    fr:mencaoOriginal "samasa (serviço autônomo municipal de água e saneamento ambiental) de três barras" ;
+    fr:nomeNormalizado "SAMASA_TRES_BARRAS" .
+
+ex:Noticia_OSTJ_NEGOU_HABEAS_CORPUS_DE_LUIZ_DIVONSIR_SHIMOGUIRI a fr:Noticia ;
+    fr:mencaoOriginal "ostj(superior tribunal de justiça) negou, na última segunda-feira (15), o pedido de habeas corpus solicitado pela defesa do prefeito detrês barras, luiz divonsir shimoguiri (psd), que é um dos investigados pela operação mensageiro." ;
+    fr:nomeNormalizado "OSTJ_NEGOU_HABEAS_CORPUS_DE_LUIZ_DIVONSIR_SHIMOGUIRI" .
+
+ex:Empresa_SERRANA_ENGENHARIA a fr:Empresa ;
+    fr:mencaoOriginal "serrana engenharia" ;
+    fr:nomeNormalizado "SERRANA_ENGENHARIA" .
+
+ex:Fraude_CORRUPCAO_TRES_BARRAS a fr:Fraude ;
+    fr:mencaoOriginal "recebimento de propina" ;
+    fr:nomeNormalizado "CORRUPCAO_TRES_BARRAS" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "o ministro que julgou o pedido, desembargador jesuíno rissato, usou como detalhes da divulgação como apontamentos da sua decisão como, por exemplo, o recebimento de propina na gestão do prefeito." .
+
+ex:Municipio_TRES_BARRAS a fr:Municipio ;
+    fr:mencaoOriginal "três barras" ;
+    fr:nomeNormalizado "TRES_BARRAS" .
+
+ex:Pessoa_LUIZ_DIVONSIR_SHIMOGUIRI a fr:Pessoa ;
+    fr:mencaoOriginal "luiz divonsir shimoguiri" ;
+    fr:nomeNormalizado "LUIZ_DIVONSIR_SHIMOGUIRI" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_LUIZ_DIVONSIR_SHIMOGUIRI_ROLE a fr:Role ;
+    fr:mencaoOriginal "prefeito de três barras" ;
+    fr:nomeNormalizado "PREFEITO_DE_TRES_BARRAS" ;
+    fr:cargo "prefeito de três barras" .
+
+ex:Pessoa_FN_E413348340 a fr:Pessoa ;
+    fr:mencaoOriginal "mensageiro (funcionário da empresa serrana)" ;
+    fr:nomeNormalizado "MENSAGEIRO_FUNCIONARIO_DA_EMPRESA_SERRANA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_LUIZ_DIVONSIR_SHIMOGUIRI_ROLE fr:relacionadaCom ex:Municipio_TRES_BARRAS .
+ex:Fraude_CORRUPCAO_TRES_BARRAS fr:envolveEmpresa ex:Empresa_SERRANA_ENGENHARIA .
+ex:Fraude_CORRUPCAO_TRES_BARRAS fr:ocorreEm ex:Municipio_TRES_BARRAS .
+ex:Noticia_OSTJ_NEGOU_HABEAS_CORPUS_DE_LUIZ_DIVONSIR_SHIMOGUIRI fr:menciona ex:Municipio_TRES_BARRAS .
+ex:Noticia_OSTJ_NEGOU_HABEAS_CORPUS_DE_LUIZ_DIVONSIR_SHIMOGUIRI fr:relataFraude ex:Fraude_CORRUPCAO_TRES_BARRAS .
+ex:Fraude_CORRUPCAO_TRES_BARRAS fr:envolvePessoa ex:Pessoa_LUIZ_DIVONSIR_SHIMOGUIRI .
+ex:Noticia_OSTJ_NEGOU_HABEAS_CORPUS_DE_LUIZ_DIVONSIR_SHIMOGUIRI fr:menciona ex:Fraude_CORRUPCAO_TRES_BARRAS .
+ex:Pessoa_LUIZ_DIVONSIR_SHIMOGUIRI fr:atuouComo ex:Role_LUIZ_DIVONSIR_SHIMOGUIRI_ROLE .
+ex:Fraude_CORRUPCAO_TRES_BARRAS fr:envolveOrgao ex:OrgaoPublico_SAMASA_TRES_BARRAS .
+ex:Noticia_OSTJ_NEGOU_HABEAS_CORPUS_DE_LUIZ_DIVONSIR_SHIMOGUIRI fr:menciona ex:Pessoa_LUIZ_DIVONSIR_SHIMOGUIRI .
+ex:Noticia_OSTJ_NEGOU_HABEAS_CORPUS_DE_LUIZ_DIVONSIR_SHIMOGUIRI fr:menciona ex:OrgaoPublico_SAMASA_TRES_BARRAS .
+ex:Noticia_OSTJ_NEGOU_HABEAS_CORPUS_DE_LUIZ_DIVONSIR_SHIMOGUIRI fr:menciona ex:Empresa_SERRANA_ENGENHARIA .
+ex:Fraude_CORRUPCAO_TRES_BARRAS fr:envolvePessoa ex:Pessoa_FN_E413348340 .
+ex:Municipio_SANTA_CATARINA a fr:Municipio ;
+    fr:mencaoOriginal "Santa Catarina" ;
+    fr:nomeNormalizado "SANTA_CATARINA" .
+
+ex:Municipio_FLORIANOPOLIS a fr:Municipio ;
+    fr:mencaoOriginal "Florianópolis" ;
+    fr:nomeNormalizado "FLORIANOPOLIS" .
+
+ex:Empresa_CELK_SISTEMAS a fr:Empresa ;
+    fr:mencaoOriginal "Celk Sistemas" ;
+    fr:nomeNormalizado "CELK_SISTEMAS" .
+
+ex:Noticia_OPERACAO_CONTROL_C a fr:Noticia ;
+    fr:mencaoOriginal "Operação Control C" .
+
+ex:Fraude_OPERACAO_CONTROL_C a fr:Fraude ;
+    fr:mencaoOriginal "fraude em licitações para contratos de uso de software de gestão da saúde em municípios catarinenses" ;
+    fr:nomeNormalizado "FRAUDE_LICITACOES_SOFTWARE_SAUDE_SC" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "A investigação apura suspeitas de fraude em licitações para contratos de uso de software de gestão da saúde em municípios catarinenses." .
+
+ex:Fraude_OPERACAO_CONTROL_C fr:ocorreEm ex:Municipio_SANTA_CATARINA .
+ex:Fraude_OPERACAO_CONTROL_C fr:envolveEmpresa ex:Empresa_CELK_SISTEMAS .
+ex:Fraude_OPERACAO_CONTROL_C fr:ocorreEm ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_OPERACAO_CONTROL_C fr:menciona ex:Empresa_CELK_SISTEMAS .
+ex:Noticia_OPERACAO_CONTROL_C fr:menciona ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_OPERACAO_CONTROL_C fr:menciona ex:Fraude_OPERACAO_CONTROL_C .
+ex:Noticia_OPERACAO_CONTROL_C fr:relataFraude ex:Fraude_OPERACAO_CONTROL_C .
+ex:Noticia_OPERACAO_CONTROL_C fr:menciona ex:Municipio_SANTA_CATARINA .
+ex:Fraude_GOLPE_IMOBILIARIO a fr:Fraude ;
+    fr:mencaoOriginal "aplicou vários golpes" ;
+    fr:nomeNormalizado "GOLPE_IMOBILIARIO_FALSOS_FINANCIAMENTOS" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "A proprietária- Schirlei Sebastiana – efetivamente aplicou vários golpes e depois fechou a imobiliária e deixou a cidade." .
+
+ex:Empresa_CONCEITO_IMOBILIARIO a fr:Empresa ;
+    fr:mencaoOriginal "Conceito Imobiliário" ;
+    fr:nomeNormalizado "CONCEITO_IMOBILIARIO" .
+
+ex:Noticia_GOLPE_IMOBILIARIA_JARAGUA_DO_SUL a fr:Noticia ;
+    fr:mencaoOriginal "Uma imobiliária de Jaraguá do Sul,no Norte deSanta Catarina, está sendo investigada por aplicar golpes." ;
+    fr:nomeNormalizado "GOLPE_IMOBILIARIA_JARAGUA_DO_SUL" .
+
+ex:Municipio_JARAGUA_DO_SUL a fr:Municipio ;
+    fr:mencaoOriginal "Jaraguá do Sul" ;
+    fr:nomeNormalizado "JARAGUA_DO_SUL" .
+
+ex:Pessoa_SCHIRLEI_SEBASTIANA a fr:Pessoa ;
+    fr:mencaoOriginal "Schirlei Sebastiana" ;
+    fr:nomeNormalizado "SCHIRLEI_SEBASTIANA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_SCHIRLEI_SEBASTIANA_ROLE a fr:Role ;
+    fr:mencaoOriginal "proprietária" ;
+    fr:nomeNormalizado "PROPRIETARIA" ;
+    fr:cargo "proprietária" .
+
+ex:Role_SCHIRLEI_SEBASTIANA_ROLE fr:relacionadaCom ex:Empresa_CONCEITO_IMOBILIARIO .
+ex:Noticia_GOLPE_IMOBILIARIA_JARAGUA_DO_SUL fr:menciona ex:Municipio_JARAGUA_DO_SUL .
+ex:Fraude_GOLPE_IMOBILIARIO fr:envolveEmpresa ex:Empresa_CONCEITO_IMOBILIARIO .
+ex:Noticia_GOLPE_IMOBILIARIA_JARAGUA_DO_SUL fr:menciona ex:Empresa_CONCEITO_IMOBILIARIO .
+ex:Fraude_GOLPE_IMOBILIARIO fr:envolvePessoa ex:Pessoa_SCHIRLEI_SEBASTIANA .
+ex:Noticia_GOLPE_IMOBILIARIA_JARAGUA_DO_SUL fr:relataFraude ex:Fraude_GOLPE_IMOBILIARIO .
+ex:Fraude_GOLPE_IMOBILIARIO fr:ocorreEm ex:Municipio_JARAGUA_DO_SUL .
+ex:Noticia_GOLPE_IMOBILIARIA_JARAGUA_DO_SUL fr:menciona ex:Fraude_GOLPE_IMOBILIARIO .
+ex:Pessoa_SCHIRLEI_SEBASTIANA fr:atuouComo ex:Role_SCHIRLEI_SEBASTIANA_ROLE .
+ex:Noticia_GOLPE_IMOBILIARIA_JARAGUA_DO_SUL fr:menciona ex:Pessoa_SCHIRLEI_SEBASTIANA .
+ex:Noticia_CPI_RESPIRADORES a fr:Noticia ;
+    fr:mencaoOriginal "CPI dos Respiradores" ;
+    fr:nomeNormalizado "CPI_RESPIRADORES" .
+
+ex:Empresa_VEIGAMED a fr:Empresa ;
+    fr:mencaoOriginal "Veigamed" ;
+    fr:nomeNormalizado "VEIGAMED" .
+
+ex:OrgaoPublico_SES a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Secretaria de Estado da Saúde (SES)" ;
+    fr:nomeNormalizado "SES" .
+
+ex:Pessoa_FABIO_GUASTI a fr:Pessoa ;
+    fr:mencaoOriginal "Fábio Guasti" ;
+    fr:nomeNormalizado "FABIO_GUASTI" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Fraude_OXIGENIO a fr:Fraude ;
+    fr:mencaoOriginal "venda dos 200 respiradores artificiais" ;
+    fr:nomeNormalizado "VENDA_DOS_200_RESPIRADORES_ARTIFICIAIS" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "A Operação Oxigênio, desenvolvida pela força-tarefa do Ministério Público, Tribunal de Contas e Polícia Civil, que também investiga a compra dos respiradores, aponta que o empresário é um dos principais responsáveis pela intermediação entre a Veigamed e a secretaria da Saúde na compra dos respiradores que não foram entregues." .
+
+ex:Role_GUASTI a fr:Role ;
+    fr:mencaoOriginal "intermediário" ;
+    fr:cargo "intermediário da venda dos 200 respiradores artificiais à Secretaria de Estado da Saúde (SES)" .
+
+ex:Noticia_CPI_RESPIRADORES fr:menciona ex:Pessoa_FABIO_GUASTI .
+ex:Noticia_CPI_RESPIRADORES fr:relataFraude ex:Fraude_OXIGENIO .
+ex:Pessoa_FABIO_GUASTI fr:atuouComo ex:Role_GUASTI .
+ex:Noticia_CPI_RESPIRADORES fr:menciona ex:OrgaoPublico_SES .
+ex:Fraude_OXIGENIO fr:envolvePessoa ex:Pessoa_FABIO_GUASTI .
+ex:Role_GUASTI fr:relacionadaCom ex:OrgaoPublico_SES .
+ex:Noticia_CPI_RESPIRADORES fr:menciona ex:Fraude_OXIGENIO .
+ex:Fraude_OXIGENIO fr:envolveOrgao ex:OrgaoPublico_SES .
+ex:Fraude_OXIGENIO fr:envolveEmpresa ex:Empresa_VEIGAMED .
+ex:Noticia_CPI_RESPIRADORES fr:menciona ex:Empresa_VEIGAMED .
+ex:Role_GUASTI fr:relacionadaCom ex:Empresa_VEIGAMED .
+ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA a fr:OrgaoPublico ;
+    fr:mencaoOriginal "governo do Estado" ;
+    fr:nomeNormalizado "GOVERNO_DO_ESTADO_DE_SANTA_CATARINA" .
+
+ex:Empresa_VEIGAMED a fr:Empresa ;
+    fr:mencaoOriginal "Veigamed" ;
+    fr:nomeNormalizado "VEIGAMED" .
+
+ex:Fraude_COMPRA_RESPIRADORES_SC a fr:Fraude ;
+    fr:mencaoOriginal "compra de 200 respiradores mecânicos por R$ 33 milhões" ;
+    fr:nomeNormalizado "COMPRA_RESPIRADORES_SC" ;
+    fr:tipoFraude fr:Superfaturamento ;
+    fr:trechoOrigem "um dos principais é o caso da compra de 200 respiradores mecânicos por R$ 33 milhões. Os equipamentos ainda não foram entregues e renderam aabertura de uma CPI(Comissão Parlamentar de Inquérito) na Assembleia Legislativa de SC, após asdenúncias por parte da ex-servidora comissionada Márcia Regina Geremias Pauli." .
+
+ex:Pessoa_ANDRE_MOTTA_RIBEIRO a fr:Pessoa ;
+    fr:mencaoOriginal "André Motta Ribeiro" ;
+    fr:nomeNormalizado "ANDRE_MOTTA_RIBEIRO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_CARLOS_MOISES a fr:Role ;
+    fr:mencaoOriginal "governador" ;
+    fr:cargo "governador" .
+
+ex:Localidade_SANTA_CATARINA a fr:Localidade ;
+    fr:mencaoOriginal "Santa Catarina" ;
+    fr:nomeNormalizado "SANTA_CATARINA" .
+
+ex:Noticia_CASO_7 a fr:Noticia ;
+    fr:mencaoOriginal "CASO 7" .
+
+ex:Pessoa_CARLOS_MOISES a fr:Pessoa ;
+    fr:mencaoOriginal "Carlos Moisés" ;
+    fr:nomeNormalizado "CARLOS_MOISES" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_ANDRE_MOTTA_RIBEIRO a fr:Role ;
+    fr:mencaoOriginal "secretário de Estado da Saúde" ;
+    fr:cargo "secretário de Estado da Saúde" .
+
+ex:Fraude_COMPRA_RESPIRADORES_SC fr:envolveOrgao ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA .
+ex:Fraude_COMPRA_RESPIRADORES_SC fr:ocorreEm ex:Localidade_SANTA_CATARINA .
+ex:Noticia_CASO_7 fr:menciona ex:Pessoa_ANDRE_MOTTA_RIBEIRO .
+ex:Noticia_CASO_7 fr:menciona ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA .
+ex:Role_CARLOS_MOISES fr:relacionadaCom ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA .
+ex:Noticia_CASO_7 fr:relataFraude ex:Fraude_COMPRA_RESPIRADORES_SC .
+ex:Pessoa_ANDRE_MOTTA_RIBEIRO fr:atuouComo ex:Role_ANDRE_MOTTA_RIBEIRO .
+ex:Noticia_CASO_7 fr:menciona ex:Pessoa_CARLOS_MOISES .
+ex:Role_ANDRE_MOTTA_RIBEIRO fr:relacionadaCom ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA .
+ex:Fraude_COMPRA_RESPIRADORES_SC fr:envolveEmpresa ex:Empresa_VEIGAMED .
+ex:Noticia_CASO_7 fr:menciona ex:Fraude_COMPRA_RESPIRADORES_SC .
+ex:Noticia_CASO_7 fr:menciona ex:Empresa_VEIGAMED .
+ex:Pessoa_CARLOS_MOISES fr:atuouComo ex:Role_CARLOS_MOISES .
+ex:Pessoa_PROPRIETARIA_EMPRESA a fr:Pessoa ;
+    fr:mencaoOriginal "proprietária da empresa" ;
+    fr:nomeNormalizado "PROPRIETARIA_EMPRESA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE a fr:OrgaoPublico ;
+    fr:mencaoOriginal "secretaria de segurança, defesa civil e trânsito de são josé" ;
+    fr:nomeNormalizado "SECRETARIA_DE_SEGURANCA_SAO_JOSE" .
+
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE a fr:Noticia ;
+    fr:mencaoOriginal "polícia civil realiza operação para investigar fraude em licitação em são josé" ;
+    fr:nomeNormalizado "OPERACAO_FRAUDE_LICITACAO_SAO_JOSE" .
+
+ex:Role_PROPRIETARIA_EMPRESA_ROLE a fr:Role ;
+    fr:mencaoOriginal "proprietária da empresa" ;
+    fr:nomeNormalizado "PROPRIETARIA_DA_EMPRESA" ;
+    fr:cargo "proprietária da empresa" .
+
+ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE a fr:Fraude ;
+    fr:mencaoOriginal "fraude em licitação" ;
+    fr:nomeNormalizado "FRAUDE_LICITACAO_SAO_JOSE" ;
+    fr:tipoFraude fr:DirecionamentoLicitacao ;
+    fr:trechoOrigem "a operação teve como objetivo investigar a prática do delito de frustração do caráter competitivo de licitação, ocorrida em 2023, no âmbito da secretaria de segurança, defesa civil e trânsito de são josé." .
+
+ex:Pessoa_EMPREGADA_TERCEIRIZADA a fr:Pessoa ;
+    fr:mencaoOriginal "empregada terceirizada da prefeitura" ;
+    fr:nomeNormalizado "EMPREGADA_TERCEIRIZADA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_ENGENHEIRO_RESPONSAVEL a fr:Pessoa ;
+    fr:mencaoOriginal "engenheiro responsável técnico da empresa vencedora do certame" ;
+    fr:nomeNormalizado "ENGENHEIRO_RESPONSAVEL" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Licitacao_PREGAO_ELETRONICO_ABRIROS a fr:Licitacao ;
+    fr:mencaoOriginal "pregão eletrônico" ;
+    fr:nomeNormalizado "PREGAO_ELETRONICO_ABRIROS" .
+
+ex:Role_ENGENHEIRO_RESPONSAVEL_ROLE a fr:Role ;
+    fr:mencaoOriginal "engenheiro responsável técnico da empresa vencedora do certame" ;
+    fr:nomeNormalizado "ENGENHEIRO_RESPONSAVEL_TECNICO_DA_EMPRESA_VENCEDORA_DO_CERTAME" ;
+    fr:cargo "engenheiro responsável técnico da empresa vencedora do certame" .
+
+ex:Empresa_EMPRESA_VENCEDORA a fr:Empresa ;
+    fr:mencaoOriginal "empresa vencedora do certame" ;
+    fr:nomeNormalizado "EMPRESA_VENCEDORA" .
+
+ex:Municipio_SAO_JOSE a fr:Municipio ;
+    fr:mencaoOriginal "são josé" ;
+    fr:nomeNormalizado "SAO_JOSE" .
+
+ex:Role_EMPREGADA_TERCEIRIZADA_ROLE a fr:Role ;
+    fr:mencaoOriginal "empregada terceirizada da prefeitura" ;
+    fr:nomeNormalizado "EMPREGADA_TERCEIRIZADA_DA_PREFEITURA" ;
+    fr:cargo "empregada terceirizada da prefeitura" .
+
+ex:Pessoa_FN_6512F8468E a fr:Pessoa ;
+    fr:mencaoOriginal "outro engenheiro que participou da fiscalização do contrato" ;
+    fr:nomeNormalizado "OUTRO_ENGENHEIRO_QUE_PARTICIPOU_DA_FISCALIZACAO_DO_CONTRATO" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Licitacao_PREGAO_ELETRONICO_ABRIROS fr:realizadaPor ex:OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE .
+ex:Pessoa_EMPREGADA_TERCEIRIZADA fr:atuouComo ex:Role_EMPREGADA_TERCEIRIZADA_ROLE .
+ex:Pessoa_PROPRIETARIA_EMPRESA fr:atuouComo ex:Role_PROPRIETARIA_EMPRESA_ROLE .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Pessoa_PROPRIETARIA_EMPRESA .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE .
+ex:Role_EMPREGADA_TERCEIRIZADA_ROLE fr:relacionadaCom ex:OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE .
+ex:Role_ENGENHEIRO_RESPONSAVEL_ROLE fr:relacionadaCom ex:Empresa_EMPRESA_VENCEDORA .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Empresa_EMPRESA_VENCEDORA .
+ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE fr:envolveEmpresa ex:Empresa_EMPRESA_VENCEDORA .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Pessoa_EMPREGADA_TERCEIRIZADA .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Municipio_SAO_JOSE .
+ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE fr:envolvePessoa ex:Pessoa_PROPRIETARIA_EMPRESA .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Role_PROPRIETARIA_EMPRESA_ROLE .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:relataFraude ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Pessoa_ENGENHEIRO_RESPONSAVEL .
+ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE fr:envolveOrgao ex:OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Role_ENGENHEIRO_RESPONSAVEL_ROLE .
+ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE fr:envolvePessoa ex:Pessoa_EMPREGADA_TERCEIRIZADA .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Licitacao_PREGAO_ELETRONICO_ABRIROS .
+ex:Pessoa_ENGENHEIRO_RESPONSAVEL fr:atuouComo ex:Role_ENGENHEIRO_RESPONSAVEL_ROLE .
+ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE fr:ocorreEm ex:Municipio_SAO_JOSE .
+ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE fr:envolvePessoa ex:Pessoa_ENGENHEIRO_RESPONSAVEL .
+ex:Noticia_OPERACAO_FRAUDE_LICITACAO_SAO_JOSE fr:menciona ex:Role_EMPREGADA_TERCEIRIZADA_ROLE .
+ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE fr:relativaALicitacao ex:Licitacao_PREGAO_ELETRONICO_ABRIROS .
+ex:Role_PROPRIETARIA_EMPRESA_ROLE fr:relacionadaCom ex:Empresa_EMPRESA_VENCEDORA .
+ex:Fraude_FRAUDE_LICITACAO_SAO_JOSE fr:envolvePessoa ex:Pessoa_FN_6512F8468E .
+ex:Pessoa_FN_6512F8468E fr:relacionadaCom ex:OrgaoPublico_SECRETARIA_DE_SEGURANCA_SAO_JOSE .
+ex:Municipio_BLUMENAU a fr:Municipio ;
+    fr:mencaoOriginal "Blumenau" ;
+    fr:nomeNormalizado "BLUMENAU" .
+
+ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA a fr:OrgaoPublico ;
+    fr:mencaoOriginal "governo do Estado" ;
+    fr:nomeNormalizado "GOVERNO_DO_ESTADO_DE_SANTA_CATARINA" .
+
+ex:Role_THIAGO_VIEIRA a fr:Role ;
+    fr:mencaoOriginal "secretário de Infraestrutura" ;
+    fr:cargo "secretário de Infraestrutura" .
+
+ex:Pessoa_THIAGO_VIEIRA a fr:Pessoa ;
+    fr:mencaoOriginal "Thiago Vieira" ;
+    fr:nomeNormalizado "THIAGO_VIEIRA" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_CARLOS_MOISES a fr:Role ;
+    fr:mencaoOriginal "governador de Santa Catarina" ;
+    fr:cargo "governador de Santa Catarina" .
+
+ex:Empresa_CETENCO_ENGENHARIA a fr:Empresa ;
+    fr:mencaoOriginal "Cetenco Engenharia" ;
+    fr:nomeNormalizado "CETENCO_ENGENHARIA" .
+
+ex:Noticia_RETOMADA_OBRAS_SC_108 a fr:Noticia ;
+    fr:mencaoOriginal "O governador de Santa Catarina Carlos Moisés vem a Blumenau na sexta-feira (16). A expectativa é que a visita formalize a retomada das obras da SC-108 – o prolongamento da Via Expressa de Blumenau." ;
+    fr:nomeNormalizado "RETOMADA_OBRAS_SC_108" .
+
+ex:Fraude_IRREGULARIDADES_OBRA_SC_108 a fr:Fraude ;
+    fr:mencaoOriginal "irregularidades na obra" ;
+    fr:nomeNormalizado "IRREGULARIDADES_OBRA_SC_108" ;
+    fr:tipoFraude fr:Superfaturamento ;
+    fr:trechoOrigem "Um inquérito do MPSC (Ministério Público) apurou possíveis irregularidades na obra." .
+
+ex:Pessoa_CARLOS_MOISES a fr:Pessoa ;
+    fr:mencaoOriginal "Carlos Moisés" ;
+    fr:nomeNormalizado "CARLOS_MOISES" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Noticia_RETOMADA_OBRAS_SC_108 fr:relataFraude ex:Fraude_IRREGULARIDADES_OBRA_SC_108 .
+ex:Role_THIAGO_VIEIRA fr:relacionadaCom ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA .
+ex:Role_CARLOS_MOISES fr:relacionadaCom ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA .
+ex:Pessoa_THIAGO_VIEIRA fr:atuouComo ex:Role_THIAGO_VIEIRA .
+ex:Fraude_IRREGULARIDADES_OBRA_SC_108 fr:envolveOrgao ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA .
+ex:Noticia_RETOMADA_OBRAS_SC_108 fr:menciona ex:Fraude_IRREGULARIDADES_OBRA_SC_108 .
+ex:Noticia_RETOMADA_OBRAS_SC_108 fr:menciona ex:Empresa_CETENCO_ENGENHARIA .
+ex:Fraude_IRREGULARIDADES_OBRA_SC_108 fr:envolveEmpresa ex:Empresa_CETENCO_ENGENHARIA .
+ex:Noticia_RETOMADA_OBRAS_SC_108 fr:menciona ex:OrgaoPublico_GOVERNO_DO_ESTADO_DE_SANTA_CATARINA .
+ex:Noticia_RETOMADA_OBRAS_SC_108 fr:menciona ex:Pessoa_CARLOS_MOISES .
+ex:Fraude_IRREGULARIDADES_OBRA_SC_108 fr:ocorreEm ex:Municipio_BLUMENAU .
+ex:Noticia_RETOMADA_OBRAS_SC_108 fr:menciona ex:Pessoa_THIAGO_VIEIRA .
+ex:Pessoa_CARLOS_MOISES fr:atuouComo ex:Role_CARLOS_MOISES .
+ex:Noticia_RETOMADA_OBRAS_SC_108 fr:menciona ex:Municipio_BLUMENAU .
+ex:Municipio_BALNEARIO_CAMBORIU a fr:Municipio ;
+    fr:mencaoOriginal "Balneário Camboriú" ;
+    fr:nomeNormalizado "BALNEARIO_CAMBORIU" .
+
+ex:OrgaoPublico_CELESC a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Celesc" ;
+    fr:nomeNormalizado "CELESC" .
+
+ex:Municipio_FLORIANOPOLIS a fr:Municipio ;
+    fr:mencaoOriginal "Florianópolis" ;
+    fr:nomeNormalizado "FLORIANOPOLIS" .
+
+ex:Fraude_DESCONTO_INDEVIDO_CELESC a fr:Fraude ;
+    fr:mencaoOriginal "desconto indevido na fatura" ;
+    fr:nomeNormalizado "DESCONTO_INDEVIDO_CELESC" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "As Centrais Elétricas de Santa Catarina (Celesc) identificaram que cerca de22 mil clientes foram cobrados indevidamentepor um serviço terceirizado, em valores que somam R$ 770 mil, na conta de luz de maio." .
+
+ex:Municipio_ITAJAI a fr:Municipio ;
+    fr:mencaoOriginal "Itajaí" ;
+    fr:nomeNormalizado "ITAJAI" .
+
+ex:Empresa_SAUDE_CARD_SUL a fr:Empresa ;
+    fr:mencaoOriginal "Saúde Card Sul" ;
+    fr:nomeNormalizado "SAUDE_CARD_SUL" .
+
+ex:Noticia_CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO a fr:Noticia ;
+    fr:mencaoOriginal "Celesc identifica 22 mil clientes com desconto indevido na fatura" ;
+    fr:nomeNormalizado "CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO" .
+
+ex:Noticia_CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO fr:menciona ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO fr:menciona ex:Municipio_BALNEARIO_CAMBORIU .
+ex:Noticia_CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO fr:menciona ex:Municipio_ITAJAI .
+ex:Noticia_CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO fr:menciona ex:OrgaoPublico_CELESC .
+ex:Fraude_DESCONTO_INDEVIDO_CELESC fr:ocorreEm ex:Municipio_BALNEARIO_CAMBORIU .
+ex:Fraude_DESCONTO_INDEVIDO_CELESC fr:ocorreEm ex:Municipio_FLORIANOPOLIS .
+ex:Fraude_DESCONTO_INDEVIDO_CELESC fr:ocorreEm ex:Municipio_ITAJAI .
+ex:Fraude_DESCONTO_INDEVIDO_CELESC fr:envolveEmpresa ex:Empresa_SAUDE_CARD_SUL .
+ex:Noticia_CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO fr:relataFraude ex:Fraude_DESCONTO_INDEVIDO_CELESC .
+ex:Fraude_DESCONTO_INDEVIDO_CELESC fr:envolveOrgao ex:OrgaoPublico_CELESC .
+ex:Noticia_CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO fr:menciona ex:Empresa_SAUDE_CARD_SUL .
+ex:Noticia_CELESC_IDENTIFICA_22_MIL_CLIENTES_COM_DESCONTO_INDEVIDO fr:menciona ex:Fraude_DESCONTO_INDEVIDO_CELESC .
+ex:Role_LIDER_PCC a fr:Role ;
+    fr:mencaoOriginal "líder do PCC" ;
+    fr:cargo "líder do PCC" .
+
+ex:Pessoa_LIDER_PCC a fr:Pessoa ;
+    fr:mencaoOriginal "líder do PCC" ;
+    fr:nomeNormalizado "LIDER_PCC" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_AGUIAR a fr:Role ;
+    fr:mencaoOriginal "empresário" ;
+    fr:cargo "empresário" .
+
+ex:Noticia_PCC_MILICIA_GUARUJA a fr:Noticia ;
+    fr:mencaoOriginal "PCC" ;
+    fr:nomeNormalizado "PCC_MILICIA_GUARUJA" .
+
+ex:Empresa_EMPRESA_DE_LIMPEZA a fr:Empresa ;
+    fr:mencaoOriginal "empresa de limpeza" ;
+    fr:nomeNormalizado "EMPRESA_DE_LIMPEZA" .
+
+ex:OrgaoPublico_PREFEITURA_DE_GUARUJA a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Prefeitura de Guarujá" ;
+    fr:nomeNormalizado "PREFEITURA_DE_GUARUJA" .
+
+ex:Municipio_GUARUJA a fr:Municipio ;
+    fr:mencaoOriginal "Guarujá" ;
+    fr:nomeNormalizado "GUARUJA" .
+
+ex:Pessoa_CLAUDIO_FERNANDO_DE_AGUIAR a fr:Pessoa ;
+    fr:mencaoOriginal "Claudio Fernando de Aguiar" ;
+    fr:nomeNormalizado "CLAUDIO_FERNANDO_DE_AGUIAR" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Fraude_FRAUDE_EM_LICITACAO_GUARUJA a fr:Fraude ;
+    fr:mencaoOriginal "fraudes em licitações" ;
+    fr:nomeNormalizado "FRAUDE_EM_LICITACAO_GUARUJA" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "O avanço das investigações mostrou que esse criminoso, proprietário de uma empresa de limpeza, venceu uma licitação da Prefeitura de Guarujá, em que há indícios de fraude, para prestação de serviços em órgãos públicos." .
+
+ex:OrgaoPublico_CÂMARA_DE_VEREADORES_GUARUJA a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Câmara de Vereadores" ;
+    fr:nomeNormalizado "CAMARA_DE_VEREADORES_GUARUJA" .
+
+ex:Pessoa_CLAUDIO_FERNANDO_DE_AGUIAR fr:atuouComo ex:Role_AGUIAR .
+ex:Noticia_PCC_MILICIA_GUARUJA fr:menciona ex:OrgaoPublico_CÂMARA_DE_VEREADORES_GUARUJA .
+ex:Fraude_FRAUDE_EM_LICITACAO_GUARUJA fr:envolveOrgao ex:OrgaoPublico_PREFEITURA_DE_GUARUJA .
+ex:Noticia_PCC_MILICIA_GUARUJA fr:menciona ex:Fraude_FRAUDE_EM_LICITACAO_GUARUJA .
+ex:Noticia_PCC_MILICIA_GUARUJA fr:menciona ex:Municipio_GUARUJA .
+ex:Noticia_PCC_MILICIA_GUARUJA fr:menciona ex:Pessoa_LIDER_PCC .
+ex:Fraude_FRAUDE_EM_LICITACAO_GUARUJA fr:envolveEmpresa ex:Empresa_EMPRESA_DE_LIMPEZA .
+ex:Noticia_PCC_MILICIA_GUARUJA fr:menciona ex:Pessoa_CLAUDIO_FERNANDO_DE_AGUIAR .
+ex:Noticia_PCC_MILICIA_GUARUJA fr:menciona ex:OrgaoPublico_PREFEITURA_DE_GUARUJA .
+ex:Role_LIDER_PCC fr:relacionadaCom ex:Empresa_EMPRESA_DE_LIMPEZA .
+ex:Noticia_PCC_MILICIA_GUARUJA fr:menciona ex:Empresa_EMPRESA_DE_LIMPEZA .
+ex:Fraude_FRAUDE_EM_LICITACAO_GUARUJA fr:envolvePessoa ex:Pessoa_LIDER_PCC .
+ex:Fraude_FRAUDE_EM_LICITACAO_GUARUJA fr:envolvePessoa ex:Pessoa_CLAUDIO_FERNANDO_DE_AGUIAR .
+ex:Pessoa_LIDER_PCC fr:atuouComo ex:Role_LIDER_PCC .
+ex:Fraude_FRAUDE_EM_LICITACAO_GUARUJA fr:ocorreEm ex:Municipio_GUARUJA .
+ex:Noticia_PCC_MILICIA_GUARUJA fr:relataFraude ex:Fraude_FRAUDE_EM_LICITACAO_GUARUJA .
+ex:Fraude_FRAUDE_EM_LICITACAO_GUARUJA fr:envolveOrgao ex:OrgaoPublico_CÂMARA_DE_VEREADORES_GUARUJA .
+ex:Pessoa_JAIR_RENAN_BOLSONARO a fr:Pessoa ;
+    fr:mencaoOriginal "Jair Renan Bolsonaro" ;
+    fr:nomeNormalizado "JAIR_RENAN_BOLSONARO" ;
+    fr:statusPessoa fr:Denunciado .
+
+ex:Empresa_RB_EVENTOS_E_MIDIA a fr:Empresa ;
+    fr:mencaoOriginal "RB Eventos e Mídia" ;
+    fr:nomeNormalizado "RB_EVENTOS_E_MIDIA" .
+
+ex:Noticia_FRAUDE_BANCARIA_JAIR_RENAN a fr:Noticia ;
+    fr:mencaoOriginal "Por Marcelo Rocha — Folhapress" .
+
+ex:Fraude_FRAUDE_BANCARIA_RB_EVENTOS a fr:Fraude ;
+    fr:mencaoOriginal "fraude bancária" ;
+    fr:nomeNormalizado "FRAUDE_BANCARIA_RB_EVENTOS" ;
+    fr:tipoFraude fr:FraudeBancaria ;
+    fr:trechoOrigem "O Ministério Público do Distrito Federal e Territórios (MPDFT) denunciou Jair Renan Bolsonaro, filho do ex-presidente Jair Bolsonaro (PL), pelos crimes de falsidade ideológica e uso de documento falso para a obtenção de empréstimos bancários em nome de uma empresa de eventos." .
+
+ex:Role_JAIR_RENAN_BOLSONARO_ROLE a fr:Role ;
+    fr:mencaoOriginal "Jair Renan Bolsonaro" ;
+    fr:cargo "filho do ex-presidente Jair Bolsonaro" .
+
+ex:Pessoa_MACIEL_ALVES_DE_CARVALHO a fr:Pessoa ;
+    fr:mencaoOriginal "Maciel Alves de Carvalho" ;
+    fr:nomeNormalizado "MACIEL_ALVES_DE_CARVALHO" ;
+    fr:statusPessoa fr:Denunciado .
+
+ex:Role_MACIEL_ALVES_DE_CARVALHO_ROLE a fr:Role ;
+    fr:mencaoOriginal "Maciel Alves de Carvalho" ;
+    fr:cargo "ex-empresário e ex-professor de tiro do filho 04 de Bolsonaro" .
+
+ex:Noticia_FRAUDE_BANCARIA_JAIR_RENAN fr:menciona ex:Empresa_RB_EVENTOS_E_MIDIA .
+ex:Pessoa_JAIR_RENAN_BOLSONARO fr:atuouComo ex:Role_JAIR_RENAN_BOLSONARO_ROLE .
+ex:Noticia_FRAUDE_BANCARIA_JAIR_RENAN fr:menciona ex:Fraude_FRAUDE_BANCARIA_RB_EVENTOS .
+ex:Pessoa_MACIEL_ALVES_DE_CARVALHO fr:atuouComo ex:Role_MACIEL_ALVES_DE_CARVALHO_ROLE .
+ex:Fraude_FRAUDE_BANCARIA_RB_EVENTOS fr:envolveEmpresa ex:Empresa_RB_EVENTOS_E_MIDIA .
+ex:Fraude_FRAUDE_BANCARIA_RB_EVENTOS fr:envolvePessoa ex:Pessoa_JAIR_RENAN_BOLSONARO .
+ex:Role_JAIR_RENAN_BOLSONARO_ROLE fr:relacionadaCom ex:Empresa_RB_EVENTOS_E_MIDIA .
+ex:Noticia_FRAUDE_BANCARIA_JAIR_RENAN fr:menciona ex:Pessoa_JAIR_RENAN_BOLSONARO .
+ex:Fraude_FRAUDE_BANCARIA_RB_EVENTOS fr:envolvePessoa ex:Pessoa_MACIEL_ALVES_DE_CARVALHO .
+ex:Noticia_FRAUDE_BANCARIA_JAIR_RENAN fr:relataFraude ex:Fraude_FRAUDE_BANCARIA_RB_EVENTOS .
+ex:Noticia_FRAUDE_BANCARIA_JAIR_RENAN fr:menciona ex:Pessoa_MACIEL_ALVES_DE_CARVALHO .
+ex:Empresa_SAGRES a fr:Empresa ;
+    fr:mencaoOriginal "Sagres – Política e Gestão Estratégica Aplicadas" ;
+    fr:nomeNormalizado "SAGRES_POLITICA_E_GESTAO_ESTRATEGICA_APLICADAS" .
+
+ex:Localidade_BRASILIA a fr:Localidade ;
+    fr:mencaoOriginal "Brasília" ;
+    fr:nomeNormalizado "BRASILIA" .
+
+ex:Empresa_ENGEFORT a fr:Empresa ;
+    fr:mencaoOriginal "Engefort" ;
+    fr:nomeNormalizado "ENGEFORT" .
+
+ex:Noticia_CARTEL_DO_ASFALTO a fr:Noticia ;
+    fr:mencaoOriginal "cartel do asfalto" ;
+    fr:nomeNormalizado "CARTEL_DO_ASFALTO" .
+
+ex:OrgaoPublico_CODEVASF a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Codevasf" ;
+    fr:nomeNormalizado "CODEVASF" .
+
+ex:Fraude_CARTEL_DO_ASFALTO a fr:Fraude ;
+    fr:mencaoOriginal "cartel do asfalto" ;
+    fr:nomeNormalizado "CARTEL_DO_ASFALTO" ;
+    fr:tipoFraude fr:CartelConluio ;
+    fr:trechoOrigem "As fraudes do que está sendo chamado de cartel do asfalto envolvem uma quantia de aproximadamente R$ 1 bilhão e é encabeçado pela construtora Engefort." .
+
+ex:Fraude_FN_D8C7F741C4 a fr:Fraude ;
+    fr:mencaoOriginal "recebeu R$ 170 mil da Codevasf" ;
+    fr:nomeNormalizado "RECEBEU_R_170_MIL_DA_CODEVASF" ;
+    fr:tipoFraude fr:OutroTipo .
+
+ex:Fraude_CARTEL_DO_ASFALTO fr:ocorreEm ex:Localidade_BRASILIA .
+ex:Noticia_CARTEL_DO_ASFALTO fr:relataFraude ex:Fraude_CARTEL_DO_ASFALTO .
+ex:Fraude_CARTEL_DO_ASFALTO fr:envolveOrgao ex:OrgaoPublico_CODEVASF .
+ex:Fraude_CARTEL_DO_ASFALTO fr:envolveEmpresa ex:Empresa_ENGEFORT .
+ex:Noticia_CARTEL_DO_ASFALTO fr:menciona ex:Localidade_BRASILIA .
+ex:Noticia_CARTEL_DO_ASFALTO fr:menciona ex:Fraude_CARTEL_DO_ASFALTO .
+ex:Noticia_CARTEL_DO_ASFALTO fr:menciona ex:OrgaoPublico_CODEVASF .
+ex:Noticia_CARTEL_DO_ASFALTO fr:menciona ex:Empresa_ENGEFORT .
+ex:Noticia_CARTEL_DO_ASFALTO fr:menciona ex:Empresa_SAGRES .
+ex:Fraude_FN_D8C7F741C4 fr:envolveEmpresa ex:Empresa_SAGRES .
+ex:Fraude_FN_D8C7F741C4 fr:envolveOrgao ex:OrgaoPublico_CODEVASF .
+ex:Municipio_ITAPOA a fr:Municipio ;
+    fr:mencaoOriginal "itapoá" ;
+    fr:nomeNormalizado "ITAPOA" .
+
+ex:Pessoa_CUNHADO_DO_PORTEIRO a fr:Pessoa ;
+    fr:mencaoOriginal "cunhado do prefeito" ;
+    fr:nomeNormalizado "CUNHADO_DO_PORTEIRO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_PORTEIRO_DE_ITAPOA_ROLE a fr:Role ;
+    fr:mencaoOriginal "prefeito de itapoá" ;
+    fr:nomeNormalizado "PORTEIRO_DE_ITAPOA" ;
+    fr:cargo "prefeito de itapoá" .
+
+ex:Empresa_SERRANA a fr:Empresa ;
+    fr:mencaoOriginal "serrana" ;
+    fr:nomeNormalizado "SERRANA" .
+
+ex:Pessoa_PORTEIRO_DE_ITAPOA a fr:Pessoa ;
+    fr:mencaoOriginal "prefeito de itapoá" ;
+    fr:nomeNormalizado "PORTEIRO_DE_ITAPOA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Municipio_JOINVILLE a fr:Municipio ;
+    fr:mencaoOriginal "joinville" ;
+    fr:nomeNormalizado "JOINVILLE" .
+
+ex:Fraude_CORRUPCAO_ITAPOA a fr:Fraude ;
+    fr:mencaoOriginal "CORRUPCAO_ITAPOA" ;
+    fr:nomeNormalizado "CORRUPCAO_ITAPOA" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "o prefeito de itapoá disse, em depoimento durante audiência de instrução de processo da operação mensageiro nesta terça-feira (30), em joinville, nonorte do estado, que usou valores de propinas para comprar imóvel e colaborar com campanhas eleitorais" .
+
+ex:Noticia_O_PORTEIRO_DE_ITAPOA_DISE a fr:Noticia ;
+    fr:mencaoOriginal "o prefeito de itapoá disse, em depoimento durante audiência de instrução de processo da operação mensageiro nesta terça-feira (30), em joinville, nonorte do estado, que usou valores de propinas para comprar imóvel e colaborar com campanhas eleitorais" ;
+    fr:nomeNormalizado "O_PORTEIRO_DE_ITAPOA_DISE" .
+
+ex:OrgaoPublico_PREFEITURA_ITAPOA a fr:OrgaoPublico ;
+    fr:mencaoOriginal "prefeitura" ;
+    fr:nomeNormalizado "PREFEITURA_ITAPOA" .
+
+ex:Role_CUNHADO_DO_PORTEIRO_ROLE a fr:Role ;
+    fr:mencaoOriginal "cunhado do prefeito" ;
+    fr:nomeNormalizado "CUNHADO_DO_PORTEIRO" ;
+    fr:cargo "cunhado do prefeito" .
+
+ex:Noticia_O_PORTEIRO_DE_ITAPOA_DISE fr:menciona ex:Empresa_SERRANA .
+ex:Pessoa_PORTEIRO_DE_ITAPOA fr:atuouComo ex:Role_PORTEIRO_DE_ITAPOA_ROLE .
+ex:Noticia_O_PORTEIRO_DE_ITAPOA_DISE fr:menciona ex:Municipio_JOINVILLE .
+ex:Noticia_O_PORTEIRO_DE_ITAPOA_DISE fr:menciona ex:Municipio_ITAPOA .
+ex:Role_PORTEIRO_DE_ITAPOA_ROLE fr:relacionadaCom ex:OrgaoPublico_PREFEITURA_ITAPOA .
+ex:Noticia_O_PORTEIRO_DE_ITAPOA_DISE fr:menciona ex:Pessoa_CUNHADO_DO_PORTEIRO .
+ex:Noticia_O_PORTEIRO_DE_ITAPOA_DISE fr:menciona ex:Fraude_CORRUPCAO_ITAPOA .
+ex:Noticia_O_PORTEIRO_DE_ITAPOA_DISE fr:menciona ex:Pessoa_PORTEIRO_DE_ITAPOA .
+ex:Fraude_CORRUPCAO_ITAPOA fr:envolveOrgao ex:OrgaoPublico_PREFEITURA_ITAPOA .
+ex:Fraude_CORRUPCAO_ITAPOA fr:envolvePessoa ex:Pessoa_CUNHADO_DO_PORTEIRO .
+ex:Noticia_O_PORTEIRO_DE_ITAPOA_DISE fr:relataFraude ex:Fraude_CORRUPCAO_ITAPOA .
+ex:Role_CUNHADO_DO_PORTEIRO_ROLE fr:relacionadaCom ex:Pessoa_PORTEIRO_DE_ITAPOA .
+ex:Fraude_CORRUPCAO_ITAPOA fr:ocorreEm ex:Municipio_ITAPOA .
+ex:Pessoa_CUNHADO_DO_PORTEIRO fr:atuouComo ex:Role_CUNHADO_DO_PORTEIRO_ROLE .
+ex:Fraude_CORRUPCAO_ITAPOA fr:envolvePessoa ex:Pessoa_PORTEIRO_DE_ITAPOA .
+ex:Fraude_CORRUPCAO_ITAPOA fr:envolveEmpresa ex:Empresa_SERRANA .
+ex:Noticia_O_PORTEIRO_DE_ITAPOA_DISE fr:menciona ex:OrgaoPublico_PREFEITURA_ITAPOA .
+ex:Fraude_OPERACAO_FAST a fr:Fraude ;
+    fr:mencaoOriginal "golpes ao sistema financeiro através de criptomoedas e NFTs (Tokens Não-Fungíveis)" ;
+    fr:nomeNormalizado "GOLPE_CRIPTOMOEDAS_NFTS" ;
+    fr:tipoFraude fr:FraudeBancaria ;
+    fr:trechoOrigem "a PF buscadesmobilizar uma associação criminosa investigada por aplicar golpes ao sistema financeiroatravés de criptomoedas e NFTs (Tokens Não-Fungíveis)." .
+
+ex:Municipio_BALNEARIO_CAMBORIU a fr:Municipio ;
+    fr:mencaoOriginal "Balneário Camboriú" ;
+    fr:nomeNormalizado "BALNEARIO_CAMBORIU" .
+
+ex:Pessoa_ALLAN_BARROS a fr:Pessoa ;
+    fr:mencaoOriginal "Allan Barros" ;
+    fr:nomeNormalizado "ALLAN_BARROS" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Noticia_OPERACAO_FAST_FRAUDE_CRIPTOMOEDAS a fr:Noticia ;
+    fr:mencaoOriginal "Operação Fast" ;
+    fr:nomeNormalizado "OPERACAO_FAST_FRAUDE_CRIPTOMOEDAS" .
+
+ex:Role_ALLAN_BARROS_ROLE a fr:Role ;
+    fr:mencaoOriginal "empresário" ;
+    fr:nomeNormalizado "EMPRESARIO" ;
+    fr:cargo "empresário" .
+
+ex:Empresa_UNIMETAVERSO a fr:Empresa ;
+    fr:mencaoOriginal "Unimetaverso Gestão de Ativos Digitais e Marketing LTDA." ;
+    fr:nomeNormalizado "UNIMETAVERSO" .
+
+ex:Noticia_OPERACAO_FAST_FRAUDE_CRIPTOMOEDAS fr:menciona ex:Fraude_OPERACAO_FAST .
+ex:Fraude_OPERACAO_FAST fr:envolveEmpresa ex:Empresa_UNIMETAVERSO .
+ex:Pessoa_ALLAN_BARROS fr:atuouComo ex:Role_ALLAN_BARROS_ROLE .
+ex:Role_ALLAN_BARROS_ROLE fr:relacionadaCom ex:Empresa_UNIMETAVERSO .
+ex:Noticia_OPERACAO_FAST_FRAUDE_CRIPTOMOEDAS fr:menciona ex:Pessoa_ALLAN_BARROS .
+ex:Fraude_OPERACAO_FAST fr:envolvePessoa ex:Pessoa_ALLAN_BARROS .
+ex:Noticia_OPERACAO_FAST_FRAUDE_CRIPTOMOEDAS fr:menciona ex:Empresa_UNIMETAVERSO .
+ex:Noticia_OPERACAO_FAST_FRAUDE_CRIPTOMOEDAS fr:menciona ex:Municipio_BALNEARIO_CAMBORIU .
+ex:Noticia_OPERACAO_FAST_FRAUDE_CRIPTOMOEDAS fr:relataFraude ex:Fraude_OPERACAO_FAST .
+ex:Fraude_OPERACAO_FAST fr:ocorreEm ex:Municipio_BALNEARIO_CAMBORIU .
+ex:Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR a fr:Noticia ;
+    fr:mencaoOriginal "Ex-presidente do Figueirense é investigado por embolsar R$ 408 mil com golpe do dólar" ;
+    fr:nomeNormalizado "EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR" .
+
+ex:Empresa_ALPES_ELETRONIC_BROKER a fr:Empresa ;
+    fr:mencaoOriginal "Alpes Eletronic Broker" ;
+    fr:nomeNormalizado "ALPES_ELETRONIC_BROKER" .
+
+ex:Role_CLAUDIO_HONIGMAN_ROLE a fr:Role ;
+    fr:mencaoOriginal "ex-presidente da empresa que administrava o futebol do Figueirense" ;
+    fr:nomeNormalizado "EX_PRESIDENTE_DA_EMPRESA_QUE_ADMINISTRAVA_O_FUTEBOL_DO_FIGUREIRENSE" ;
+    fr:cargo "ex-presidente da empresa que administrava o futebol do Figueirense" .
+
+ex:Municipio_FLORIANOPOLIS a fr:Municipio ;
+    fr:mencaoOriginal "Florianópolis" ;
+    fr:nomeNormalizado "FLORIANOPOLIS" .
+
+ex:Fraude_CAMBIO_FANTASMA a fr:Fraude ;
+    fr:mencaoOriginal "golpe do dólar" ;
+    fr:nomeNormalizado "GOLPE_DO_DOLAR" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "O empresário e ex-presidente da empresa que administrava o futebol do Figueirense Cláudio Honigman foi alvo de uma operação da Polícia Civil nesta quarta-feira (12). Ele é investigado por estelionato, suspeito de ter dado um golpe de R$ 408 mil." .
+
+ex:Municipio_SAO_JOSE a fr:Municipio ;
+    fr:mencaoOriginal "São José" ;
+    fr:nomeNormalizado "SAO_JOSE" .
+
+ex:Pessoa_CLAUDIO_HONIGMAN a fr:Pessoa ;
+    fr:mencaoOriginal "Cláudio Honigman" ;
+    fr:nomeNormalizado "CLAUDIO_HONIGMAN" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_CLAUDIO_HONIGMAN_ROLE fr:relacionadaCom ex:Pessoa_CLAUDIO_HONIGMAN .
+ex:Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR fr:menciona ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR fr:menciona ex:Pessoa_CLAUDIO_HONIGMAN .
+ex:Pessoa_CLAUDIO_HONIGMAN fr:atuouComo ex:Role_CLAUDIO_HONIGMAN_ROLE .
+ex:Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR fr:menciona ex:Fraude_CAMBIO_FANTASMA .
+ex:Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR fr:menciona ex:Empresa_ALPES_ELETRONIC_BROKER .
+ex:Fraude_CAMBIO_FANTASMA fr:envolveEmpresa ex:Empresa_ALPES_ELETRONIC_BROKER .
+ex:Fraude_CAMBIO_FANTASMA fr:ocorreEm ex:Municipio_SAO_JOSE .
+ex:Fraude_CAMBIO_FANTASMA fr:envolvePessoa ex:Pessoa_CLAUDIO_HONIGMAN .
+ex:Fraude_CAMBIO_FANTASMA fr:ocorreEm ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR fr:menciona ex:Municipio_SAO_JOSE .
+ex:Noticia_EX_PRESIDENTE_DO_FIGUREIRENSE_INVESTIGADO_POR_EMBOLSAR_R_408_MIL_COM_GOLPE_DO_DOLAR fr:relataFraude ex:Fraude_CAMBIO_FANTASMA .
+ex:Pessoa_LUCAS_BARROS_ARRUDA a fr:Pessoa ;
+    fr:mencaoOriginal "Lucas Barros Arruda" ;
+    fr:nomeNormalizado "LUCAS_BARROS_ARRUDA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_GILLIARD_OSMAR_DOS_SANTOS a fr:Pessoa ;
+    fr:mencaoOriginal "Gilliard Osmar dos Santos" ;
+    fr:nomeNormalizado "GILLIARD_OSMAR_DOS_SANTOS" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_FABIO_BRAGA a fr:Pessoa ;
+    fr:mencaoOriginal "Fábio Braga" ;
+    fr:nomeNormalizado "FABIO_BRAGA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:OrgaoPublico_PREFEITURA_FLORIANOPOLIS a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Prefeitura de Florianópolis" ;
+    fr:nomeNormalizado "PREFEITURA_FLORIANOPOLIS" .
+
+ex:Pessoa_EDMILSON_CARLOS_PEREIRA_JUNIOR a fr:Pessoa ;
+    fr:mencaoOriginal "Ed Pereira" ;
+    fr:nomeNormalizado "EDMILSON_CARLOS_PEREIRA_JUNIOR" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Pessoa_CARLOS_GILBERTO_XAVIER a fr:Pessoa ;
+    fr:mencaoOriginal "Carlos Gilberto Xavier" ;
+    fr:nomeNormalizado "CARLOS_GILBERTO_XAVIER" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:OrgaoPublico_COMCAP a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Comcap" ;
+    fr:nomeNormalizado "COMCAP" .
+
+ex:Pessoa_SAMANTHA_BROSE a fr:Pessoa ;
+    fr:mencaoOriginal "Samantha Brose" ;
+    fr:nomeNormalizado "SAMANTHA_BROSE" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Municipio_FLORIANOPOLIS a fr:Municipio ;
+    fr:mencaoOriginal "Florianópolis" ;
+    fr:nomeNormalizado "FLORIANOPOLIS" .
+
+ex:Noticia_OPERACAO_PRESSAGIO a fr:Noticia ;
+    fr:mencaoOriginal "Operação Presságio" ;
+    fr:nomeNormalizado "OPERACAO_PRESSAGIO" .
+
+ex:Empresa_AMAZON_FORT a fr:Empresa ;
+    fr:mencaoOriginal "Amazon Fort" ;
+    fr:nomeNormalizado "AMAZON_FORT" .
+
+ex:Fraude_OPERACAO_PRESSAGIO a fr:Fraude ;
+    fr:mencaoOriginal "suposto esquema de beneficiamento ilícito" ;
+    fr:nomeNormalizado "ESQUEMA_BENEFICIAMENTO_ILICITO_AMAZON_FORT" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "foi criado um esquema de beneficiamento ilícito através da contratação e da manutenção da empresa Amazon Fort no serviço de coleta de lixo de Florianópolis" .
+
+ex:Role_ARRUDA a fr:Role ;
+    fr:mencaoOriginal "Lucas Barros Arruda" ;
+    fr:cargo "diretor presidente da Comcap" .
+
+ex:Role_FARIA a fr:Role ;
+    fr:mencaoOriginal "Iuri Daniel Faria" ;
+    fr:cargo "filho de Carlos" .
+
+ex:Pessoa_IURI_DANIEL_FARIA a fr:Pessoa ;
+    fr:mencaoOriginal "Iuri Daniel Faria" ;
+    fr:nomeNormalizado "IURI_DANIEL_FARIA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_GILLIARD a fr:Role ;
+    fr:mencaoOriginal "Gilliard Osmar dos Santos" ;
+    fr:cargo "servidor público da Câmara Municipal de Vereadores" .
+
+ex:Role_SAMANTHA a fr:Role ;
+    fr:mencaoOriginal "Samantha Brose" ;
+    fr:cargo "esposa de Ed Pereira" .
+
+ex:Role_BRAGA a fr:Role ;
+    fr:mencaoOriginal "Fábio Braga" ;
+    fr:cargo "secretário de Meio Ambiente" .
+
+ex:Role_ED_PEREIRA a fr:Role ;
+    fr:mencaoOriginal "Ed Pereira" ;
+    fr:cargo "secretário de Turismo" .
+
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Pessoa_SAMANTHA_BROSE .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolvePessoa ex:Pessoa_EDMILSON_CARLOS_PEREIRA_JUNIOR .
+ex:Pessoa_GILLIARD_OSMAR_DOS_SANTOS fr:atuouComo ex:Role_GILLIARD .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolvePessoa ex:Pessoa_SAMANTHA_BROSE .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:OrgaoPublico_PREFEITURA_FLORIANOPOLIS .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolveEmpresa ex:Empresa_AMAZON_FORT .
+ex:Role_ED_PEREIRA fr:relacionadaCom ex:OrgaoPublico_PREFEITURA_FLORIANOPOLIS .
+ex:Pessoa_FABIO_BRAGA fr:atuouComo ex:Role_BRAGA .
+ex:Fraude_OPERACAO_PRESSAGIO fr:ocorreEm ex:Municipio_FLORIANOPOLIS .
+ex:Role_SAMANTHA fr:relacionadaCom ex:Pessoa_EDMILSON_CARLOS_PEREIRA_JUNIOR .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Empresa_AMAZON_FORT .
+ex:Pessoa_IURI_DANIEL_FARIA fr:atuouComo ex:Role_FARIA .
+ex:Role_FARIA fr:relacionadaCom ex:Pessoa_CARLOS_GILBERTO_XAVIER .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Pessoa_GILLIARD_OSMAR_DOS_SANTOS .
+ex:Pessoa_EDMILSON_CARLOS_PEREIRA_JUNIOR fr:atuouComo ex:Role_ED_PEREIRA .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolveOrgao ex:OrgaoPublico_COMCAP .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Pessoa_CARLOS_GILBERTO_XAVIER .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolvePessoa ex:Pessoa_GILLIARD_OSMAR_DOS_SANTOS .
+ex:Role_ARRUDA fr:relacionadaCom ex:OrgaoPublico_COMCAP .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Pessoa_FABIO_BRAGA .
+ex:Role_BRAGA fr:relacionadaCom ex:OrgaoPublico_PREFEITURA_FLORIANOPOLIS .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolvePessoa ex:Pessoa_CARLOS_GILBERTO_XAVIER .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Pessoa_LUCAS_BARROS_ARRUDA .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:OrgaoPublico_COMCAP .
+ex:Noticia_OPERACAO_PRESSAGIO fr:relataFraude ex:Fraude_OPERACAO_PRESSAGIO .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolvePessoa ex:Pessoa_FABIO_BRAGA .
+ex:Pessoa_LUCAS_BARROS_ARRUDA fr:atuouComo ex:Role_ARRUDA .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Pessoa_IURI_DANIEL_FARIA .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolvePessoa ex:Pessoa_LUCAS_BARROS_ARRUDA .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Fraude_OPERACAO_PRESSAGIO .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolvePessoa ex:Pessoa_IURI_DANIEL_FARIA .
+ex:Pessoa_SAMANTHA_BROSE fr:atuouComo ex:Role_SAMANTHA .
+ex:Noticia_OPERACAO_PRESSAGIO fr:menciona ex:Pessoa_EDMILSON_CARLOS_PEREIRA_JUNIOR .
+ex:Fraude_OPERACAO_PRESSAGIO fr:envolveOrgao ex:OrgaoPublico_PREFEITURA_FLORIANOPOLIS .
+ex:Municipio_CAMPOS_NOVOS a fr:Municipio ;
+    fr:mencaoOriginal "Campos Novos" ;
+    fr:nomeNormalizado "CAMPOS_NOVOS" .
+
+ex:Empresa_VR_BRASIL a fr:Empresa ;
+    fr:mencaoOriginal "VR Brasil" ;
+    fr:nomeNormalizado "VR_BRASIL" .
+
+ex:Municipio_GOVERNADOR_CELSO_RAMOS a fr:Municipio ;
+    fr:mencaoOriginal "Governador Celso Ramos" ;
+    fr:nomeNormalizado "GOVERNADOR_CELSO_RAMOS" .
+
+ex:Municipio_BALNEARIO_CAMBORIU a fr:Municipio ;
+    fr:mencaoOriginal "Balneário Camboriú" ;
+    fr:nomeNormalizado "BALNEARIO_CAMBORIU" .
+
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS a fr:Noticia ;
+    fr:mencaoOriginal "Operação contra suspeita de esquema de pirâmide na área imobiliária ocorre em SC" ;
+    fr:nomeNormalizado "OPERACAO_PIRAMIDE_SOBRE_RODAS" .
+
+ex:Municipio_JOINVILLE a fr:Municipio ;
+    fr:mencaoOriginal "Joinville" ;
+    fr:nomeNormalizado "JOINVILLE" .
+
+ex:Municipio_FLORIANOPOLIS a fr:Municipio ;
+    fr:mencaoOriginal "Florianópolis" ;
+    fr:nomeNormalizado "FLORIANOPOLIS" .
+
+ex:Municipio_SAO_JOSE a fr:Municipio ;
+    fr:mencaoOriginal "São José" ;
+    fr:nomeNormalizado "SAO_JOSE" .
+
+ex:Municipio_PORTO_BELO a fr:Municipio ;
+    fr:mencaoOriginal "Porto Belo" ;
+    fr:nomeNormalizado "PORTO_BELO" .
+
+ex:Fraude_PIRAMIDE_SOBRE_RODAS a fr:Fraude ;
+    fr:mencaoOriginal "esquema de pirâmide financeira" ;
+    fr:nomeNormalizado "ESQUEMA_PIRAMIDE_FINANCEIRA_COTAS_IMOBILIARIAS" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "A ação investiga um esquema de pirâmide financeira que teria causado prejuízo a cerca de 5 mil pessoas." .
+
+ex:Municipio_ITAPEMA a fr:Municipio ;
+    fr:mencaoOriginal "Itapema" ;
+    fr:nomeNormalizado "ITAPEMA" .
+
+ex:Municipio_PALHOCA a fr:Municipio ;
+    fr:mencaoOriginal "Palhoça" ;
+    fr:nomeNormalizado "PALHOCA" .
+
+ex:Fraude_PIRAMIDE_SOBRE_RODAS fr:ocorreEm ex:Municipio_SAO_JOSE .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Municipio_SAO_JOSE .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Empresa_VR_BRASIL .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Municipio_BALNEARIO_CAMBORIU .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Municipio_ITAPEMA .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Municipio_PALHOCA .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:relataFraude ex:Fraude_PIRAMIDE_SOBRE_RODAS .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Municipio_CAMPOS_NOVOS .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Municipio_PORTO_BELO .
+ex:Fraude_PIRAMIDE_SOBRE_RODAS fr:envolveEmpresa ex:Empresa_VR_BRASIL .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Fraude_PIRAMIDE_SOBRE_RODAS .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Municipio_GOVERNADOR_CELSO_RAMOS .
+ex:Noticia_OPERACAO_PIRAMIDE_SOBRE_RODAS fr:menciona ex:Municipio_JOINVILLE .
+ex:Pessoa_HELTON_ZEFERINO a fr:Pessoa ;
+    fr:mencaoOriginal "Helton Zeferino" ;
+    fr:nomeNormalizado "HELTON_ZEFERINO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Empresa_VEIGAMED a fr:Empresa ;
+    fr:mencaoOriginal "Veigamed" ;
+    fr:nomeNormalizado "VEIGAMED" .
+
+ex:Role_HELTON_ZEFERINO_ROLE a fr:Role ;
+    fr:mencaoOriginal "secretário de Estado da Saúde" ;
+    fr:nomeNormalizado "SECRETARIO_DE_ESTADO_DA_SAUDE" ;
+    fr:cargo "secretário de Estado da Saúde" .
+
+ex:OrgaoPublico_GOV_SC a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Governo do Estado" ;
+    fr:nomeNormalizado "GOVERNO_DO_ESTADO" .
+
+ex:Noticia_ESCANDAO_COMPRA_RESPIRADORES a fr:Noticia ;
+    fr:mencaoOriginal "Após o escândalo da compra de 200 respiradores" ;
+    fr:nomeNormalizado "ESCANDAO_COMPRA_RESPIRADORES" .
+
+ex:Fraude_SUPERFATURAMENTO_RESPIRADORES a fr:Fraude ;
+    fr:mencaoOriginal "superfaturamento" ;
+    fr:nomeNormalizado "SUPERFATURAMENTO" ;
+    fr:tipoFraude fr:Superfaturamento ;
+    fr:trechoOrigem "A denúncia de superfaturamento na compra dos equipamentos foi feita pelo site The Intercept Brasil e assinada pelos jornalistas Fábio Bispo e Hyury Potter." .
+
+ex:Noticia_ESCANDAO_COMPRA_RESPIRADORES fr:menciona ex:Fraude_SUPERFATURAMENTO_RESPIRADORES .
+ex:Noticia_ESCANDAO_COMPRA_RESPIRADORES fr:menciona ex:Empresa_VEIGAMED .
+ex:Fraude_SUPERFATURAMENTO_RESPIRADORES fr:envolvePessoa ex:Pessoa_HELTON_ZEFERINO .
+ex:Noticia_ESCANDAO_COMPRA_RESPIRADORES fr:menciona ex:OrgaoPublico_GOV_SC .
+ex:Pessoa_HELTON_ZEFERINO fr:atuouComo ex:Role_HELTON_ZEFERINO_ROLE .
+ex:Role_HELTON_ZEFERINO_ROLE fr:relacionadaCom ex:OrgaoPublico_GOV_SC .
+ex:Fraude_SUPERFATURAMENTO_RESPIRADORES fr:envolveOrgao ex:OrgaoPublico_GOV_SC .
+ex:Noticia_ESCANDAO_COMPRA_RESPIRADORES fr:menciona ex:Pessoa_HELTON_ZEFERINO .
+ex:Noticia_ESCANDAO_COMPRA_RESPIRADORES fr:relataFraude ex:Fraude_SUPERFATURAMENTO_RESPIRADORES .
+ex:Fraude_SUPERFATURAMENTO_RESPIRADORES fr:envolveEmpresa ex:Empresa_VEIGAMED .
+ex:Pessoa_HELTON_ZEFERINO a fr:Pessoa ;
+    fr:mencaoOriginal "Helton Zeferino" ;
+    fr:nomeNormalizado "HELTON_ZEFERINO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:OrgaoPublico_CASA_CIVIL_SC a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Casa Civil" ;
+    fr:nomeNormalizado "CASA_CIVIL_SC" .
+
+ex:Pessoa_DOUGLAS_BORBA a fr:Pessoa ;
+    fr:mencaoOriginal "Douglas Borba" ;
+    fr:nomeNormalizado "DOUGLAS_BORBA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Empresa_VEIGAMED a fr:Empresa ;
+    fr:mencaoOriginal "Veigamed" ;
+    fr:nomeNormalizado "VEIGAMED" .
+
+ex:Noticia_OPERACAO_POLICIAL_NO_FIM_DE_SEMANA_DENTRO_DO_CENTRO_ADMINISTRATIVO a fr:Noticia ;
+    fr:mencaoOriginal "Foto: Agência AL" ;
+    fr:nomeNormalizado "FOTO_AGENCIA_AL" .
+
+ex:Role_HELTON_ZEFERINO_ROLE a fr:Role ;
+    fr:mencaoOriginal "Helton Zeferino" ;
+    fr:nomeNormalizado "HELTON_ZEFERINO" ;
+    fr:cargo "ex-secretário de Saúde" .
+
+ex:Fraude_FRAUDE_EM_COMPRA_RESPIRADORES a fr:Fraude ;
+    fr:mencaoOriginal "compra de respiradores" ;
+    fr:nomeNormalizado "FRAUDE_EM_COMPRA_RESPIRADORES" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "O Ministério Público de Santa Catarina (MPSC) diz que há indícios de processo fraudulento na compra de respiradores pelo Governo do Estado de Santa Catarina." .
+
+ex:OrgaoPublico_GOV_SC a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Governo do Estado de Santa Catarina" ;
+    fr:nomeNormalizado "GOV_SC" .
+
+ex:Role_DOUGLAS_BORBA_ROLE a fr:Role ;
+    fr:mencaoOriginal "Douglas Borba" ;
+    fr:nomeNormalizado "DOUGLAS_BORBA" ;
+    fr:cargo "secretário da Casa Civil" .
+
+ex:Noticia_OPERACAO_POLICIAL_NO_FIM_DE_SEMANA_DENTRO_DO_CENTRO_ADMINISTRATIVO fr:menciona ex:Pessoa_DOUGLAS_BORBA .
+ex:Fraude_FRAUDE_EM_COMPRA_RESPIRADORES fr:envolveOrgao ex:OrgaoPublico_GOV_SC .
+ex:Fraude_FRAUDE_EM_COMPRA_RESPIRADORES fr:envolvePessoa ex:Pessoa_DOUGLAS_BORBA .
+ex:Fraude_FRAUDE_EM_COMPRA_RESPIRADORES fr:envolveEmpresa ex:Empresa_VEIGAMED .
+ex:Noticia_OPERACAO_POLICIAL_NO_FIM_DE_SEMANA_DENTRO_DO_CENTRO_ADMINISTRATIVO fr:menciona ex:Fraude_FRAUDE_EM_COMPRA_RESPIRADORES .
+ex:Pessoa_DOUGLAS_BORBA fr:atuouComo ex:Role_DOUGLAS_BORBA_ROLE .
+ex:Noticia_OPERACAO_POLICIAL_NO_FIM_DE_SEMANA_DENTRO_DO_CENTRO_ADMINISTRATIVO fr:menciona ex:OrgaoPublico_CASA_CIVIL_SC .
+ex:Pessoa_HELTON_ZEFERINO fr:atuouComo ex:Role_HELTON_ZEFERINO_ROLE .
+ex:Role_DOUGLAS_BORBA_ROLE fr:relacionadaCom ex:OrgaoPublico_CASA_CIVIL_SC .
+ex:Noticia_OPERACAO_POLICIAL_NO_FIM_DE_SEMANA_DENTRO_DO_CENTRO_ADMINISTRATIVO fr:menciona ex:Empresa_VEIGAMED .
+ex:Noticia_OPERACAO_POLICIAL_NO_FIM_DE_SEMANA_DENTRO_DO_CENTRO_ADMINISTRATIVO fr:menciona ex:OrgaoPublico_GOV_SC .
+ex:Role_HELTON_ZEFERINO_ROLE fr:relacionadaCom ex:OrgaoPublico_GOV_SC .
+ex:Noticia_OPERACAO_POLICIAL_NO_FIM_DE_SEMANA_DENTRO_DO_CENTRO_ADMINISTRATIVO fr:relataFraude ex:Fraude_FRAUDE_EM_COMPRA_RESPIRADORES .
+ex:Noticia_OPERACAO_POLICIAL_NO_FIM_DE_SEMANA_DENTRO_DO_CENTRO_ADMINISTRATIVO fr:menciona ex:Pessoa_HELTON_ZEFERINO .
+ex:Fraude_FRAUDE_EM_COMPRA_RESPIRADORES fr:envolvePessoa ex:Pessoa_HELTON_ZEFERINO .
+ex:Fraude_INDICE_ILEGAL_CORRECAO a fr:Fraude ;
+    fr:mencaoOriginal "aplicar um índice ilegal para corrigir as parcelas de dívidas de clientes" ;
+    fr:nomeNormalizado "INDICE_ILEGAL_CORRECAO" ;
+    fr:tipoFraude fr:OutroTipo ;
+    fr:trechoOrigem "O MPSC (Ministério Público de Santa Catarina) e a Celesc acordaram que empresa devolverá à sociedade catarinense R$ 32 milhões que arrecadou a mais, ao aplicar um índice ilegal para corrigir as parcelas de dívidas de clientes." .
+
+ex:Noticia_CELESC_ACORDO_R32_MILHOES a fr:Noticia ;
+    fr:mencaoOriginal "Celesc devolverá R$ 32 milhões" ;
+    fr:nomeNormalizado "CELESC_ACORDO_R32_MILHOES" .
+
+ex:Empresa_CELESC a fr:Empresa ;
+    fr:mencaoOriginal "Celesc" ;
+    fr:nomeNormalizado "CELESC" .
+
+ex:Noticia_CELESC_ACORDO_R32_MILHOES fr:menciona ex:Empresa_CELESC .
+ex:Fraude_INDICE_ILEGAL_CORRECAO fr:envolveEmpresa ex:Empresa_CELESC .
+ex:Noticia_CELESC_ACORDO_R32_MILHOES fr:menciona ex:Fraude_INDICE_ILEGAL_CORRECAO .
+ex:Noticia_CELESC_ACORDO_R32_MILHOES fr:relataFraude ex:Fraude_INDICE_ILEGAL_CORRECAO .
+ex:OrgaoPublico_SMDU a fr:OrgaoPublico ;
+    fr:mencaoOriginal "SMDU (Secretaria de Meio Ambiente e Desenvolvimento Urbano)" ;
+    fr:nomeNormalizado "SMDU" .
+
+ex:OrgaoPublico_IMA a fr:OrgaoPublico ;
+    fr:mencaoOriginal "IMA (Instituto do Meio Ambiente)" ;
+    fr:nomeNormalizado "IMA" .
+
+ex:Noticia_CONSTRUICOES_IRREGULARES_INGLESES a fr:Noticia ;
+    fr:mencaoOriginal "construções irregulares em Ingleses" ;
+    fr:nomeNormalizado "CONSTRUICOES_IRREGULARES_INGLESES" .
+
+ex:Empresa_CASAN a fr:Empresa ;
+    fr:mencaoOriginal "Casan" ;
+    fr:nomeNormalizado "CASAN" .
+
+ex:Fraude_CONSTRUICOES_IRREGULARES_INGLESES a fr:Fraude ;
+    fr:mencaoOriginal "construções irregulares em Ingleses" ;
+    fr:nomeNormalizado "CONSTRUICOES_IRREGULARES_INGLESES" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "Entre os alvos, estão alguns construtores que formaram uma organização criminosa com corretores imobiliários para comercializar imóveis construídos ilegalmente, desrespeitando a legislação da Capital." .
+
+ex:Empresa_CELESC a fr:Empresa ;
+    fr:mencaoOriginal "Celesc" ;
+    fr:nomeNormalizado "CELESC" .
+
+ex:OrgaoPublico_PREFEITURA_FLORIANOPOLIS a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Prefeitura de Florianópolis" ;
+    fr:nomeNormalizado "PREFEITURA_FLORIANOPOLIS" .
+
+ex:Localidade_INGLESES a fr:Localidade ;
+    fr:mencaoOriginal "Ingleses" ;
+    fr:nomeNormalizado "INGLESES" .
+
+ex:Pessoa_FN_1BB8E18652 a fr:Pessoa ;
+    fr:mencaoOriginal "Beatriz Ribas" ;
+    fr:nomeNormalizado "BEATRIZ_RIBAS" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Role_FN_D7CD50A546 a fr:Role ;
+    fr:mencaoOriginal "delegada da Delegacia de Repressão a Crimes Ambientais" ;
+    fr:nomeNormalizado "DELEGADA_DA_DELEGACIA_DE_REPRESSAO_A_CRIMES_AMBIENTAIS" ;
+    fr:cargo "delegada responsável pelo inquérito (afastada da presidência)" .
+
+ex:Role_FN_8D4449ECC9 a fr:Role ;
+    fr:mencaoOriginal "delegado da Delegacia Geral da Polícia Civil" ;
+    fr:nomeNormalizado "DELEGADO_DA_DELEGACIA_GERAL_DA_POLICIA_CIVIL" ;
+    fr:cargo "delegado da Delegacia Geral da Polícia Civil (afastado)" .
+
+ex:Pessoa_FN_ED99EB267B a fr:Pessoa ;
+    fr:mencaoOriginal "Akira Sato" ;
+    fr:nomeNormalizado "AKIRA_SATO" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Fraude_CONSTRUICOES_IRREGULARES_INGLESES fr:envolveOrgao ex:OrgaoPublico_SMDU .
+ex:Noticia_CONSTRUICOES_IRREGULARES_INGLESES fr:menciona ex:Localidade_INGLESES .
+ex:Noticia_CONSTRUICOES_IRREGULARES_INGLESES fr:menciona ex:Empresa_CASAN .
+ex:Fraude_CONSTRUICOES_IRREGULARES_INGLESES fr:envolveOrgao ex:OrgaoPublico_IMA .
+ex:Fraude_CONSTRUICOES_IRREGULARES_INGLESES fr:envolveEmpresa ex:Empresa_CELESC .
+ex:Noticia_CONSTRUICOES_IRREGULARES_INGLESES fr:menciona ex:Fraude_CONSTRUICOES_IRREGULARES_INGLESES .
+ex:Fraude_CONSTRUICOES_IRREGULARES_INGLESES fr:envolveOrgao ex:OrgaoPublico_PREFEITURA_FLORIANOPOLIS .
+ex:Noticia_CONSTRUICOES_IRREGULARES_INGLESES fr:menciona ex:OrgaoPublico_IMA .
+ex:Fraude_CONSTRUICOES_IRREGULARES_INGLESES fr:ocorreEm ex:Localidade_INGLESES .
+ex:Noticia_CONSTRUICOES_IRREGULARES_INGLESES fr:menciona ex:Empresa_CELESC .
+ex:Noticia_CONSTRUICOES_IRREGULARES_INGLESES fr:menciona ex:OrgaoPublico_SMDU .
+ex:Noticia_CONSTRUICOES_IRREGULARES_INGLESES fr:menciona ex:OrgaoPublico_PREFEITURA_FLORIANOPOLIS .
+ex:Noticia_CONSTRUICOES_IRREGULARES_INGLESES fr:relataFraude ex:Fraude_CONSTRUICOES_IRREGULARES_INGLESES .
+ex:Fraude_CONSTRUICOES_IRREGULARES_INGLESES fr:envolveEmpresa ex:Empresa_CASAN .
+ex:Pessoa_FN_1BB8E18652 fr:atuouComo ex:Role_FN_D7CD50A546 .
+ex:Pessoa_FN_ED99EB267B fr:atuouComo ex:Role_FN_8D4449ECC9 .
+ex:OrgaoPublico_SECRETARIA_ESTADUAL_DE_SAUDE_SC a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Secretaria Estadual de Saúde de Santa Catarina" ;
+    fr:nomeNormalizado "SECRETARIA_ESTADUAL_DE_SAUDE_SC" .
+
+ex:Role_SOCIO_2_MICROMED_ROLE a fr:Role ;
+    fr:mencaoOriginal "sócio" ;
+    fr:nomeNormalizado "SOCIO" ;
+    fr:cargo "sócio da empresa Micromed Informática" .
+
+ex:Municipio_JOINVILLE a fr:Municipio ;
+    fr:mencaoOriginal "Joinville" ;
+    fr:nomeNormalizado "JOINVILLE" .
+
+ex:Empresa_MICROMED_INFORMATICA a fr:Empresa ;
+    fr:mencaoOriginal "Micromed Informática" ;
+    fr:nomeNormalizado "MICROMED_INFORMATICA" .
+
+ex:Pessoa_SOCIO_2_MICROMED a fr:Pessoa ;
+    fr:mencaoOriginal "sócio" ;
+    fr:nomeNormalizado "SOCIO_2_MICROMED" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Role_SOCIO_1_MICROMED_ROLE a fr:Role ;
+    fr:mencaoOriginal "sócio" ;
+    fr:nomeNormalizado "SOCIO" ;
+    fr:cargo "sócio da empresa Micromed Informática" .
+
+ex:Pessoa_SOCIO_1_MICROMED a fr:Pessoa ;
+    fr:mencaoOriginal "sócio" ;
+    fr:nomeNormalizado "SOCIO_1_MICROMED" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Fraude_FRAUDE_LICITACAO_MICROMED a fr:Fraude ;
+    fr:mencaoOriginal "fraudarem licitações" ;
+    fr:nomeNormalizado "FRAUDE_LICITACAO_MICROMED" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "O TRF4 (Tribunal Regional Federal da 4ª Região) concedeu liberdade provisória a dois sócios da empresa Micromed Informática, de Joinville, acusados de fraudarem licitações entre os anos de 2009 e 2015." .
+
+ex:Noticia_TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED a fr:Noticia ;
+    fr:mencaoOriginal "O TRF4 (Tribunal Regional Federal da 4ª Região) concedeu liberdade provisória a dois sócios da empresa Micromed Informática, de Joinville, acusados de fraudarem licitações entre os anos de 2009 e 2015." ;
+    fr:nomeNormalizado "TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED" .
+
+ex:Noticia_TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED fr:menciona ex:Fraude_FRAUDE_LICITACAO_MICROMED .
+ex:Noticia_TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED fr:menciona ex:Municipio_JOINVILLE .
+ex:Fraude_FRAUDE_LICITACAO_MICROMED fr:envolveOrgao ex:OrgaoPublico_SECRETARIA_ESTADUAL_DE_SAUDE_SC .
+ex:Fraude_FRAUDE_LICITACAO_MICROMED fr:envolvePessoa ex:Pessoa_SOCIO_1_MICROMED .
+ex:Noticia_TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED fr:menciona ex:Pessoa_SOCIO_2_MICROMED .
+ex:Role_SOCIO_1_MICROMED_ROLE fr:relacionadaCom ex:Empresa_MICROMED_INFORMATICA .
+ex:Noticia_TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED fr:menciona ex:OrgaoPublico_SECRETARIA_ESTADUAL_DE_SAUDE_SC .
+ex:Role_SOCIO_2_MICROMED_ROLE fr:relacionadaCom ex:Empresa_MICROMED_INFORMATICA .
+ex:Fraude_FRAUDE_LICITACAO_MICROMED fr:envolveEmpresa ex:Empresa_MICROMED_INFORMATICA .
+ex:Noticia_TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED fr:relataFraude ex:Fraude_FRAUDE_LICITACAO_MICROMED .
+ex:Pessoa_SOCIO_1_MICROMED fr:atuouComo ex:Role_SOCIO_1_MICROMED_ROLE .
+ex:Noticia_TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED fr:menciona ex:Empresa_MICROMED_INFORMATICA .
+ex:Fraude_FRAUDE_LICITACAO_MICROMED fr:envolvePessoa ex:Pessoa_SOCIO_2_MICROMED .
+ex:Noticia_TRF4_CONCEDE_LIBERDADE_PROVISORIA_A_SOCIOS_MICROMED fr:menciona ex:Pessoa_SOCIO_1_MICROMED .
+ex:Pessoa_SOCIO_2_MICROMED fr:atuouComo ex:Role_SOCIO_2_MICROMED_ROLE .
+ex:Municipio_SANTA_CATARINA a fr:Municipio ;
+    fr:mencaoOriginal "Santa Catarina" ;
+    fr:nomeNormalizado "SANTA_CATARINA" .
+
+ex:Empresa_VEIGAMED a fr:Empresa ;
+    fr:mencaoOriginal "Veigamed" ;
+    fr:nomeNormalizado "VEIGAMED" .
+
+ex:Noticia_OPERACAO_PLEUMON a fr:Noticia ;
+    fr:mencaoOriginal "Operação Pleumon" ;
+    fr:nomeNormalizado "OPERACAO_PLEUMON" .
+
+ex:Fraude_OPERACAO_PLEUMON a fr:Fraude ;
+    fr:mencaoOriginal "fraudes na compra de respiradores para enfrentamento da pandemia do coronavírus (covid-19) no Estado" ;
+    fr:nomeNormalizado "FRAUDES_NA_COMPRA_DE_RESPIRADORES_SC" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "O objetivo da operação é localizar provas para inquérito que apura fraudes na compra de respiradores para enfrentamento da pandemia do coronavírus (covid-19) no Estado – o contrato sob suspeita movimentou R$ 33 milhões." .
+
+ex:Role_CARLOS_MOISES a fr:Role ;
+    fr:mencaoOriginal "governador de Santa Catarina" ;
+    fr:cargo "governador de Santa Catarina" .
+
+ex:Pessoa_CARLOS_MOISES a fr:Pessoa ;
+    fr:mencaoOriginal "Carlos Moisés" ;
+    fr:nomeNormalizado "CARLOS_MOISES" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Noticia_OPERACAO_PLEUMON fr:relataFraude ex:Fraude_OPERACAO_PLEUMON .
+ex:Noticia_OPERACAO_PLEUMON fr:menciona ex:Empresa_VEIGAMED .
+ex:Role_CARLOS_MOISES fr:relacionadaCom ex:Municipio_SANTA_CATARINA .
+ex:Fraude_OPERACAO_PLEUMON fr:envolveEmpresa ex:Empresa_VEIGAMED .
+ex:Noticia_OPERACAO_PLEUMON fr:menciona ex:Fraude_OPERACAO_PLEUMON .
+ex:Pessoa_CARLOS_MOISES fr:atuouComo ex:Role_CARLOS_MOISES .
+ex:Fraude_OPERACAO_PLEUMON fr:envolvePessoa ex:Pessoa_CARLOS_MOISES .
+ex:Fraude_OPERACAO_PLEUMON fr:ocorreEm ex:Municipio_SANTA_CATARINA .
+ex:Noticia_OPERACAO_PLEUMON fr:menciona ex:Municipio_SANTA_CATARINA .
+ex:Noticia_OPERACAO_PLEUMON fr:menciona ex:Pessoa_CARLOS_MOISES .
+ex:Noticia_CONSORCIO_TRIX_INFRACON_PARALISA_OBRAS a fr:Noticia ;
+    fr:mencaoOriginal "O Consórcio Trix-Infracon, que paralisou as obras de expansão do esgoto em Ingleses por pedido de reajuste financeiro" ;
+    fr:nomeNormalizado "CONSORCIO_TRIX_INFRACON_PARALISA_OBRAS" .
+
+ex:Municipio_FLORIANOPOLIS a fr:Municipio ;
+    fr:mencaoOriginal "Florianópolis" ;
+    fr:nomeNormalizado "FLORIANOPOLIS" .
+
+ex:OrgaoPublico_CASAN a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Casan (Companhia Catarinense de Águas e Saneamento)" ;
+    fr:nomeNormalizado "CASAN" .
+
+ex:Empresa_CONSORCIO_TRIX_INFRACON a fr:Empresa ;
+    fr:mencaoOriginal "Consórcio Trix-Infracon" ;
+    fr:nomeNormalizado "CONSORCIO_TRIX_INFRACON" .
+
+ex:Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX a fr:Fraude ;
+    fr:mencaoOriginal "tentou aumentar o valor de outra obra contratada pela Casan" ;
+    fr:nomeNormalizado "SUPERFATURAMENTO_CONSORCIO_TRIX" ;
+    fr:tipoFraude fr:Superfaturamento ;
+    fr:trechoOrigem "O Consórcio Trix-Infracon, que paralisou as obras de expansão do esgoto em Ingleses por pedido de reajuste financeiro, já tentou aumentar o valor de outra obra contratada pela Casan (Companhia Catarinense de Águas e Saneamento) em Florianópolis." .
+
+ex:Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX fr:ocorreEm ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_CONSORCIO_TRIX_INFRACON_PARALISA_OBRAS fr:menciona ex:Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX .
+ex:Noticia_CONSORCIO_TRIX_INFRACON_PARALISA_OBRAS fr:relataFraude ex:Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX .
+ex:Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX fr:envolveEmpresa ex:Empresa_CONSORCIO_TRIX_INFRACON .
+ex:Fraude_SUPERFATURAMENTO_CONSORCIO_TRIX fr:envolveOrgao ex:OrgaoPublico_CASAN .
+ex:Noticia_CONSORCIO_TRIX_INFRACON_PARALISA_OBRAS fr:menciona ex:Empresa_CONSORCIO_TRIX_INFRACON .
+ex:Noticia_CONSORCIO_TRIX_INFRACON_PARALISA_OBRAS fr:menciona ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_CONSORCIO_TRIX_INFRACON_PARALISA_OBRAS fr:menciona ex:OrgaoPublico_CASAN .
+ex:Empresa_DOM_PARKING a fr:Empresa ;
+    fr:mencaoOriginal "Dom Parking" ;
+    fr:nomeNormalizado "DOM_PARKING" .
+
+ex:Municipio_GOVERNADOR_CELSO_RAMOS a fr:Municipio ;
+    fr:mencaoOriginal "Governador Celso Ramos" ;
+    fr:nomeNormalizado "GOVERNADOR_CELSO_RAMOS" .
+
+ex:Municipio_BALNEARIO_CAMBORIU a fr:Municipio ;
+    fr:mencaoOriginal "Balneário Camboriú" ;
+    fr:nomeNormalizado "BALNEARIO_CAMBORIU" .
+
+ex:Municipio_NOVO_HAMBURGO a fr:Municipio ;
+    fr:mencaoOriginal "Novo Hamburgo" ;
+    fr:nomeNormalizado "NOVO_HAMBURGO" .
+
+ex:Municipio_SAO_FRANCISCO_DO_SUL a fr:Municipio ;
+    fr:mencaoOriginal "São Francisco do Sul" ;
+    fr:nomeNormalizado "SAO_FRANCISCO_DO_SUL" .
+
+ex:Noticia_OPERACAO_PARQUIMETRO a fr:Noticia ;
+    fr:mencaoOriginal "Operação Parquímetro" ;
+    fr:nomeNormalizado "OPERACAO_PARQUIMETRO" .
+
+ex:Municipio_CACADOR a fr:Municipio ;
+    fr:mencaoOriginal "Caçador" ;
+    fr:nomeNormalizado "CACADOR" .
+
+ex:Municipio_ITAJAI a fr:Municipio ;
+    fr:mencaoOriginal "Itajaí" ;
+    fr:nomeNormalizado "ITAJAI" .
+
+ex:Fraude_OPERACAO_PARQUIMETRO a fr:Fraude ;
+    fr:mencaoOriginal "fraude a licitação" ;
+    fr:nomeNormalizado "FRAUDE_A_LICITACAO" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "A Polícia Civil deflagrou uma operação contra a empresa Dom Parking, que administrava a Zona Azul em Florianópolis, entre 2013 e 2018. São apurados crimes de fraude a licitação, peculato, lavagem de dinheiro e associação criminosa." .
+
+ex:Municipio_SAO_JOSE a fr:Municipio ;
+    fr:mencaoOriginal "São José" ;
+    fr:nomeNormalizado "SAO_JOSE" .
+
+ex:Municipio_JOINVILLE a fr:Municipio ;
+    fr:mencaoOriginal "Joinville" ;
+    fr:nomeNormalizado "JOINVILLE" .
+
+ex:Municipio_FLORIANOPOLIS a fr:Municipio ;
+    fr:mencaoOriginal "Florianópolis" ;
+    fr:nomeNormalizado "FLORIANOPOLIS" .
+
+ex:Municipio_ITAPEMA a fr:Municipio ;
+    fr:mencaoOriginal "Itapema" ;
+    fr:nomeNormalizado "ITAPEMA" .
+
+ex:Municipio_PALHOCA a fr:Municipio ;
+    fr:mencaoOriginal "Palhoça" ;
+    fr:nomeNormalizado "PALHOCA" .
+
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_SAO_FRANCISCO_DO_SUL .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_ITAPEMA .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_BALNEARIO_CAMBORIU .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_ITAJAI .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Empresa_DOM_PARKING .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_PALHOCA .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:relataFraude ex:Fraude_OPERACAO_PARQUIMETRO .
+ex:Fraude_OPERACAO_PARQUIMETRO fr:envolveEmpresa ex:Empresa_DOM_PARKING .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_NOVO_HAMBURGO .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_GOVERNADOR_CELSO_RAMOS .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_JOINVILLE .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_CACADOR .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Fraude_OPERACAO_PARQUIMETRO .
+ex:Fraude_OPERACAO_PARQUIMETRO fr:ocorreEm ex:Municipio_FLORIANOPOLIS .
+ex:Noticia_OPERACAO_PARQUIMETRO fr:menciona ex:Municipio_SAO_JOSE .
+ex:Noticia_DESVIO_DE_AGUA_EM_BRUSQUE a fr:Noticia ;
+    fr:mencaoOriginal "Caso foi registrado em Brusque" ;
+    fr:nomeNormalizado "DESVIO_DE_AGUA_EM_BRUSQUE" .
+
+ex:Municipio_BRUSQUE a fr:Municipio ;
+    fr:mencaoOriginal "Brusque" ;
+    fr:nomeNormalizado "BRUSQUE" .
+
+ex:Fraude_DESVIO_AGUA_BRUSQUE a fr:Fraude ;
+    fr:mencaoOriginal "desvio na tubulação" ;
+    fr:nomeNormalizado "DESVIO_AGUA_BRUSQUE" ;
+    fr:tipoFraude fr:DesvioRecursosPublicos ;
+    fr:trechoOrigem "Uma investigação mais detalhada comprovou que na verdade havia um desvio na tubulação — o famoso “gato” — para que os moradores pagassem o mínimo pelo abastecimento." .
+
+ex:OrgaoPublico_SAMAE_BRUSQUE a fr:OrgaoPublico ;
+    fr:mencaoOriginal "Samae de Brusque" ;
+    fr:nomeNormalizado "SAMAE_BRUSQUE" .
+
+ex:Pessoa_FN_0D3195AA1D a fr:Pessoa ;
+    fr:mencaoOriginal "dono do imóvel" ;
+    fr:nomeNormalizado "DONO_DO_IMOVEL" ;
+    fr:statusPessoa fr:StatusNaoInformado .
+
+ex:Noticia_DESVIO_DE_AGUA_EM_BRUSQUE fr:menciona ex:Fraude_DESVIO_AGUA_BRUSQUE .
+ex:Noticia_DESVIO_DE_AGUA_EM_BRUSQUE fr:menciona ex:Municipio_BRUSQUE .
+ex:Fraude_DESVIO_AGUA_BRUSQUE fr:envolveOrgao ex:OrgaoPublico_SAMAE_BRUSQUE .
+ex:Fraude_DESVIO_AGUA_BRUSQUE fr:ocorreEm ex:Municipio_BRUSQUE .
+ex:Noticia_DESVIO_DE_AGUA_EM_BRUSQUE fr:relataFraude ex:Fraude_DESVIO_AGUA_BRUSQUE .
+ex:Fraude_DESVIO_AGUA_BRUSQUE fr:envolvePessoa ex:Pessoa_FN_0D3195AA1D .
+ex:Noticia_CASARES_INVESTIGADO_POLICIA_CIVIL a fr:Noticia ;
+    fr:mencaoOriginal "Casares, presidente do São Paulo, está sendo investigado pela Polícia Civil" ;
+    fr:nomeNormalizado "CASARES_PRESIDENTE_DO_SAO_PAULO_ESTA_SENDO_INVESTIGADO_PELA_POLICIA_CIVIL" .
+
+ex:Empresa_SAO_PAULO_FC a fr:Empresa ;
+    fr:mencaoOriginal "São Paulo" ;
+    fr:nomeNormalizado "SAO_PAULO_FC" .
+
+ex:Role_CASARES a fr:Role ;
+    fr:mencaoOriginal "presidente do São Paulo" ;
+    fr:cargo "presidente do São Paulo" .
+
+ex:Pessoa_JULIO_CASARES a fr:Pessoa ;
+    fr:mencaoOriginal "Julio Casares" ;
+    fr:nomeNormalizado "JULIO_CASARES" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Fraude_SMURFING_SAO_PAULO a fr:Fraude ;
+    fr:mencaoOriginal "smurfing" ;
+    fr:nomeNormalizado "SMURFING" ;
+    fr:tipoFraude fr:LavagemDinheiro ;
+    fr:trechoOrigem "A ação supostamente caracterizaria a técnica de “smurfing”, que é usada para burlar sistemas de investigação do Coaf." .
+
+ex:Noticia_CASARES_INVESTIGADO_POLICIA_CIVIL fr:menciona ex:Empresa_SAO_PAULO_FC .
+ex:Pessoa_JULIO_CASARES fr:atuouComo ex:Role_CASARES .
+ex:Noticia_CASARES_INVESTIGADO_POLICIA_CIVIL fr:menciona ex:Fraude_SMURFING_SAO_PAULO .
+ex:Fraude_SMURFING_SAO_PAULO fr:envolvePessoa ex:Pessoa_JULIO_CASARES .
+ex:Noticia_CASARES_INVESTIGADO_POLICIA_CIVIL fr:relataFraude ex:Fraude_SMURFING_SAO_PAULO .
+ex:Noticia_CASARES_INVESTIGADO_POLICIA_CIVIL fr:menciona ex:Pessoa_JULIO_CASARES .
+ex:Fraude_SMURFING_SAO_PAULO fr:envolveEmpresa ex:Empresa_SAO_PAULO_FC .
+ex:Role_CASARES fr:relacionadaCom ex:Empresa_SAO_PAULO_FC .
+ex:Municipio_GUAPIMIRIM a fr:Municipio ;
+    fr:mencaoOriginal "Guapimirim" ;
+    fr:nomeNormalizado "GUAPIMIRIM" .
+
+ex:Role_MORADOR_DE_SANTA_CATARINA_ROLE a fr:Role ;
+    fr:mencaoOriginal "motorista do grupo criminoso" ;
+    fr:nomeNormalizado "MOTORISTA_DO_GRUPO_CRIMINOSO" ;
+    fr:cargo "motorista do grupo criminoso" .
+
+ex:Municipio_PRESIDENTE_GETULIO a fr:Municipio ;
+    fr:mencaoOriginal "Presidente Getúlio" ;
+    fr:nomeNormalizado "PRESIDENTE_GETULIO" .
+
+ex:Empresa_TRANSPETRO a fr:Empresa ;
+    fr:mencaoOriginal "Transpetro" ;
+    fr:nomeNormalizado "TRANSPETRO" .
+
+ex:Noticia_ESQUEMA_DEIXOU_MILHOES_DE_REAIS_EM_PREJUIZOS a fr:Noticia ;
+    fr:mencaoOriginal "Esquema deixou milhões de reais em prejuízos e envolvia pelo menos 15 empresas no Brasil" ;
+    fr:nomeNormalizado "ESQUEMA_DEIXOU_MILHOES_DE_REAIS_EM_PREJUIZOS" .
+
+ex:Pessoa_MORADOR_DE_SANTA_CATARINA a fr:Pessoa ;
+    fr:mencaoOriginal "Um morador de Santa Catarina" ;
+    fr:nomeNormalizado "MORADOR_DE_SANTA_CATARINA" ;
+    fr:statusPessoa fr:Investigado .
+
+ex:Fraude_HARAS_DO_CRIME a fr:Fraude ;
+    fr:mencaoOriginal "desvio nacional de petróleo da Transpetro" ;
+    fr:nomeNormalizado "DESVIO_NACIONAL_DE_PETROLEO_DA_TRANSPETRO" ;
+    fr:tipoFraude fr:DesvioRecursosPublicos ;
+    fr:trechoOrigem "O homem, que vive em Presidente Getúlio, no Alto Vale do Itajaí, é apontado na investigação como um dos motoristas do grupo criminoso que desviava petróleo da Transpetro." .
+
+ex:Fraude_HARAS_DO_CRIME fr:envolveEmpresa ex:Empresa_TRANSPETRO .
+ex:Pessoa_MORADOR_DE_SANTA_CATARINA fr:atuouComo ex:Role_MORADOR_DE_SANTA_CATARINA_ROLE .
+ex:Fraude_HARAS_DO_CRIME fr:envolvePessoa ex:Pessoa_MORADOR_DE_SANTA_CATARINA .
+ex:Fraude_HARAS_DO_CRIME fr:ocorreEm ex:Municipio_GUAPIMIRIM .
+ex:Noticia_ESQUEMA_DEIXOU_MILHOES_DE_REAIS_EM_PREJUIZOS fr:menciona ex:Pessoa_MORADOR_DE_SANTA_CATARINA .
+ex:Noticia_ESQUEMA_DEIXOU_MILHOES_DE_REAIS_EM_PREJUIZOS fr:menciona ex:Municipio_GUAPIMIRIM .
+ex:Noticia_ESQUEMA_DEIXOU_MILHOES_DE_REAIS_EM_PREJUIZOS fr:relataFraude ex:Fraude_HARAS_DO_CRIME .
+ex:Role_MORADOR_DE_SANTA_CATARINA_ROLE fr:relacionadaCom ex:Fraude_HARAS_DO_CRIME .
+ex:Noticia_ESQUEMA_DEIXOU_MILHOES_DE_REAIS_EM_PREJUIZOS fr:menciona ex:Municipio_PRESIDENTE_GETULIO .
+ex:Noticia_ESQUEMA_DEIXOU_MILHOES_DE_REAIS_EM_PREJUIZOS fr:menciona ex:Empresa_TRANSPETRO .
+ex:Noticia_ESQUEMA_DEIXOU_MILHOES_DE_REAIS_EM_PREJUIZOS fr:menciona ex:Fraude_HARAS_DO_CRIME .
+ex:OrgaoPublico_PREFEITURA_AGROLANDIA a fr:OrgaoPublico ;
+    fr:mencaoOriginal "prefeitura" ;
+    fr:nomeNormalizado "PREFEITURA_AGROLANDIA" .
+
+ex:Role_URBANO_JOSE_DALCANALE_ROLE a fr:Role ;
+    fr:mencaoOriginal "ex-prefeito de Agrolândia" ;
+    fr:nomeNormalizado "EX_PREFEITO_DE_AGROLANDIA" ;
+    fr:cargo "ex-prefeito de Agrolândia" .
+
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES a fr:Noticia ;
+    fr:mencaoOriginal "Denúncias contra Urbano José Dalcanale, ex-prefeito de Agrolândia, e Ademar Henrique Borges, atual prefeito de Balneário Barra do Sul, foram aceitas nesta quinta pela Justiça" ;
+    fr:nomeNormalizado "DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES" .
+
+ex:Empresa_SERRANA_ENGENHARIA a fr:Empresa ;
+    fr:mencaoOriginal "Serrana Engenharia" ;
+    fr:nomeNormalizado "SERRANA_ENGENHARIA" .
+
+ex:Pessoa_ADMAR_HENRIQUE_BORGES a fr:Pessoa ;
+    fr:mencaoOriginal "Ademar Henrique Borges" ;
+    fr:nomeNormalizado "ADMAR_HENRIQUE_BORGES" ;
+    fr:statusPessoa fr:Denunciado .
+
+ex:Municipio_BALNEARIO_BARRA_DO_SUL a fr:Municipio ;
+    fr:mencaoOriginal "Balneário Barra do Sul" ;
+    fr:nomeNormalizado "BALNEARIO_BARRA_DO_SUL" .
+
+ex:Fraude_CORRUPCAO_PASSIVA_1 a fr:Fraude ;
+    fr:mencaoOriginal "corrupção passiva" ;
+    fr:nomeNormalizado "CORRUPCAO_PASSIVA" ;
+    fr:tipoFraude fr:Corrupcao ;
+    fr:trechoOrigem "Nas decisões desta quinta, a Justiça aceitou as denúncias contra o ex-prefeito Urbano e o prefeito Ademar pelos crimes de corrupção passiva, organização criminosa e fraude à licitação." .
+
+ex:Role_ADMAR_HENRIQUE_BORGES_ROLE a fr:Role ;
+    fr:mencaoOriginal "prefeito de Balneário Barra do Sul" ;
+    fr:nomeNormalizado "PREFEITO_DE_BALNEARIO_BARRA_DO_SUL" ;
+    fr:cargo "prefeito de Balneário Barra do Sul" .
+
+ex:Fraude_FRAUDE_A_LICITACAO_0 a fr:Fraude ;
+    fr:mencaoOriginal "fraude à licitação" ;
+    fr:nomeNormalizado "FRAUDE_A_LICITACAO" ;
+    fr:tipoFraude fr:FraudeLicitacao ;
+    fr:trechoOrigem "Nas decisões desta quinta, a Justiça aceitou as denúncias contra o ex-prefeito Urbano e o prefeito Ademar pelos crimes de corrupção passiva, organização criminosa e fraude à licitação." .
+
+ex:Pessoa_URBANO_JOSE_DALCANALE a fr:Pessoa ;
+    fr:mencaoOriginal "Urbano José Dalcanale" ;
+    fr:nomeNormalizado "URBANO_JOSE_DALCANALE" ;
+    fr:statusPessoa fr:Denunciado .
+
+ex:Municipio_AGROLANDIA a fr:Municipio ;
+    fr:mencaoOriginal "Agrolândia" ;
+    fr:nomeNormalizado "AGROLANDIA" .
+
+ex:OrgaoPublico_PREFEITURA_BALNEARIO_BARRA_DO_SUL a fr:OrgaoPublico ;
+    fr:mencaoOriginal "prefeitura de Balneário Barra do Sul" ;
+    fr:nomeNormalizado "PREFEITURA_BALNEARIO_BARRA_DO_SUL" .
+
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:menciona ex:Municipio_AGROLANDIA .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:menciona ex:Pessoa_URBANO_JOSE_DALCANALE .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:menciona ex:OrgaoPublico_PREFEITURA_BALNEARIO_BARRA_DO_SUL .
+ex:Fraude_FRAUDE_A_LICITACAO_0 fr:envolvePessoa ex:Pessoa_ADMAR_HENRIQUE_BORGES .
+ex:Fraude_CORRUPCAO_PASSIVA_1 fr:ocorreEm ex:Municipio_BALNEARIO_BARRA_DO_SUL .
+ex:Fraude_CORRUPCAO_PASSIVA_1 fr:envolveOrgao ex:OrgaoPublico_PREFEITURA_AGROLANDIA .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:menciona ex:OrgaoPublico_PREFEITURA_AGROLANDIA .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:menciona ex:Empresa_SERRANA_ENGENHARIA .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:menciona ex:Fraude_CORRUPCAO_PASSIVA_1 .
+ex:Pessoa_URBANO_JOSE_DALCANALE fr:atuouComo ex:Role_URBANO_JOSE_DALCANALE_ROLE .
+ex:Fraude_CORRUPCAO_PASSIVA_1 fr:ocorreEm ex:Municipio_AGROLANDIA .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:menciona ex:Fraude_FRAUDE_A_LICITACAO_0 .
+ex:Fraude_CORRUPCAO_PASSIVA_1 fr:envolveEmpresa ex:Empresa_SERRANA_ENGENHARIA .
+ex:Fraude_FRAUDE_A_LICITACAO_0 fr:envolveEmpresa ex:Empresa_SERRANA_ENGENHARIA .
+ex:Role_URBANO_JOSE_DALCANALE_ROLE fr:relacionadaCom ex:OrgaoPublico_PREFEITURA_AGROLANDIA .
+ex:Fraude_FRAUDE_A_LICITACAO_0 fr:envolveOrgao ex:OrgaoPublico_PREFEITURA_BALNEARIO_BARRA_DO_SUL .
+ex:Fraude_CORRUPCAO_PASSIVA_1 fr:envolveOrgao ex:OrgaoPublico_PREFEITURA_BALNEARIO_BARRA_DO_SUL .
+ex:Fraude_CORRUPCAO_PASSIVA_1 fr:envolvePessoa ex:Pessoa_ADMAR_HENRIQUE_BORGES .
+ex:Role_ADMAR_HENRIQUE_BORGES_ROLE fr:relacionadaCom ex:OrgaoPublico_PREFEITURA_BALNEARIO_BARRA_DO_SUL .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:relataFraude ex:Fraude_CORRUPCAO_PASSIVA_1 .
+ex:Fraude_FRAUDE_A_LICITACAO_0 fr:ocorreEm ex:Municipio_BALNEARIO_BARRA_DO_SUL .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:relataFraude ex:Fraude_FRAUDE_A_LICITACAO_0 .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:menciona ex:Pessoa_ADMAR_HENRIQUE_BORGES .
+ex:Pessoa_ADMAR_HENRIQUE_BORGES fr:atuouComo ex:Role_ADMAR_HENRIQUE_BORGES_ROLE .
+ex:Fraude_FRAUDE_A_LICITACAO_0 fr:envolveOrgao ex:OrgaoPublico_PREFEITURA_AGROLANDIA .
+ex:Noticia_DENUNCIAS_CONTRA_URBANO_JOSE_DALCANALE_E_ADMAR_HENRIQUE_BORGES fr:menciona ex:Municipio_BALNEARIO_BARRA_DO_SUL .
+ex:Fraude_FRAUDE_A_LICITACAO_0 fr:envolvePessoa ex:Pessoa_URBANO_JOSE_DALCANALE .
+ex:Fraude_CORRUPCAO_PASSIVA_1 fr:envolvePessoa ex:Pessoa_URBANO_JOSE_DALCANALE .
+ex:Fraude_FRAUDE_A_LICITACAO_0 fr:ocorreEm ex:Municipio_AGROLANDIA .

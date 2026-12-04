@@ -1,0 +1,382 @@
+@prefix fr: <http://example.org/ceos/fraude#> .
+@prefix ex: <http://example.org/ceos/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+# SHACL Shapes — Validação de Grafos Extraídos (Text-to-KG)
+# Base: ontologia/fr_unificada.ttl
+# Decisões de severidade: PLANO_TEXT_KNOWLEDGE_GRAPH.md Seção 4.2
+# - Violation: campos obrigatórios para proveniência/LGPD/integridade
+# - Warning: campos opcionais que LLM não deve alucinar (ocorreEm, relativaALicitacao, cnpj)
+
+<http://example.org/ceos/shapes> a owl:Ontology ;
+    rdfs:label "SHACL Shapes para Ontologia de Fraude"@pt-br ;
+    rdfs:comment "Shapes para validar extrações LLM few-shot. Severidade: Violation = erro bloqueante; Warning = alerta não-bloqueante."@pt-br ;
+    owl:versionInfo "1.0" .
+
+# ============================================================
+# SHAPE BASE: EntidadeComProveniencia
+# Todas as entidades devem ter mencaoOriginal + nomeNormalizado
+# ============================================================
+
+fr:EntidadeComProvenienciaShape a sh:NodeShape ;
+    rdfs:label "Entidade com Proveniência"@pt-br ;
+    rdfs:comment "Shape abstrato: toda entidade extraída deve ter menção original e nome normalizado."@pt-br ;
+    sh:property [
+        sh:path fr:mencaoOriginal ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Entidade deve ter exatamente 1 fr:mencaoOriginal (texto exato da notícia)."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:nomeNormalizado ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Entidade deve ter exatamente 1 fr:nomeNormalizado (MAIÚSCULAS, sem acento, underscores)."@pt-br ;
+    ] .
+
+# ============================================================
+# SHAPES POR CLASSE
+# ============================================================
+
+# --- Pessoa ---
+fr:PessoaShape a sh:NodeShape ;
+    rdfs:label "Pessoa"@pt-br ;
+    sh:targetClass fr:Pessoa ;
+    sh:node fr:EntidadeComProvenienciaShape ;
+    sh:property [
+        sh:path fr:statusPessoa ;
+        sh:class fr:StatusProcessual ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Pessoa deve ter exatamente 1 fr:statusPessoa (vocabulário StatusProcessual). Default: fr:StatusNaoInformado."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:atuouComo ;
+        sh:class fr:Role ;
+        sh:severity sh:Violation ;
+        sh:message "Pessoa deve ter pelo menos 1 fr:atuouComo (conexão para Role com cargo/tempo)."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:relacionadaCom ;
+        sh:severity sh:Warning ;
+        sh:message "Relação Pessoa↔Pessoa/Empresa opcional; se presente, requer fr:tipoRelacao."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:socioDe ;
+        sh:class fr:Empresa ;
+        sh:severity sh:Warning ;
+        sh:message "Relação societária direta opcional."@pt-br ;
+    ] .
+
+# --- Empresa ---
+fr:EmpresaShape a sh:NodeShape ;
+    rdfs:label "Empresa"@pt-br ;
+    sh:targetClass fr:Empresa ;
+    sh:node fr:EntidadeComProvenienciaShape ;
+    sh:property [
+        sh:path fr:cnpj ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "CNPJ opcional (Warning): só preencher se notícia trouxer explicitamente. Linkage real via CEIS/CNEP na etapa 3."@pt-br ;
+    ] .
+
+# --- OrgaoPublico ---
+fr:OrgaoPublicoShape a sh:NodeShape ;
+    rdfs:label "Órgão Público"@pt-br ;
+    sh:targetClass fr:OrgaoPublico ;
+    sh:node fr:EntidadeComProvenienciaShape .
+
+# --- Localidade / Municipio ---
+fr:LocalidadeShape a sh:NodeShape ;
+    rdfs:label "Localidade"@pt-br ;
+    sh:targetClass fr:Localidade ;
+    sh:node fr:EntidadeComProvenienciaShape .
+
+fr:MunicipioShape a sh:NodeShape ;
+    rdfs:label "Município"@pt-br ;
+    sh:targetClass fr:Municipio ;
+    sh:node fr:EntidadeComProvenienciaShape .
+
+# --- Licitacao ---
+fr:LicitacaoShape a sh:NodeShape ;
+    rdfs:label "Licitação"@pt-br ;
+    sh:targetClass fr:Licitacao ;
+    sh:node fr:EntidadeComProvenienciaShape ;
+    sh:property [
+        sh:path fr:anoLicitacao ;
+        sh:datatype xsd:gYear ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Ano da licitação opcional (muitas notícias não citam)."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:valorReais ;
+        sh:datatype xsd:decimal ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Valor estimado/contratado opcional."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:numeroEdital ;
+        sh:datatype xsd:string ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Número do edital opcional."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:realizadaPor ;
+        sh:class fr:OrgaoPublico ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Órgão realizador opcional."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:possuiModalidade ;
+        sh:class fr:ModalidadeLicitacao ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Modalidade opcional."@pt-br ;
+    ] .
+
+# --- Fraude (Shape Central) ---
+fr:FraudeShape a sh:NodeShape ;
+    rdfs:label "Fraude"@pt-br ;
+    sh:targetClass fr:Fraude ;
+    sh:node fr:EntidadeComProvenienciaShape ;
+    # Obrigatórios (Violation)
+    sh:property [
+        sh:path fr:trechoOrigem ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Fraude deve ter exatamente 1 fr:trechoOrigem (frase EXATA do texto que apoia a fraude). Proveniência mínima obrigatória."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:tipoFraude ;
+        sh:class fr:TipoFraude ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Fraude deve ter exatamente 1 fr:tipoFraude (vocabulário controlado: 13 tipos)."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:envolvePessoa ;
+        sh:class fr:Pessoa ;
+        sh:minCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Fraude deve envolver pelo menos 1 fr:envolvePessoa (pessoa física)."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:envolveEmpresa ;
+        sh:class fr:Empresa ;
+        sh:minCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Fraude deve envolver pelo menos 1 fr:envolveEmpresa (empresa privada)."@pt-br ;
+    ] ;
+    # Opcionais (Warning) — não alucinar
+    sh:property [
+        sh:path fr:ocorreEm ;
+        sh:class fr:Localidade ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Localização opcional (Warning): muitas notícias não citam município explícito. NÃO inventar."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:relativaALicitacao ;
+        sh:class fr:Licitacao ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Licitação relacionada opcional (Warning): nem toda fraude tem licitação citada (ex: fraude contratual direta). NÃO inventar."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:envolveOrgao ;
+        sh:class fr:OrgaoPublico ;
+        sh:severity sh:Warning ;
+        sh:message "Órgão envolvido opcional (MP, TC, polícia)."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:investigadoPor ;
+        sh:class fr:OrgaoPublico ;
+        sh:severity sh:Warning ;
+        sh:message "Órgão investigador opcional."@pt-br ;
+    ] .
+
+# --- Role ---
+fr:RoleShape a sh:NodeShape ;
+    rdfs:label "Papel/Função"@pt-br ;
+    sh:targetClass fr:Role ;
+    sh:node fr:EntidadeComProvenienciaShape ;
+    sh:property [
+        sh:path fr:cargo ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Role deve ter exatamente 1 fr:cargo (descrição do papel: ex: 'prefeito de Botuverá', 'sócio da Tirreno')."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:periodoInicio ;
+        sh:datatype xsd:gYear ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Ano de início do papel opcional."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:periodoFim ;
+        sh:datatype xsd:gYear ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Ano de fim do papel opcional."@pt-br ;
+    ] .
+
+# --- Noticia ---
+fr:NoticiaShape a sh:NodeShape ;
+    rdfs:label "Notícia"@pt-br ;
+    sh:targetClass fr:Noticia ;
+    sh:node fr:EntidadeComProvenienciaShape ;
+    sh:property [
+        sh:path fr:temURL ;
+        sh:datatype xsd:anyURI ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Notícia deve ter exatamente 1 fr:temURL."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:temTitulo ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Notícia deve ter exatamente 1 fr:temTitulo."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:temDataPublicacao ;
+        sh:datatype xsd:date ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Notícia deve ter exatamente 1 fr:temDataPublicacao."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:publicadaEm ;
+        sh:class fr:Portal ;
+        sh:maxCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "Portal publicador opcional."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:escritaPor ;
+        sh:class fr:Pessoa ;
+        sh:severity sh:Warning ;
+        sh:message "Autor da notícia opcional."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:menciona ;
+        sh:severity sh:Warning ;
+        sh:message "Entidades mencionadas (geral)."@pt-br ;
+    ] ;
+    sh:property [
+        sh:path fr:relataFraude ;
+        sh:class fr:Fraude ;
+        sh:severity sh:Warning ;
+        sh:message "Fraudes relatadas nesta notícia."@pt-br ;
+    ] .
+
+# --- Portal ---
+fr:PortalShape a sh:NodeShape ;
+    rdfs:label "Portal de Notícias"@pt-br ;
+    sh:targetClass fr:Portal ;
+    sh:node fr:EntidadeComProvenienciaShape .
+
+# --- ModalidadeLicitacao ---
+fr:ModalidadeLicitacaoShape a sh:NodeShape ;
+    rdfs:label "Modalidade de Licitação"@pt-br ;
+    sh:targetClass fr:ModalidadeLicitacao ;
+    sh:node fr:EntidadeComProvenienciaShape .
+
+# ============================================================
+# VALIDAÇÃO DE VOCABULÁRIOS CONTROLADOS
+# ============================================================
+
+# TipoFraude: deve ser um dos 13 indivíduos definidos
+fr:TipoFraudeShape a sh:NodeShape ;
+    rdfs:label "Tipo de Fraude (Vocabulário Controlado)"@pt-br ;
+    sh:targetClass fr:TipoFraude ;
+    sh:in (
+        fr:FraudeLicitacao
+        fr:DirecionamentoLicitacao
+        fr:Superfaturamento
+        fr:CartelConluio
+        fr:DocumentoFalso
+        fr:Corrupcao
+        fr:Peculato
+        fr:LavagemDinheiro
+        fr:DesvioRecursosPublicos
+        fr:FalsidadeIdeologica
+        fr:FraudeContratual
+        fr:FraudeBancaria
+        fr:OutroTipo
+    ) ;
+    sh:message "fr:tipoFraude deve ser um dos 13 indivíduos do vocabulário controlado."@pt-br ;
+    sh:severity sh:Violation .
+
+# StatusProcessual: deve ser um dos 5 indivíduos
+fr:StatusProcessualShape a sh:NodeShape ;
+    rdfs:label "Status Processual (Vocabulário Controlado)"@pt-br ;
+    sh:targetClass fr:StatusProcessual ;
+    sh:in (
+        fr:Investigado
+        fr:Denunciado
+        fr:Condenado
+        fr:Absolvido
+        fr:StatusNaoInformado
+    ) ;
+    sh:message "fr:statusPessoa deve ser um dos 5 indivíduos do vocabulário controlado."@pt-br ;
+    sh:severity sh:Violation .
+
+# ModalidadeLicitacao: deve ser um dos 5 indivíduos
+fr:ModalidadeLicitacaoShapeVocab a sh:NodeShape ;
+    rdfs:label "Modalidade de Licitação (Vocabulário Controlado)"@pt-br ;
+    sh:targetClass fr:ModalidadeLicitacao ;
+    sh:in (
+        fr:PregaoEletronico
+        fr:PregaoPresencial
+        fr:Concorrencia
+        fr:DispensaLicitacao
+        fr:InexigibilidadeLicitacao
+    ) ;
+    sh:message "fr:possuiModalidade deve ser um dos 5 indivíduos do vocabulário controlado."@pt-br ;
+    sh:severity sh:Violation .
+
+# ============================================================
+# REGRA: relacionadaCom requer tipoRelacao
+# ============================================================
+
+fr:RelacionadaComRule a sh:SPARQLConstraint ;
+    rdfs:label "relacionadaCom requer tipoRelacao"@pt-br ;
+    sh:message "Se fr:relacionadaCom presente, deve haver fr:tipoRelacao (ex: 'irmão', 'representante', 'sócio')."@pt-br ;
+    sh:severity sh:Violation ;
+    sh:select """
+        PREFIX fr: <http://example.org/ceos/fraude#>
+        SELECT $this
+        WHERE {
+            $this fr:relacionadaCom ?rel .
+            FILTER NOT EXISTS { $this fr:tipoRelacao ?tipo }
+        }
+    """ .
+
+# ============================================================
+# FIM DOS SHAPES
+# ============================================================

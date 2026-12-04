@@ -1,0 +1,167 @@
+{
+ "definition": "syntactic_accuracy(property)=1-invalid_values/total_values; overall=1-total_invalid/total_total; invalid!=missing (missing=completeness); rules only from ontology + simple well-formedness; NOTHING invented; NOT semantic accuracy",
+ "rdflib_parseable": true,
+ "total_triples": 5312,
+ "overall": {
+  "total_values": 4532,
+  "invalid_values": 8,
+  "syntactic_accuracy": 0.9982
+ },
+ "per_property": {
+  "atuouComo": {
+   "total": 220,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "cargo": {
+   "total": 264,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "envolveEmpresa": {
+   "total": 196,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "envolveOrgao": {
+   "total": 16,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "envolvePessoa": {
+   "total": 307,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "mencaoOriginal": {
+   "total": 849,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "menciona": {
+   "total": 634,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "nomeNormalizado": {
+   "total": 826,
+   "invalid": 7,
+   "syntactic_accuracy": 0.9915,
+   "examples_invalid": [
+    {
+     "value": "CPI_DAS_PROTESES_E_ORTeses_NAO_DEU_EM_NADA",
+     "why": "nomeNormalizado fora do formato [A-Z0-9_]"
+    },
+    {
+     "value": "GUILHERME_CAVACANTI_DE_PETRIBU_DE_ALBUQUERQUE_MARANHÃO",
+     "why": "nomeNormalizado fora do formato [A-Z0-9_]"
+    },
+    {
+     "value": "GUILHERME_CAVACANTI_DE_PETRIBU_DE_ALBUQUERQUE_MARANHÃO",
+     "why": "nomeNormalizado fora do formato [A-Z0-9_]"
+    }
+   ]
+  },
+  "ocorreEm": {
+   "total": 24,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "publicadaEm": {
+   "total": 1,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "realizadaPor": {
+   "total": 1,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "relacionadaCom": {
+   "total": 251,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "relataFraude": {
+   "total": 80,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "relativaALicitacao": {
+   "total": 1,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "statusPessoa": {
+   "total": 237,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "temDataPublicacao": {
+   "total": 70,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "temTitulo": {
+   "total": 70,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "temURL": {
+   "total": 70,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "tipoFraude": {
+   "total": 77,
+   "invalid": 1,
+   "syntactic_accuracy": 0.987,
+   "examples_invalid": [
+    {
+     "value": "http://example.org/ceos/GestaoFraudulenta",
+     "why": "fora do vocabulario controlado"
+    }
+   ]
+  },
+  "tipoRelacao": {
+   "total": 258,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "trechoOrigem": {
+   "total": 79,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  },
+  "trechoOriginal": {
+   "total": 1,
+   "invalid": 0,
+   "syntactic_accuracy": 1.0,
+   "examples_invalid": []
+  }
+ },
+ "shacl": {
+  "conforms": false,
+  "violations": 502,
+  "note": "SHACL (formas completas incl. minCount/maxCount) reportado; nao fundido em syntactic_accuracy per-property; NOT conforms != NOT syntactic-accuracy-invalid."
+ }
+}

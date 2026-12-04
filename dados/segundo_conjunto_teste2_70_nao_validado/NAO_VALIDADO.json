@@ -1,0 +1,22 @@
+{
+ "status": "NAO_VALIDADO_POR_HUMANO",
+ "descricao": "Segundo conjunto de teste: 70 noticias extraidas pela LLM apos os ajustes/melhoras; automaticamente validado (rdflib + SHACL + proveniencia + conversao); ABERTO A VALIDACAO HUMANA. Nenhum veredito humano inventado; sem P/R/F1.",
+ "fonte": "kg_outputs/teste2_70_prompt_improved.json",
+ "n_docs": 70,
+ "ttl_ok": 70,
+ "triples_somadas_por_doc": 6122,
+ "triples_unicas_grafo_combinado": 5312,
+ "modelo": "qwen3.8:27",
+ "proveniencia_injetada_por_doc": 3,
+ "rdflib_parse": 70,
+ "shacl_conforms": false,
+ "nomeNormalizado_AZ09_": 989,
+ "nomeNormalizado_total": 996,
+ "fr_envolvePessoa": 313,
+ "fr_envolveEmpresa": 199,
+ "fr_tipoFraude": 80,
+ "fr_statusPessoa": 307,
+ "nota_metricas": "syntactic accuracy + completude estrutural + SHACL calculaveis; P/R/F1 semantic accuracy NAO (falta ouro humano); nao inventado",
+ "rotulagem_na_origem_documento": "todas as 70 rotuladas manualmente como FRAUDE_EMPRESA + com_empresa_com_pessoa (teste_2; validacao_intersecao.sqlite set_id=intersecao_filtro_bertimbau); VERIFICADO 70/70; distinto de validacao humana por tripla",
+ "validacao_tripla_por_humano": false
+}
